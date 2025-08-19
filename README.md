@@ -9,22 +9,22 @@ The goal of this project is to demonstrate real-world e-commerce functionality l
 4. Boostrap
    
  # Features   
-✅ Product Listing Page – Displays all available products with images, descriptions, and prices.
-✅ Search, Filter & Sort – Users can search products, filter by category/price, and sort by relevance/price.
-✅ Product Details Page – Shows detailed product information with user reviews and ratings.
-✅ Shopping Cart – Add products to the cart, update quantity, and remove items.
-✅ Order Summary & Checkout Simulation – Provides a summary of selected items with total cost and a dummy payment flow.
-✅ User Authentication – Users can sign up and sign in (credentials stored in LocalStorage/mock backend).
-✅ Responsive Design – Works across devices (desktop, tablet, mobile).
-✅ Wishlist Feature – Allow users to save favorite items for later.
+1. Product Listing Page – Displays all available products with images, descriptions, and prices.
+2. Search, Filter & Sort – Users can search products, filter by category/price, and sort by relevance/price.
+3. Product Details Page – Shows detailed product information with user reviews and ratings.
+4. Shopping Cart – Add products to the cart, update quantity, and remove items.
+5. Order Summary & Checkout Simulation – Provides a summary of selected items with total cost and a dummy payment flow.
+6. User Authentication – Users can sign up and sign in (credentials stored in LocalStorage/mock backend).
+7. Responsive Design – Works across devices (desktop, tablet, mobile).
+8. Wishlist Feature – Allow users to save favorite items for later.
 
 # Feature Scope
-🚀 Real Payment Gateway Integration – Razorpay/Stripe/PayPal for live transactions.
-🚀 Order Tracking System – Track shipment & delivery status.
-🚀 Admin Dashboard – For product management, inventory, and user data.
-🚀 Reviews with Authentication – Users can post reviews after purchase.
-🚀 Database Integration – Replace LocalStorage with MongoDB/MySQL for scalability.
-🚀 Progressive Web App (PWA) – Installable app-like experience
+1. Real Payment Gateway Integration – Razorpay/Stripe/PayPal for live transactions.
+2. Order Tracking System – Track shipment & delivery status.
+3. Admin Dashboard – For product management, inventory, and user data.
+4. Reviews with Authentication – Users can post reviews after purchase.
+5. Database Integration – Replace LocalStorage with MongoDB/MySQL for scalability.
+6. Progressive Web App (PWA) – Installable app-like experience
 
 # Team Members
 1. Y. Keerthana
