@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested Dropdown Example</title>
+  <style>
+    .lg{
+      height: 90px;
+    }
+    .lg1{
+      border-radius: 50%;
+      margin-left: 30px;
+    }
+    .srch{
+       margin-left: 280px;
+       margin-top: -55px;
+       /* border: 2px solid black; */
+       width: 500px;   
+    }
+    .srch1{
+      width: 430px;
+      height: 35px;
+      border-radius: 5px;
+      border: none;
+      box-shadow: 0px 0px 10px 1px rgb(215, 214, 214);
+      cursor: pointer;
+    }
+    .s-icon1{
+      margin-left: 10px;
+      margin-top: 10px;
+      height: 30px;
+      width:30px ;
+    }
+    .srch2{
+      margin-left: 430px;
+      margin-top: -43px;
+    }
+    .nav-items{
+      margin-left: 1000px;
+      margin-top: -40px;
+    }
+    .navbtn{
+      padding: 10px 30px;
+      border: none;
+      background-color: transparent;
+      font-family: sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      cursor: pointer;
+      
+    }
+    .dropdown{
+      margin-left: 850px;
+      margin-top: -30px;
+    }
+    .cat{
+            font-weight: 700;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+            margin-top: -5px;
+            margin-left: 10px;
+            cursor: pointer;
+            border: none;
+            width: 128px;
+        }
+    .linefornav{
+      margin-top: 35px;
+      height: 1.5px;
+      background-color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <!-- <img src="./logo.png" alt="" class="lg1 lg"> -->
+      <img src="./logo2.png" alt="" class="lg2 lg">
+    </div>
+
+    <div class="srch">
+      <input type="search" placeholder="Search Infinite" class="srch1">
+      <div class="srch2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="s-icon1" viewBox="0 0 16 16" class="">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="nav-items">
+      <button class="navbtn ">Home</button>
+      <button class="navbtn ">About</button>
+      <button class="navbtn ">Sign In</button>
+      <button class="navbtn ">Sign Up</button>
+    </div>
+
+    <div class="dropdown">          
+      <select id="Category" class="opt cat">
+            <optgroup label="">
+              <option class="optn  ">Categories</option>
+            </optgroup>
+          <optgroup label="Fashion">
+              <option class="optn">Men's Clothing</option>
+              <option class="optn">Women's Clothing</option>
+              <option class="optn">Kid's Clothing</option>
+          </optgroup>
+          <optgroup label="Electronics">
+              <option class="optn">Mobiles</option>
+              <option class="optn">Laptops</option>
+              <option class="optn">TV's & Audio Items</option>
+          </optgroup>
+          <optgroup label="Home &Kitchen">
+              <option class="optn">Home Decors</option>
+              <option class="optn">Bath Essentials</option>
+              <option class="optn">Kitchen Tools</option>
+          </optgroup>
+      </select>
+    </div>
+    <hr class="linefornav">
+
+  </div>
+
+</body>
+</html>
+
