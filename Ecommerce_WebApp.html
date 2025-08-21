@@ -50,6 +50,10 @@
       cursor: pointer;
       
     }
+    .navbtn:hover{
+      color: rgb(244, 168, 28);
+      transform: scale(1.1);
+    }
     .dropdown{
       margin-left: 850px;
       margin-top: -30px;
@@ -70,23 +74,23 @@
       background-color: black;
     }
     .fashion1{
-      height: 500px;
+      height: 800px;
       width: 1518px;
       margin-top: -7px;
       margin-left: -5px;
     }
     .fashion2{
-      margin-left: 1214px;
-      margin-top: 20px;
+      margin-left: 1200px;
+      margin-top: 10px;
+      border-radius: 5px;
     }
     .video1_1{
       height: 470px;
-      width: 760px;
-     
+      width: 750px;
     }
     .video1{
       margin-left: 440px;
-      margin-top:-580px;
+      margin-top:-585px;
     }
     .wtxt{
       font-family: sans-serif;
@@ -96,50 +100,68 @@
       letter-spacing: 1px;
     }
     .fashion3{
-      margin-top: -430px;
+      margin-top: -414px;
       height: 630px;
-      width: 430px;
+      width: 425px;
+      border-radius: 5px;
+      margin-left: 5px;
     }
     .fashion4{
-      width: 770px;
-      height: 250px;
+      width: 750px;
+      height: 270px;
+      border-radius: 5px;
     }
     .fashion4_1{
       margin-left: 440px;
-      margin-top: -257px;
+      margin-top: -275px;
     }
-    .mbtn1{
-     padding: 20px 70px;
-     font-family: sans-serif;
-     font-weight: 700;
-     font-size: 35px;
-     background-color: transparent;
-     border: none;
-     cursor: pointer;
-     margin-top: -3px;
+    .wfh:hover{
+      transform: scale(1.1);
+
     }
     .mbtn{
-      margin-left: 1220px;
-      margin-top: -80px;
-    }
-    .r-arrow{
-      height: 25px;
-      width: 100px;
-      color: blue;
-    }
-    .r-arrow1{
-       margin-left: 150px;
-       margin-top: -54px;
+      margin-left: 1250px;
+      margin-top: -85px;
+      /* border: 1px solid black; */
+      width: 200px;
+      height: 60px;
+      
     }
     .mbtn:hover{
-      height: 70px;
-      border-radius: 15px;
+      transform: scale(1.2);
       color: white;
-      background-color: rgb(215, 139, 39);
+      background-color: rgb(78, 145, 247);
+      border-radius: 10px;
     }
-    .mbtn11:hover{
-        color: white;
+    .mbtn1{
+      height: 60px;
+      width: 150px;
+      font-family: sans-serif;
+      font-weight: 700;
+      font-size: 30px;
+      border: none;
+      background-color: transparent;
+      cursor: pointer;
     }
+    .mbtn1:hover{
+      color: white;
+    }
+    .mbtn11{
+      height: 20px;
+      width: 50px;
+    }
+    .r-arrow1{
+      margin-left: 125px;
+      margin-top: -40px;
+    }
+    .wbody{
+     background-image: linear-gradient(to left, rgba(255,0,0,0), rgb(230, 113, 113));
+      height: 653px;
+      width: 1510px;
+      margin-top: -20px;
+      border-radius: 5px;
+    }
+   
     
   </style>
 </head>
@@ -192,30 +214,37 @@
 
 <hr class="linefornav">
 
-  <div class="body">
-      <img src="./fashion1.png" alt="SHOPPING INFINITE" class="fashion1">
-      <p class="wtxt">WOMENS'S WEAR</p>
-      <img src="./fashion2.png" alt="SHOPPING INFINITE" class="fashion2">
-      <div class="video1">
-       <video loop autoplay muted class="video1_1">
-          <source src="./video1.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-       </video>
-      </div>
-      <img src="./fashion3.png" alt="SHOPPING INFINITE" class="fashion3">
-      <div class="fashion4_1">
-           <img src="./fashion4.png" alt="SHOPPING INFINITE" class="fashion4">
-      </div>
-      <div class="mbtn">
-        <button class="mbtn1 mbtn11">MORE</button>
-        <div class="r-arrow1">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="r-arrow mbtn11" viewBox="0 0 16 16">
-            <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z"/>
-             <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z"/>
-          </svg>
-        </div>
-      </div>
+  <div class="tbody">
+      <img src="./fashion1.png" alt="SHOPPING INFINITE" class="fashion1 ">
+         <p class="wtxt">WOMENS'S WEAR</p>
+     <div class="wbody">
+         <img src="./fashion2.png" alt="SHOPPING INFINITE" class="fashion2 wfh">
+             <div class="video1">
+                 <video loop autoplay muted class="video1_1">
+                    <source src="./video1.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                 </video>
+             </div>
+              <img src="./fashion3.png" alt="SHOPPING INFINITE" class="fashion3 wfh">
+         <div class="fashion4_1">
+              <img src="./fashion4.png" alt="SHOPPING INFINITE" class="fashion4 wfh">
+         </div>
+         <div class="mbtn">
+           <button class="mbtn1">MORE</button>
+           <div class="r-arrow1">
+             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="r-arrow mbtn11" viewBox="0 0 16 16">
+               <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z"/>
+                <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z"/>
+             </svg>
+           </div>
     </div>
+  </div>
+
+  </div>
+   <div class="mens">
+        <p class="wtxt mtxt">MEN'S WEAR</p>
+      </div>
+
 
 </body>
 </html>
