@@ -172,9 +172,6 @@
       margin-top: 13px;
       margin-left: 8px;
     }
-    .Mfashion1:hover{
-      transform: scale(1.1);
-    }
     .Mvideo_1{
       height: 700px;
       border-radius: 5px;
@@ -203,6 +200,52 @@
     }
     .mmbtn:hover{
       background-color: rgb(198, 137, 63);
+    }
+    .kfash1{
+    height: 450px;
+    width: 98vw;
+    border-radius: 5px;
+    }
+    .kfash{
+      height: 500px;
+      width: 500px;
+      border-radius: 5px;
+    }
+    .kfash:hover{
+      transform: scale(1.1);
+    }
+    .kfash2{
+    margin-left: 30px;
+    margin-top: 30px;
+    }
+    .kfash3{
+      margin-left:70px;
+    }
+    .Kvideo_1{
+      height: 650px;
+      border-radius: 5px;
+      margin-top: 1px;
+      margin-left: 5px;
+      
+    }
+    .kimg{
+      margin-top: -654px;
+      margin-left: 377px;
+      /* border: 1px solid black; */
+      height: 650px;
+      background-image: linear-gradient(to left, rgba(255,0,0,0), rgb(155, 110, 144));
+      /* background-color: rgb(198, 135, 183); */
+      border-radius: 5px;
+    }
+    .kmbtn{
+      margin-left: 850px;
+      margin-top: -72px;
+    }
+    .hrformore{
+      height: 2px ;
+      background-color: aliceblue;
+      border: 2px solid aliceblue;
+      margin-top: -77px;
     }
    
     
@@ -257,7 +300,7 @@
 
 <hr class="linefornav">
 
-  <div class="tbody">
+  <div class="womens">
     <img src="./fashion1.png" alt="SHOPPING INFINITE" class="fashion1 ">
     <p class="wtxt">WOMENS'S WEAR</p>
     <div class="wbody">
@@ -285,14 +328,15 @@
   </div>
 
   <p class="wtxt ">MEN'S WEAR</p>
-   <div class="mens">
+
+  <div class="mens">
         <img src="./Mfashion1.png" alt="SHOPPING INFINITE.COM" class="Mfashion1">
-         <div class="Mvideo">
+        <div class="Mvideo">
                  <video loop autoplay muted class="Mvideo_1">
                     <source src="./Mvideo.mp4" type="video/mp4">
                       Your browser does not support the video .
                  </video>
-          </div>
+        </div>
           <div class="mfh1">
             <img src="./Mfashion3.png" alt="SHOPPING INFINITE.COM" class="mfh mfh1">
             <img src="./Mfashion4.png" alt="SHOPPING INFINITE.COM" class="mfh mfh2"> 
@@ -308,7 +352,34 @@
               </svg>
             </div>
       </div>
+  </div>
+
+  <p class="wtxt">KID'S WEAR</p>
+
+  <div class="kids">
+     <img src="./Kfash1.png" alt="SHOPPING INFINITE.COM" class="kfash1">
+      <div class="Kvideo">
+        <video loop autoplay muted class="Kvideo_1">
+           <source src="./Kvideo.mp4" type="video/mp4">
+             Your browser does not support the video .
+        </video>
       </div>
+      <div class="kimg">
+        <img src="./Kfash2.png" alt="SHOPPING INFINITE.COM" class="kfash2 kfash">
+        <img src="./Kfash3.png" alt="SHOPPING INFINITE.COM" class="kfash3 kfash">
+      </div>
+      <div class="mbtn kmbtn">
+          <button class="mbtn1">MORE</button>
+            <div class="r-arrow1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="r-arrow mbtn11" viewBox="0 0 16 16">
+               <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z"/>
+                <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z"/>
+              </svg>
+            </div>
+      </div>
+      <hr class="hrformore">
+  </div>
+
 
 
 </body>
