@@ -1,28 +1,28 @@
 body{
    border:none;
    border-radius:5px;
-   margin:90px;
-   height:350px;
-   width:320px;
+   margin: 90px;
+   height:450px;
+   width:470px;
    padding:30px;
    font-family: Arial, Helvetica, sans-serif;
    display: flex;
    flex-direction: column;
    justify-content: center;
-   align-items: center;
+   align-items:center;
    margin-left: 500px;
    box-shadow:0px 0px 10px 1px rgb(215, 214, 214) ;
 
 }
 #pic {
-    padding:10px;
+    padding:30px;
     font-size:xxx-large;
     
 }
 #login{
     border-radius: 5px;
     padding:10px 40px;
-    font-size:large;
+    font-size:xx-large;
     font-weight:bold;
     text-align: center;
     background-color: white;
@@ -31,8 +31,8 @@ body{
 
 #un{
     margin:10px;
-    width:25vw;
-    padding: 6px;
+    width:15vw;
+    padding: 9px;
     box-shadow:0px 0px 10px 1px rgb(215, 214, 214);
     border-radius: 3px;
     border:none;
@@ -40,8 +40,8 @@ body{
 
 #pw{
         margin:10px;
-        width:25vw;
-        padding: 6px;
+        width:15vw;
+        padding: 9px;
         box-shadow:0px 0px 10px 1px rgb(215, 214, 214);
         border-radius: 3px;
         border:none;
@@ -52,7 +52,15 @@ body{
     font-family:sans-serif;
     border-radius: 5px;
     border:none;
-    font-weight:700;
+    font-weight:800;
+}
+
+#sign_in{
+       padding:13px 45px;
+    font-family:sans-serif;
+    border-radius: 5px;
+    border:none;
+    font-weight:800;
 }
 
 #btn{
@@ -62,4 +70,15 @@ body{
     margin: 5px;
     gap:10px;
     border:None;
+}
+
+input{
+    position: relative;
+    left:60px;
+    bottom:35px
+}
+
+label{
+    position:relative;
+    right:140px;
 }

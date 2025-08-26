@@ -11,14 +11,47 @@
     <h1 id="login">Sign In</h1>
     <br>
     <i class="fa-solid fa-circle-user" id="pic"></i>
+    <label for="un">User Name :</label>
     <input type="text" placeholder="Enter User Name" id="un"></input>
     <br>
+    <label for="pw">Password : </label>
     <input type="password" placeholder="Enter Password" id="pw"></input>
     <br>
     <div id="btn">
-        <button id="reg">Sign In</button>
+        <button id="sign_in">Sign In</button>
         <button id="reg">Register</button>
     </div>
+
+    <script>
+        const register=document.getElementById("reg")
+        register.addEventListener("click",()=>{
+            window.location.href="register.html"
+        })
+
+        const signin=document.getElementById("sign_in")
+        signin.addEventListener("click",()=>{
+            const storedfirstname=localStorage.getItem("first_name");
+            const storedlastname=localStorage.getItem("Last_name");
+            const storedpassword=localStorage.getItem("password");
+
+            const enteredusername=document.getElementById("un").value.trim();
+            const enteredpassword=document.getElementById("pw").value.trim();
+
+            const storedusername=storedfirstname+" "+storedlastname;
+           
+        if(!enteredusername || !enteredpassword){
+            alert("please fill in both username and password!")
+            return;
+        }
+        if(enteredusername===storedusername && enteredpassword===storedpassword){
+            alert(`Login Successful!\n Welcomeback ,${storedfirstname}`);
+            window.location.href="Ecommerce_WebApp.html";
+        }
+        else{
+            alert("Invalid username or Password!");
+        }
+        })
+  </script>
    
 </body>
 </html>
