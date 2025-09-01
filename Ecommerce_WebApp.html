@@ -446,9 +446,9 @@
 
     <div class="nav-items">
       <button class="navbtn ">Home</button>
-      <button class="navbtn ">About</button>
-      <button class="navbtn ">Sign In</button>
-      <button class="navbtn ">Sign Up</button>
+      <button class="navbtn" onclick="location.href='#Abt'">About</button>
+      <button class="navbtn " id="S1">Sign In</button>
+      <button class="navbtn " id="S2">Sign Up</button>
     </div>
 
     <div class="dropdown">          
@@ -659,7 +659,7 @@
     </div>
  </div>
 
-<div class="about">
+<div class="about" id="Abt">
   <div class="logos">
     <img src="./logo.png" alt="SHOPPING INFINITE.COM" class="lg">
     <img src="./logo2.png" alt="SHOPPING INFINITE.COM" class="lg">
@@ -695,7 +695,12 @@
   </div>
 </div>
 
-
+<script>
+  const s1=document.getElementById("S1")
+  s1.addEventListener("click",()=>{
+    window.location.href="Login.html"
+  })
+</script>
 
 
   </body>
