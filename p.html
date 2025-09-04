@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Background & Text Color</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-color: white;
+            color: black;
+            transition: 0.5s; /* Smooth animation */
+        }
+
+        /* Button style */
+        a.button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: blue;
+            color: white;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        a.button:hover {
+            background-color: darkblue;
+        }
+
+        /* When #dark is targeted → dark mode */
+        #dark:target {
+            background-color: black;
+            color: white;
+        }
+
+        /* Back to light mode */
+        #light:target {
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+<body id="light">
+    <h1>Welcome to Shopping Infinite</h1>
+    <p>Your favorite e-commerce store!</p>
+
+    <!-- Buttons -->
+    <a href="#dark" class="button">Dark Mode</a>
+    <a href="#light" class="button">Light Mode</a>
+</body>
+</html>

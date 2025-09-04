@@ -10,30 +10,148 @@
         text-align: center;
     }
     .lg{
-        height: 100px;
+        height: 90px;
+        margin-top: -20px;
     }
+    .logo1{
+        font-family: sans-serif;
+        font-size: 20px;
+    }
+    .user-details{
+        margin-left: 40px;
+        margin-top: 50px;
+        font-family: sans-serif;
+        font-size: 17px;
+    }
+    .input{
+        height: 35px;
+        width: 350px;
+        border: none;
+        background-color:white;
+        padding-left: 10px;
+        border: 1px solid rgb(90, 90, 186);
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .chekbox{
+        margin-left: 55px;
+        margin-top: 25px;
+        font-family: sans-serif;
+        font-size: 14px;
+        cursor: pointer;
+    }
+    .fbtn{
+        border: none;
+        color: #4461af;
+        background-color: transparent;
+        font-family: sans-serif;
+        font-size: 14px;
+        margin-left: 55px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    .fbtn:hover{
+    color: orangered;
+    text-decoration: underline;
+    }
+    .ltxt{
+        margin-top: 20px;
+    }
+    .sbtn{
+        padding: 15px 130px;
+        margin-left: 55px;
+        margin-top: 60px;
+        border: none;
+        border-radius: 10px;
+        font-family: sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        background-color: #4461af;
+        color: white;
+        cursor: pointer;
+    }
+    .sbtn:hover{
+        background-color: orangered;
+    }
+    .sup{
+        display: flex;
+        gap: 3px;
+        font-family: sans-serif;
+        font-size: 14px;
+        /* font-weight: bold; */
+        letter-spacing: 0.3px;
+        margin-left: 100px;
+        margin-top: 10px;
+    }
+    .sup1{
+        border: none;
+        background-color: transparent;
+        font-family: sans-serif;
+        font-size: 15px;
+        font-weight: bold;
+        letter-spacing: 0.3px;
+        color:#4461af;
+        cursor: pointer;        
+    }
+    .sup1:hover{
+        color:orangered;
+        text-decoration: underline;
+    }
+    .bd{
+        width: 450px;
+        padding: 10px;
+        border-radius: 10px;
+        margin-left: 20px;
+        box-shadow: 0px 0px 10px 1px rgb(215, 214, 214); 
+        background-color: white;   
+    }
+    .sign_in{
+        /* border: 2px solid black; */
+        width: 500px;
+        margin-left: 500px;
+        border-radius: 10px;
+        padding: 20px;
+        padding-bottom: 30px;
+        box-shadow: 0px 0px 7px 1px rgb(241, 238, 238); 
+        background-color: white;
+        height: 620px;
+    }
+    body{
+       background-color: #1C2D5C;
+       margin-top:30px;
+    }
+    
 </style>
 <body>
-    <div class="sign_i">
-        <div class="logo">
-            <img src="./logo2.png" alt="SHOPPING INFINITE" class="lg">
-        </div>
-        <div>
+<div class="bbody">
+
+    <div class="sign_in">
             <div class="logo">
-                <h3>Sign In</h3>
-                <p>Welcome back! Please enter your details</p>
+                <img src="./logo2.png" alt="SHOPPING INFINITE" class="lg">
             </div>
-            <p>User name or Email</p>
-            <input type="email" placeholder="Enter your User name or Email">
-            <p>Password</p>
-            <input type="password" placeholder="Please enter your password">
-            <input type="checkbox">
-            <label for="">Remember for 30 Days</label>
-            <button>Forgot password</button>
-            <button>Sign In</button>
-            <p>Dont have an account?</p>
-            <button>Sign up</button>         
-        </div>
-    </div>
+            <div class="bd">
+                <div class="logo logo1">
+                    <h3>Sign In</h3>
+                    <p>Welcome back! Please enter your details</p>
+                </div>
+                <div class="user-details ">
+                    <p>User name or Email</p>
+                    <input type="email" placeholder="Enter your user name or email" class="input" autocomplete="off">
+                    <p>Password</p>
+                    <input type="password" placeholder="Please enter your password" class="input" autocomplete="off">
+                </div>
+                <div class="chekbox">
+                    <input type="checkbox">
+                    <label for="checkbox">Remember for 30 Days</label>
+                    <button class="fbtn">Forgot password</button>
+                </div>
+                <button class="sbtn">Sign In</button>
+                <div class="sup">
+                    <p>Don't have an account?</p>
+                    <button class="sup1">Sign up</button> 
+                </div>        
+            </div> 
+    </div>     
+</div>
 </body>
 </html>
