@@ -3,106 +3,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Cart</title>
+    <title>My Cart</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
         }
-        .cart-container {
+
+        .top-nav {
             display: flex;
-            flex-direction: column;
-            gap: 15px;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0d6efd;
+            padding: 15px 30px;
+            color: white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
         }
+
+        .top-nav h1 {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .top-nav a {
+            text-decoration: none;
+            color: white;
+            background: #0056d2;
+            padding: 8px 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .top-nav a:hover {
+            background-color: #ffb703;
+            color: black;
+        }
+
+        #cart-container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
         .cart-item {
             display: flex;
-            gap: 15px;
-            border: 1px solid #ddd;
-            padding: 10px;
-            border-radius: 8px;
             align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
         }
+
         .cart-item img {
-            width: 120px;
-            height: 120px;
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
             object-fit: cover;
         }
-        .cart-item-details {
+
+        .cart-details {
             flex: 1;
+            margin-left: 15px;
         }
+
+        .cart-details h2 {
+            font-size: 18px;
+            margin: 0;
+            color: #0d6efd;
+        }
+
+        .cart-details p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .quantity {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity button {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .quantity button:hover {
+            background-color: #0056d2;
+        }
+
         .remove-btn {
-            background: red;
+            background-color: #dc3545;
             color: white;
             padding: 6px 12px;
             border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-        #totalPrice {
-            font-size: 18px;
-            font-weight: bold;
-            margin-top: 20px;
-        }
-        #backBtn {
-            background-color: blue;
-            color: white;
-            padding: 10px;
-            border: none;
             border-radius: 6px;
-            margin-top: 20px;
             cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .remove-btn:hover {
+            background-color: #b02a37;
+        }
+
+        #total {
+            text-align: right;
+            font-size: 20px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        #checkout-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 30px;
+            background-color: #28a745;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #checkout-btn:hover {
+            background-color: #1e7e34;
+        }
+
+        #empty-message {
+            text-align: center;
+            font-size: 18px;
+            color: red;
+            margin-top: 30px;
         }
     </style>
 </head>
 <body>
-    <h1>Your Cart 🛒</h1>
-    <div class="cart-container" id="cartItems"></div>
-    <p id="totalPrice">Total: ₹0</p>
-    <button id="backBtn" onclick="window.location.href='index.html'">⬅ Back to Products</button>
 
-    <script>
-        let cart = JSON.parse(localStorage.getItem("cart")) || [];
-        const cartItemsContainer = document.getElementById("cartItems");
-        const totalPriceElement = document.getElementById("totalPrice");
+<div class="top-nav">
+    <h1>My Cart 🛒</h1>
+    <a href="index.html">🏠 Back to Shop</a>
+</div>
 
-        function displayCart() {
-            cartItemsContainer.innerHTML = "";
-            let total = 0;
+<p id="empty-message" style="display:none;">Your cart is empty!</p>
+<div id="cart-container"></div>
+<p id="total"></p>
+<button id="checkout-btn" style="display:none;">Proceed to Checkout</button>
 
-            if (cart.length === 0) {
-                cartItemsContainer.innerHTML = "<p>Your cart is empty!</p>";
-                totalPriceElement.textContent = "Total: ₹0";
-                return;
-            }
+<script>
+    const cartContainer = document.getElementById("cart-container");
+    const totalEl = document.getElementById("total");
+    const checkoutBtn = document.getElementById("checkout-btn");
+    const emptyMessage = document.getElementById("empty-message");
 
-            cart.forEach(item => {
-                total += item.price * item.quantity;
+    let allProducts = JSON.parse(localStorage.getItem("allProducts")) || [];
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-                const cartItem = document.createElement("div");
-                cartItem.classList.add("cart-item");
+    function displayCart() {
+        cartContainer.innerHTML = "";
 
-                cartItem.innerHTML = `
-                    <img src="${item.image}" alt="${item.title}">
-                    <div class="cart-item-details">
-                        <h3>${item.title}</h3>
-                        <p>Price: ₹${item.price}</p>
-                        <p>Quantity: ${item.quantity}</p>
-                        <button class="remove-btn" onclick="removeFromCart(${item.id})">Remove</button>
-                    </div>
-                `;
-                cartItemsContainer.appendChild(cartItem);
-            });
-
-            totalPriceElement.textContent = "Total: ₹" + total;
+        if (cart.length === 0) {
+            emptyMessage.style.display = "block";
+            totalEl.textContent = "";
+            checkoutBtn.style.display = "none";
+            return;
+        } else {
+            emptyMessage.style.display = "none";
         }
 
-        function removeFromCart(productId) {
-            cart = cart.filter(item => item.id !== productId);
+        let total = 0;
+
+        cart.forEach(item => {
+            const product = allProducts.find(p => p.id === item.id);
+            if (!product) return;
+
+            total += product.price * item.quantity;
+
+            const cartItem = document.createElement("div");
+            cartItem.classList.add("cart-item");
+
+            cartItem.innerHTML = `
+                <img src="${product.image}" alt="${product.title}">
+                <div class="cart-details">
+                    <h2>${product.title}</h2>
+                    <p>Price: ₹${product.price}</p>
+                    <div class="quantity">
+                        <button onclick="updateQuantity(${product.id}, -1)">➖</button>
+                        <span>${item.quantity}</span>
+                        <button onclick="updateQuantity(${product.id}, 1)">➕</button>
+                    </div>
+                </div>
+                <button class="remove-btn" onclick="removeFromCart(${product.id})">Remove</button>
+            `;
+
+            cartContainer.appendChild(cartItem);
+        });
+
+        totalEl.textContent = `Total: ₹${total}`;
+        checkoutBtn.style.display = "block";
+    }
+
+    function updateQuantity(productId, change) {
+        const productInCart = cart.find(item => item.id === productId);
+        if (productInCart) {
+            productInCart.quantity += change;
+            if (productInCart.quantity <= 0) {
+                cart = cart.filter(item => item.id !== productId);
+            }
             localStorage.setItem("cart", JSON.stringify(cart));
             displayCart();
         }
+    }
 
+    function removeFromCart(productId) {
+        cart = cart.filter(item => item.id !== productId);
+        localStorage.setItem("cart", JSON.stringify(cart));
         displayCart();
-    </script>
+    }
+
+    displayCart();
+</script>
+
 </body>
 </html>
