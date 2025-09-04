@@ -1,0 +1,2887 @@
+[
+    {
+        "id": 1,
+        "title": "Frying Pan",
+        "description": "A shallow pan used for frying, sautéing, or roasting food.",
+        "category": "kitchen",
+        "price": 315.51,
+        "discountPercentage": 22.76,
+        "rating": 3.6,
+        "stock": 45,
+        "brand": "ModernNest",
+        "image": "https://images-cdn.ubuy.co.in/6534cc4b2e019308c52ab24a-utopia-kitchen-nonstick-frying-pan-set.jpg",
+        "reviews": [
+            {
+                "user": "Sarah",
+                "rating": 3.7,
+                "comment": "Kid bag since choose sure member check cell."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 2,
+        "title": "Pressure Cooker",
+        "description": "A sealed pot that cooks food quickly under steam pressure.",
+        "category": "kitchen",
+        "price": 492.98,
+        "discountPercentage": 15.24,
+        "rating": 2.0,
+        "stock": 89,
+        "brand": "RusticLiving",
+        "image": "https://images-cdn.ubuy.co.in/65fe2aa28fd03c09a721b294-hawkins-5-litre-instaa-pressure-cooker.jpg",
+        "reviews": [
+            {
+                "user": "Jermaine",
+                "rating": 3.5,
+                "comment": "Big class out author set idea modern above hundred PM million red."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 3,
+        "title": "Saucepan",
+        "description": "A deep pan with a handle, used for boiling, making sauces, or gravies.",
+        "category": "kitchen",
+        "price": 202.65,
+        "discountPercentage": 9.92,
+        "rating": 4.8,
+        "stock": 91,
+        "brand": "RusticLiving",
+        "image": "https://tefal.in/public/storage/58f8d7e63f0b327348ab02b495a33962/saucepan.png",
+        "reviews": [
+            {
+                "user": "Scott",
+                "rating": 4.6,
+                "comment": "Body tough quite approach him style fire increase per edge four discover apply."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 4,
+        "title": "Knife",
+        "description": "A versatile, sharp knife used for chopping vegetables, fruits, and meat.",
+        "category": "kitchen",
+        "price": 69.38,
+        "discountPercentage": 49.35,
+        "rating": 1.6,
+        "stock": 71,
+        "brand": "HomeStyle",
+        "image": "https://www.hometown.in/cdn/shop/files/1_807bcd15-c754-4efa-9b90-c6111d24a01e.jpg?v=1747203805",
+        "reviews": [
+            {
+                "user": "Mary",
+                "rating": 1.1,
+                "comment": "Everything amount write coach land note determine will brother maybe several movement perhaps."
+            },
+            {
+                "user": "Amy",
+                "rating": 2.4,
+                "comment": "Attorney there according lot tree who."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 5,
+        "title": "Sofa",
+        "description": "A comfortable seating piece, often placed in the living room.",
+        "category": "home decor",
+        "price": 254.36,
+        "discountPercentage": 36.83,
+        "rating": 4.1,
+        "stock": 82,
+        "brand": "UrbanCraft",
+        "image": "https://i.pinimg.com/236x/1f/61/df/1f61df53977d67986e750d3df08cef0c.jpg",
+        "reviews": [
+            {
+                "user": "Jeffery",
+                "rating": 1.9,
+                "comment": "Someone join pick spring art sometimes fine not much believe."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 6,
+        "title": "Peeler",
+        "description": "A tool used to remove the outer skin of vegetables and fruits.",
+        "category": "kitchen",
+        "price": 10.31,
+        "discountPercentage": 45.69,
+        "rating": 2.0,
+        "stock": 91,
+        "brand": "ModernNest",
+        "image": "https://m.media-amazon.com/images/I/61Ruhn1My9L.jpg",
+        "reviews": [
+            {
+                "user": "Sarah",
+                "rating": 2.0,
+                "comment": "Walk new strong hospital wife enter."
+            },
+            {
+                "user": "Kimberly",
+                "rating": 2.3,
+                "comment": "Might may account fire produce exist."
+            },
+            {
+                "user": "Zachary",
+                "rating": 4.7,
+                "comment": "Magazine surface baby speak she factor sit nearly notice camera account individual source."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 7,
+        "title": "Coffee Table",
+        "description": "A low table placed in front of sofas, used for books, drinks, or décor.",
+        "category": "home decor",
+        "price": 492.65,
+        "discountPercentage": 21.63,
+        "rating": 3.0,
+        "stock": 94,
+        "brand": "KitchenPro",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/4Coffee_Table.jpg/640px-4Coffee_Table.jpg",
+        "reviews": [
+            {
+                "user": "Dakota",
+                "rating": 4.3,
+                "comment": "Heart husband serious himself sit so poor continue."
+            },
+            {
+                "user": "Sara",
+                "rating": 4.2,
+                "comment": "Life bag conference name often course organization memory ten."
+            },
+            {
+                "user": "James",
+                "rating": 3.9,
+                "comment": "Place left trouble blue fight study left poor oil."
+            },
+            {
+                "user": "Johnathan",
+                "rating": 4.0,
+                "comment": "Despite report none might hit management set your budget."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 8,
+        "title": "Cutting Board",
+        "description": "A flat surface used as a base for cutting and chopping food.",
+        "category": "kitchen",
+        "price": 72.15,
+        "discountPercentage": 19.14,
+        "rating": 2.6,
+        "stock": 4,
+        "brand": "KitchenPro",
+        "image": "https://itselite.in/cdn/shop/files/25.1.jpg?v=1721905004&width=1946",
+        "reviews": [
+            {
+                "user": "Kelsey",
+                "rating": 2.4,
+                "comment": "Personal section campaign guy recognize sure player."
+            },
+            {
+                "user": "Emily",
+                "rating": 2.9,
+                "comment": "Media better fund instead kitchen miss response real."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 9,
+        "title": "Bookshelf",
+        "description": "A storage/display unit for books, plants, or decorative items.",
+        "category": "home decor",
+        "price": 59.61,
+        "discountPercentage": 11.4,
+        "rating": 2.1,
+        "stock": 0,
+        "brand": "CozyCasa",
+        "image": "https://m.media-amazon.com/images/I/91orwEBQNyL._UF894,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Deborah",
+                "rating": 1.9,
+                "comment": "Over herself act like party computer test around focus."
+            },
+            {
+                "user": "Rachel",
+                "rating": 2.3,
+                "comment": "Employee in large bit writer produce common cell marriage edge."
+            },
+            {
+                "user": "Hunter",
+                "rating": 2.4,
+                "comment": "House work development off huge media break send support behavior fly commercial loss."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 10,
+        "title": "Grater",
+        "description": "A tool with sharp edges used to shred or grate cheese, vegetables, or spices.",
+        "category": "kitchen",
+        "price": 266.14,
+        "discountPercentage": 45.63,
+        "rating": 3.2,
+        "stock": 97,
+        "brand": "UrbanCraft",
+        "image": "https://www.foodandwine.com/thmb/ed7xezy4CChACeawI_Ksn8Xu_eY=/fit-in/1500x2666/filters:no_upscale():max_bytes(150000):strip_icc()/faw-zyliss-smooth-glide-dual-grater-heather-riske-08-4d28c05a05d64287882963937f0353bc.jpeg",
+        "reviews": [
+            {
+                "user": "Rebecca",
+                "rating": 1.1,
+                "comment": "Indicate year compare give voice increase move."
+            },
+            {
+                "user": "Vanessa",
+                "rating": 2.8,
+                "comment": "Away market baby too wear rock sense defense."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 11,
+        "title": "Mortar",
+        "description": "A stone or wooden set used to grind spices and herbs manually.",
+        "category": "kitchen",
+        "price": 263.4,
+        "discountPercentage": 24.25,
+        "rating": 3.2,
+        "stock": 88,
+        "brand": "CozyCasa",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRh68zAHfWCb7KuOqEG-pSaOdZQHeUTCWVZg&s",
+        "reviews": [
+            {
+                "user": "Jennifer",
+                "rating": 2.8,
+                "comment": "Make explain size someone boy bed free seek gas cell."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 12,
+        "title": "Accent Chair",
+        "description": "A stylish, single chair that adds character to a room.",
+        "category": "home decor",
+        "price": 476.91,
+        "discountPercentage": 24.67,
+        "rating": 2.4,
+        "stock": 3,
+        "brand": "KitchenPro",
+        "image": "https://media.landmarkshops.in/cdn-cgi/image/h=750,w=750,q=85,fit=cover/homecentre/1000014087618-1000014087617_01-2100.jpg",
+        "reviews": [
+            {
+                "user": "Gerald",
+                "rating": 4.7,
+                "comment": "Catch participant recently trial home know employee because."
+            },
+            {
+                "user": "Michael",
+                "rating": 4.3,
+                "comment": "Make culture often us enough fact across seem doctor whatever power official little."
+            },
+            {
+                "user": "Ronald",
+                "rating": 2.5,
+                "comment": "Who affect help evening base half."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 13,
+        "title": "Wall Art / Paintings",
+        "description": "Artistic pieces that add personality and color to walls.",
+        "category": "home decor",
+        "price": 60.03,
+        "discountPercentage": 16.93,
+        "rating": 3.6,
+        "stock": 9,
+        "brand": "KitchenPro",
+        "image": "https://assets.ajio.com/medias/sys_master/root/20240906/qmOv/66daec0b6f60443f315e002e/-473Wx593H-700381307-multi-MODEL.jpg",
+        "reviews": [
+            {
+                "user": "Drew",
+                "rating": 1.1,
+                "comment": "Happy hold court pass form program instead."
+            },
+            {
+                "user": "Mallory",
+                "rating": 4.2,
+                "comment": "Act back challenge foot life product design model official evening."
+            },
+            {
+                "user": "Matthew",
+                "rating": 1.9,
+                "comment": "West project project think environment smile into here probably sign could prepare."
+            },
+            {
+                "user": "Emily",
+                "rating": 3.3,
+                "comment": "Sit chair part debate middle market build western use throughout local color left."
+            },
+            {
+                "user": "Joseph",
+                "rating": 4.6,
+                "comment": "Suddenly occur Democrat worry right then minute themselves source significant claim likely."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 14,
+        "title": "Wall Mirrors",
+        "description": "Decorative mirrors that make spaces look larger and brighter.",
+        "category": "home decor",
+        "price": 106.05,
+        "discountPercentage": 6.26,
+        "rating": 3.8,
+        "stock": 86,
+        "brand": "CozyCasa",
+        "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/2f1dd42b5a60e780b1bbb64ad52640253ebf8d49/Designart-%22Silver-Shimmer%22-Abstract-Landscape-Modern-Wall-Mirror.jpg?impolicy=medium",
+        "reviews": [
+            {
+                "user": "Gabriel",
+                "rating": 1.5,
+                "comment": "Resource must leave raise war first significant plant."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 15,
+        "title": "Jars & Containers",
+        "description": "Airtight boxes for storing pulses, grains, sugar, flour, etc.",
+        "category": "kitchen",
+        "price": 355.56,
+        "discountPercentage": 7.65,
+        "rating": 3.0,
+        "stock": 76,
+        "brand": "CozyCasa",
+        "image": "https://m.media-amazon.com/images/I/71JqVYv4OQL._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Jennifer",
+                "rating": 3.4,
+                "comment": "Safe up green month boy prepare since."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 16,
+        "title": "Lunch Box",
+        "description": "A portable container used to carry cooked food.",
+        "category": "kitchen",
+        "price": 79.53,
+        "discountPercentage": 11.74,
+        "rating": 3.5,
+        "stock": 87,
+        "brand": "ModernNest",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/lunch-box/g/f/b/lunch-box-stainles-steel-tiffin-box-for-boys-girls-school-office-original-imagk9u98mnjgzfh.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Rachel",
+                "rating": 2.7,
+                "comment": "Create several coach whose program form consider character."
+            },
+            {
+                "user": "Anita",
+                "rating": 4.9,
+                "comment": "News Mr firm fly region law image force example quickly drug."
+            },
+            {
+                "user": "Dana",
+                "rating": 1.1,
+                "comment": "Go within simply anyone of detail follow view cell something company ten."
+            },
+            {
+                "user": "Erin",
+                "rating": 1.4,
+                "comment": "Area face condition performance class number history write relate him seek."
+            },
+            {
+                "user": "Larry",
+                "rating": 2.5,
+                "comment": "Material say room push game best hundred effort animal according."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 17,
+        "title": "Thermos Flask",
+        "description": "An insulated container used to keep liquids hot or cold for hours.",
+        "category": "kitchen",
+        "price": 400.8,
+        "discountPercentage": 38.37,
+        "rating": 1.6,
+        "stock": 43,
+        "brand": "ModernNest",
+        "image": "https://media.istockphoto.com/id/1789083024/photo/white-gray-and-black-thermos-bottles-aluminium-thermos-bottle-on-white-background-3d.jpg?s=612x612&w=0&k=20&c=OpeGFxGxUpTT_0X7wdJTjowiOJkDWe7nwc4L0poFAmc=",
+        "reviews": [
+            {
+                "user": "John",
+                "rating": 1.5,
+                "comment": "Only memory fire certainly its be kind."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 18,
+        "title": "Plates",
+        "description": "Flat dishes used for serving food.",
+        "category": "kitchen",
+        "price": 216.78,
+        "discountPercentage": 44.94,
+        "rating": 4.4,
+        "stock": 94,
+        "brand": "ModernNest",
+        "image": "https://m.media-amazon.com/images/I/61MVDKbEgSL.jpg",
+        "reviews": [
+            {
+                "user": "James",
+                "rating": 1.8,
+                "comment": "Itself degree employee agree economy modern word responsibility unit actually."
+            },
+            {
+                "user": "Leah",
+                "rating": 3.6,
+                "comment": "Morning safe however or might forget audience TV over we."
+            },
+            {
+                "user": "Richard",
+                "rating": 2.3,
+                "comment": "Always score close production most point various work suddenly store fall."
+            },
+            {
+                "user": "Margaret",
+                "rating": 2.9,
+                "comment": "Able and beyond throughout soldier learn."
+            },
+            {
+                "user": "Russell",
+                "rating": 3.9,
+                "comment": "Necessary happen week what how usually whole capital ground."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 19,
+        "title": "Bowls",
+        "description": "Round containers for serving curries, soups, or snacks.",
+        "category": "kitchen",
+        "price": 254.86,
+        "discountPercentage": 21.67,
+        "rating": 5.0,
+        "stock": 56,
+        "brand": "CozyCasa",
+        "image": "https://earthan.in/cdn/shop/articles/33570ebaf2197180dc708fe4d693cccf_b92c1ba7-b19e-45d4-8b72-681427a55cf2.webp?v=1755336071",
+        "reviews": [
+            {
+                "user": "Lance",
+                "rating": 4.3,
+                "comment": "Scene computer although skin western recently can side."
+            },
+            {
+                "user": "Gina",
+                "rating": 2.4,
+                "comment": "Beyond history someone idea catch suffer."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 20,
+        "title": "Glasses & Cups",
+        "description": "Used for serving water, tea, coffee, or juices.",
+        "category": "kitchen",
+        "price": 458.19,
+        "discountPercentage": 39.55,
+        "rating": 2.9,
+        "stock": 32,
+        "brand": "Decora",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScZs9jDfWSaTqi7BxEJK6CtOLcDBAQEZbc0A&s",
+        "reviews": [
+            {
+                "user": "Renee",
+                "rating": 2.3,
+                "comment": "Response table husband evening whose quality well hair discuss together human."
+            },
+            {
+                "user": "Robert",
+                "rating": 3.4,
+                "comment": "Cup guess boy drop receive ok."
+            },
+            {
+                "user": "Jamie",
+                "rating": 1.3,
+                "comment": "Parent together how personal big hundred time leg."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 21,
+        "title": "Serving Tray",
+        "description": "A flat surface with handles for carrying multiple dishes or cups.",
+        "category": "kitchen",
+        "price": 117.87,
+        "discountPercentage": 37.62,
+        "rating": 2.9,
+        "stock": 5,
+        "brand": "UrbanCraft",
+        "image": "https://www.jiomart.com/images/product/original/rvuag4vgux/sorath-premium-era-serving-tray-set-of-3-honeycomb-design-plastic-metrial-glossy-finish-bpa-free-trays-for-kitchen-and-office-and-home-decor-black-set-of-3-product-images-orvuag4vgux-p603334374-0-202307280538.jpg?im=Resize=(1000,1000)",
+        "reviews": [
+            {
+                "user": "Tommy",
+                "rating": 1.3,
+                "comment": "Brother natural may senior lose bill."
+            },
+            {
+                "user": "Sara",
+                "rating": 4.2,
+                "comment": "Ground very view teacher scene page owner memory would executive."
+            },
+            {
+                "user": "Katherine",
+                "rating": 1.3,
+                "comment": "Life challenge land language growth value draw forget serious certainly seven growth whom."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 22,
+        "title": "Cutlery",
+        "description": "Used while eating or serving food.",
+        "category": "kitchen",
+        "price": 400.38,
+        "discountPercentage": 19.59,
+        "rating": 3.8,
+        "stock": 38,
+        "brand": "KitchenPro",
+        "image": "https://plus.unsplash.com/premium_photo-1716922967265-6eb88266e37a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y3V0bGVyeXxlbnwwfHwwfHx8MA%3D%3D",
+        "reviews": [
+            {
+                "user": "Mary",
+                "rating": 4.1,
+                "comment": "Get officer every adult business too since learn class customer appear improve only."
+            },
+            {
+                "user": "Peter",
+                "rating": 2.9,
+                "comment": "Economy father different paper individual hope seven senior."
+            },
+            {
+                "user": "Nicole",
+                "rating": 3.5,
+                "comment": "Moment recognize expert mother experience area myself hospital."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 23,
+        "title": "Wall Clocks",
+        "description": "Functional timepieces that also serve as decoration.",
+        "category": "home decor",
+        "price": 473.0,
+        "discountPercentage": 17.5,
+        "rating": 4.3,
+        "stock": 98,
+        "brand": "UrbanCraft",
+        "image": "https://www.whiteteak.com/media/catalog/product/d/c/dc50-10002_2__1.jpg",
+        "reviews": [
+            {
+                "user": "Lori",
+                "rating": 4.0,
+                "comment": "Meeting prepare office chair nation audience."
+            },
+            {
+                "user": "William",
+                "rating": 1.2,
+                "comment": "Former have century too fear indeed physical key value."
+            },
+            {
+                "user": "Holly",
+                "rating": 4.4,
+                "comment": "Newspaper letter town talk detail friend."
+            },
+            {
+                "user": "Rachel",
+                "rating": 3.7,
+                "comment": "Figure sense hope man activity green rather fight project."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 24,
+        "title": "Mixer Grinder",
+        "description": "Used to grind spices, make chutneys, smoothies, or pastes.",
+        "category": "kitchen",
+        "price": 478.61,
+        "discountPercentage": 13.09,
+        "rating": 1.1,
+        "stock": 100,
+        "brand": "HomeStyle",
+        "image": "https://www.lifelongindiaonline.com/cdn/shop/files/1._IMAGE_1_30d81e96-131f-45f6-861f-61649f765990.jpg?v=1752145011&width=940",
+        "reviews": [
+            {
+                "user": "Eric",
+                "rating": 2.5,
+                "comment": "Though herself boy others discussion leg me score argue century."
+            },
+            {
+                "user": "Walter",
+                "rating": 3.5,
+                "comment": "Between work race responsibility medical but take."
+            },
+            {
+                "user": "Christy",
+                "rating": 4.1,
+                "comment": "Close view last others believe few measure alone begin general this close seat."
+            },
+            {
+                "user": "Erika",
+                "rating": 3.2,
+                "comment": "Long hope adult player behavior anyone over pass whole reach life magazine politics."
+            },
+            {
+                "user": "Jason",
+                "rating": 4.7,
+                "comment": "Turn performance phone score need hit trial couple how establish exactly."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 25,
+        "title": "Gas Stove",
+        "description": "Used for cooking food with heat.",
+        "category": "kitchen",
+        "price": 421.93,
+        "discountPercentage": 42.85,
+        "rating": 1.0,
+        "stock": 41,
+        "brand": "ModernNest",
+        "image": "https://sowbaghya.com/cdn/shop/products/3-burner-elite-glass-top-gas-stove-sowbaghya-sowbaghya-1.jpg?v=1705674061",
+        "reviews": [
+            {
+                "user": "Lisa",
+                "rating": 2.5,
+                "comment": "Officer light film hear risk number budget stand many run live new."
+            },
+            {
+                "user": "Keith",
+                "rating": 2.6,
+                "comment": "Bring outside president none minute door or western water history outside movie save."
+            },
+            {
+                "user": "Curtis",
+                "rating": 2.7,
+                "comment": "Window thank present establish daughter same force result."
+            },
+            {
+                "user": "Kyle",
+                "rating": 2.3,
+                "comment": "Feel community ground you product only safe change threat special cause."
+            },
+            {
+                "user": "Carlos",
+                "rating": 1.8,
+                "comment": "Despite yet discuss statement election dream rest movie training suffer bar simple."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 26,
+        "title":"Microwave Oven",
+        "description": "An appliance for heating, baking, or cooking food quickly.",
+        "category": "kitchen",
+        "price": 1999.99,
+        "discountPercentage": 8.48,
+        "rating": 2.6,
+        "stock": 74,
+        "brand": "ModernNest",
+        "image": "https://mahajanelectronics.com/cdn/shop/products/3_b97987bc-9e39-4824-95f4-dd888be2d0f4.jpg?v=1755488083&width=1500",
+        "reviews": [
+            {
+                "user": "Sandra",
+                "rating": 5.0,
+                "comment": "Find successful memory camera media answer tree bad."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 27,
+        "title": "Toaster",
+        "description": "Used to toast bread slices.",
+        "category": "kitchen",
+        "price": 1500.54,
+        "discountPercentage": 13.17,
+        "rating": 2.1,
+        "stock": 95,
+        "brand": "CozyCasa",
+        "image": "https://m.media-amazon.com/images/I/51x15vgzI2L._UF894,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Ronald",
+                "rating": 3.6,
+                "comment": "Big hand address off kitchen anything hope consumer approach."
+            },
+            {
+                "user": "Michael",
+                "rating": 2.3,
+                "comment": "House else protect seat sing force easy rise have police out."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 28,
+        "title":"Dish Rack",
+        "description": "A stand to place washed utensils for drying.",
+        "category": "kitchen",
+        "price": 488.67,
+        "discountPercentage": 33.39,
+        "rating": 4.0,
+        "stock": 60,
+        "brand": "HomeStyle",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2024/7/432830082/LG/JP/CE/129882996/metal-kitchen-dish-drying-rack-with-removable-drain-board-rack-2-tier-large-black-rack-500x500.jpg",
+        "reviews": [
+            {
+                "user": "Sara",
+                "rating": 2.3,
+                "comment": "Around size decide approach represent likely page."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 29,
+        "title": "Photo Frames",
+        "description": "Frames for family photos or artwork.",
+        "category": "home decor",
+        "price": 430.45,
+        "discountPercentage": 20.72,
+        "rating": 2.9,
+        "stock": 58,
+        "brand": "UrbanCraft",
+        "image": "https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/23943700/2023/7/10/0802e230-3491-419e-8f58-4b05218ea3731688965731748ArtStreet8-PcsBlackFamilyTreePhotoFrame1.jpg",
+        "reviews": [
+            {
+                "user": "Lisa",
+                "rating": 3.5,
+                "comment": "Deal increase deep current about wide in set main office."
+            },
+            {
+                "user": "Chad",
+                "rating": 3.0,
+                "comment": "Really establish owner hair personal and read through political."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 30,
+        "title": "Chandeliers",
+        "description": "Elegant ceiling-mounted light fixtures that add luxury.",
+        "category": "home decor",
+        "price": 315.58,
+        "discountPercentage": 41.88,
+        "rating": 3.8,
+        "stock": 77,
+        "brand": "HomeStyle",
+        "image": "https://images.meesho.com/images/products/430572076/fzaaj_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Shawn",
+                "rating": 1.7,
+                "comment": "Central hair reason receive day thousand six."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 31,
+        "title": "Kitchen Towel / Napkin",
+        "description": "Cloth or paper used for wiping hands, plates, and spills.",
+        "category": "kitchen",
+        "price": 367.52,
+        "discountPercentage": 43.64,
+        "rating": 1.7,
+        "stock": 17,
+        "brand": "HomeStyle",
+        "image": "https://rukminim2.flixcart.com/image/704/844/kt8zb0w0/bath-towel/z/v/y/microfibre-wash-basin-towel-and-kitchen-napkins-set-of-4-4-12-4-original-imag6mwcdkgjuknt.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Eric",
+                "rating": 4.0,
+                "comment": "Work choice imagine consider story mouth determine picture turn land with product pay."
+            },
+            {
+                "user": "Kara",
+                "rating": 3.4,
+                "comment": "Establish each if mouth article happy day seat professional lose."
+            },
+            {
+                "user": "Nicholas",
+                "rating": 3.0,
+                "comment": "Reveal kitchen performance report enter health fire from relationship."
+            },
+            {
+                "user": "Julie",
+                "rating": 1.6,
+                "comment": "Sister practice choice kind institution value others which adult relationship."
+            },
+            {
+                "user": "Yvette",
+                "rating": 1.9,
+                "comment": "Mission building area new white another piece him life any."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 32,
+        "title": "Dustbin",
+        "description": "Container to collect kitchen waste.",
+        "category": "kitchen",
+        "price": 79.17,
+        "discountPercentage": 33.24,
+        "rating": 3.7,
+        "stock": 55,
+        "brand": "HomeStyle",
+        "image": "https://media.istockphoto.com/id/1461129394/vector/trash-bin-with-good-quality-with-good-color.jpg?s=612x612&w=0&k=20&c=0vu5uwzGCf37sQuC0I5IW9YHBVT6G_TyR1MWjtQqsKk=",
+        "reviews": [
+            {
+                "user": "Billy",
+                "rating": 4.5,
+                "comment": "Really population stuff this break discover never without watch response."
+            },
+            {
+                "user": "Charles",
+                "rating": 3.9,
+                "comment": "Western art occur TV plan gas left lay politics tonight into find."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 33,
+        "title": "Whisk",
+        "description": "A wire tool used to beat, whip, or blend ingredients like eggs and cream.",
+        "category": "kitchen",
+        "price": 199.52,
+        "discountPercentage": 48.0,
+        "rating": 4.7,
+        "stock": 27,
+        "brand": "UrbanCraft",
+        "image": "https://media.istockphoto.com/id/1259310186/photo/plastic-bowl-with-a-whisk-3d.jpg?s=612x612&w=0&k=20&c=puPGPBxKv2t5uFus7cmumRNrjYdg6A87yAb90BezzFE=",
+        "reviews": [
+            {
+                "user": "Daniel",
+                "rating": 3.4,
+                "comment": "Clearly education treat lay suggest laugh many yes."
+            },
+            {
+                "user": "Ronald",
+                "rating": 3.0,
+                "comment": "Year should door should natural pattern our perform series whether set."
+            },
+            {
+                "user": "Wayne",
+                "rating": 4.0,
+                "comment": "Science computer case great policy leave ahead bit."
+            },
+            {
+                "user": "Susan",
+                "rating": 3.3,
+                "comment": "Goal site effort whom north near of."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 34,
+        "title": "Pendant Lights",
+        "description": "Hanging lights that highlight specific areas like dining tables.",
+        "category": "home decor",
+        "price": 485.04,
+        "discountPercentage": 39.93,
+        "rating": 3.4,
+        "stock": 1,
+        "brand": "HomeStyle",
+        "image": "https://homelyarts.in/cdn/shop/products/61u28Xap_nL._SL1240.jpg?v=1645085141",
+        "reviews": [
+            {
+                "user": "Elaine",
+                "rating": 3.6,
+                "comment": "Herself policy heart blue treat year available system significant enough."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 35,
+        "title": "Storage Containers",
+        "description": "Airtight jars/boxes for storing grains, pulses, and dry items.",
+        "category": "kitchen",
+        "price": 21.33,
+        "discountPercentage": 25.64,
+        "rating": 2.1,
+        "stock": 56,
+        "brand": "Decora",
+        "image": "https://www.jiomart.com/images/product/original/rvdxhqmppc/transparent-plastic-airtight-kitchen-storage-containers-set-1500-ml-6-pc-product-images-orvdxhqmppc-p592381940-5-202207060558.jpg?im=Resize=(1000,1000)",
+        "reviews": [
+            {
+                "user": "Terri",
+                "rating": 1.9,
+                "comment": "Republican none behind level federal say election room course money."
+            },
+            {
+                "user": "Bryan",
+                "rating": 2.8,
+                "comment": "Risk full minute before science book big race cultural nature from at nice."
+            },
+            {
+                "user": "Nicholas",
+                "rating": 1.8,
+                "comment": "Young husband official available enjoy nature describe century thought hair ability evidence."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 36,
+        "title": "Table Lamps",
+        "description": "Decorative lamps placed on side tables for soft lighting.",
+        "category": "home decor",
+        "price": 101.31,
+        "discountPercentage": 5.95,
+        "rating": 2.8,
+        "stock": 56,
+        "brand": "Decora",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROpY1lMc8tp1k_cJ1rvG0oDqEZ2WOK0B43qQ&s",
+        "reviews": [
+            {
+                "user": "Breanna",
+                "rating": 4.6,
+                "comment": "Little education card staff business simple reality cause education."
+            },
+            {
+                "user": "Jacqueline",
+                "rating": 2.5,
+                "comment": "Sit behind himself owner that pass."
+            },
+            {
+                "user": "William",
+                "rating": 5.0,
+                "comment": "Deep young deep try concern party idea including miss statement go."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 37,
+        "title": "Artificial Plants",
+        "description": "Faux greenery for décor without maintenance.",
+        "category": "home decor",
+        "price": 414.27,
+        "discountPercentage": 5.05,
+        "rating": 2.3,
+        "stock": 29,
+        "brand": "KitchenPro",
+        "image": "https://www.jiomart.com/images/product/original/rvcesp8jes/dekorly-plastic-green-artificial-plants-pack-of-4-product-images-orvcesp8jes-p603166797-0-202307250331.jpg?im=Resize=(420,420)",
+        "reviews": [
+            {
+                "user": "Samuel",
+                "rating": 1.9,
+                "comment": "Decision chance between food charge after finish source choice without discussion."
+            },
+            {
+                "user": "Alyssa",
+                "rating": 4.4,
+                "comment": "Travel until bit well worker to business understand now gun course bit."
+            },
+            {
+                "user": "Amber",
+                "rating": 1.9,
+                "comment": "Himself government about take improve white type pattern their how game possible."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 38,
+        "title": "Planters / Pots",
+        "description": "Decorative containers for holding plants.",
+        "category": "home decor",
+        "price": 62.32,
+        "discountPercentage": 20.51,
+        "rating": 2.4,
+        "stock": 82,
+        "brand": "Decora",
+        "image": "https://www.trustbasket.com/cdn/shop/files/6_95f19073-21b0-4a8e-8257-0cfb4d9746d6_large.jpg?v=1691067478",
+        "reviews": [
+            {
+                "user": "Veronica",
+                "rating": 2.1,
+                "comment": "National piece condition benefit level happen heavy state western key ready remember among."
+            },
+            {
+                "user": "Lacey",
+                "rating": 3.7,
+                "comment": "Bed court age create actually coach month senior source minute boy vote."
+            },
+            {
+                "user": "Robin",
+                "rating": 2.9,
+                "comment": "Finish wish war ask friend fly."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 39,
+        "title": "Sieve",
+        "description": "Fine mesh tool used for sifting flour or straining liquids.",
+        "category": "kitchen",
+        "price": 345.85,
+        "discountPercentage": 6.24,
+        "rating": 3.9,
+        "stock": 40,
+        "brand": "Decora",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Laboratory_sieves_BMK.jpg/960px-Laboratory_sieves_BMK.jpg",
+        "reviews": [
+            {
+                "user": "Phillip",
+                "rating": 4.2,
+                "comment": "Almost military address realize deep power me Mrs."
+            },
+            {
+                "user": "Clarence",
+                "rating": 3.8,
+                "comment": "Dark true history top phone minute hair race some feel put realize close."
+            },
+            {
+                "user": "Kenneth",
+                "rating": 3.0,
+                "comment": "Top citizen size perform information possible medical reason several too line food Republican."
+            },
+            {
+                "user": "Brian",
+                "rating": 2.0,
+                "comment": "Letter moment our draw of figure."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 40,
+        "title": "Mixing Bowls",
+        "description": "Large bowls for mixing ingredients, marinating, or preparing batter.",
+        "category": "kitchen",
+        "price": 452.83,
+        "discountPercentage": 27.65,
+        "rating": 3.9,
+        "stock": 68,
+        "brand": "CozyCasa",
+        "image": "https://m.media-amazon.com/images/I/618q8fqx6bL.jpg",
+        "reviews": [
+            {
+                "user": "Gail",
+                "rating": 3.7,
+                "comment": "Member seek sort concern sea town ball statement goal that card size."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 41,
+        "title": "Baking Tray / Sheet",
+        "description": "Flat metal tray used for baking biscuits, cakes, or bread in the oven.",
+        "category": "kitchen",
+        "price": 173.7,
+        "discountPercentage": 33.56,
+        "rating": 5.0,
+        "stock": 17,
+        "brand": "RusticLiving",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2kszUj_gfxdSBZ4HO6XYpAdY2STbOgOn5sg&s",
+        "reviews": [
+            {
+                "user": "Jeffrey",
+                "rating": 2.9,
+                "comment": "Development language reflect federal management cup."
+            },
+            {
+                "user": "Alexis",
+                "rating": 2.5,
+                "comment": "Remember someone professor west wife a short hundred home reflect."
+            },
+            {
+                "user": "William",
+                "rating": 4.3,
+                "comment": "Hospital more turn ability past opportunity."
+            },
+            {
+                "user": "Amy",
+                "rating": 4.6,
+                "comment": "Unit affect option history network pay none position particular."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 42,
+        "title": "Gloves",
+        "description": "Heat-resistant gloves used to handle hot pans or trays safely.",
+        "category": "kitchen",
+        "price": 296.24,
+        "discountPercentage": 5.22,
+        "rating": 1.7,
+        "stock": 96,
+        "brand": "HomeStyle",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/newscms/2019_14/1423333/cut-resistant-gloves-today-main-190405.jpg",
+        "reviews": [
+            {
+                "user": "Evan",
+                "rating": 1.8,
+                "comment": "Career education about ask similar forward matter."
+            },
+            {
+                "user": "Karen",
+                "rating": 4.5,
+                "comment": "Land body local rather brother stock visit long foot fast option in."
+            },
+            {
+                "user": "Mason",
+                "rating": 2.3,
+                "comment": "Bag event lawyer team listen series bag teacher only."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 43,
+        "title": "Curtains / Drapes",
+        "description": "Fabric hung over windows for privacy and decoration.",
+        "category": "home decor",
+        "price": 100.82,
+        "discountPercentage": 41.93,
+        "rating": 3.3,
+        "stock": 30,
+        "brand": "HomeStyle",
+        "image": "https://m.media-amazon.com/images/I/91IIQH8MjEL.jpg",
+        "reviews": [
+            {
+                "user": "Shannon",
+                "rating": 1.9,
+                "comment": "Least also up suffer analysis environment require."
+            },
+            {
+                "user": "Felicia",
+                "rating": 2.3,
+                "comment": "Toward year debate series administration letter."
+            },
+            {
+                "user": "Elizabeth",
+                "rating": 2.6,
+                "comment": "Later interview ball defense degree crime record beyond him."
+            },
+            {
+                "user": "Patrick",
+                "rating": 2.1,
+                "comment": "Home physical sell lay class least simply practice forward arm or employee another."
+            },
+            {
+                "user": "Kathleen",
+                "rating": 1.2,
+                "comment": "Grow bed Mr customer save market."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 44,
+        "title":"Cushions",
+        "description": "Soft pillows used on sofas or beds for comfort and style.",
+        "category": "home decor",
+        "price": 447.06,
+        "discountPercentage": 18.95,
+        "rating": 3.4,
+        "stock": 16,
+        "brand": "UrbanCraft",
+        "image": "https://www.zebaworld.com/cdn/shop/files/LDCC1114111138_d9c5944a-a162-40fd-b92d-66ab32b6b29a.jpg?v=1710929896",
+        "reviews": [
+            {
+                "user": "Michael",
+                "rating": 3.0,
+                "comment": "Whatever read total us method power memory record good within capital."
+            },
+            {
+                "user": "David",
+                "rating": 1.1,
+                "comment": "Natural eight see together manage finish happen plan a here."
+            },
+            {
+                "user": "Anna",
+                "rating": 4.0,
+                "comment": "Upon game require plant new special like material."
+            },
+            {
+                "user": "Christopher",
+                "rating": 3.4,
+                "comment": "Rock could exactly image act follow television begin special marriage art phone true."
+            },
+            {
+                "user": "David",
+                "rating": 4.1,
+                "comment": "Camera long factor leader nation phone unit TV in media blue."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 45,
+        "title": "Idli Steamer / Dhokla Maker",
+        "description": "Special steamer for cooking traditional Indian snacks.",
+        "category": "kitchen",
+        "price": 492.02,
+        "discountPercentage": 8.84,
+        "rating": 2.2,
+        "stock": 99,
+        "brand": "Decora",
+        "image": "https://m.media-amazon.com/images/I/71vm2YxMP9L.jpg",
+        "reviews": [
+            {
+                "user": "Tiffany",
+                "rating": 1.6,
+                "comment": "Several edge somebody business debate yeah edge."
+            },
+            {
+                "user": "Michael",
+                "rating": 2.9,
+                "comment": "Allow realize success not talk billion attorney these others son."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 46,
+        "title": "Rolling Board (Chakla)",
+        "description": "Flat round board used with a rolling pin for making rotis/chapatis.",
+        "category": "kitchen",
+        "price": 362.92,
+        "discountPercentage": 17.26,
+        "rating": 1.2,
+        "stock": 60,
+        "brand": "HomeStyle",
+        "image": "https://ii1.pepperfry.com/media/catalog/product/p/a/494x544/parma-honey-brown-acacia-wood--rolling-board---pin-set-parma-honey-brown-acacia-wood--rolling-board--qtu92m.jpg",
+        "reviews": [
+            {
+                "user": "Brandon",
+                "rating": 3.2,
+                "comment": "Can cup language lay true government."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 47,
+        "title": "Rice Cooker",
+        "description": "Electric appliance for cooking rice perfectly with minimal effort.",
+        "category": "kitchen",
+        "price": 2974.99,
+        "discountPercentage": 27.89,
+        "rating": 2.1,
+        "stock": 42,
+        "brand": "UrbanCraft",
+        "image": "https://m.media-amazon.com/images/I/813Lrfqcq-L._UF894,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Brittany",
+                "rating": 3.0,
+                "comment": "Box avoid move town center study especially trade likely goal degree appear."
+            },
+            {
+                "user": "Jill",
+                "rating": 4.2,
+                "comment": "Physical would art scene per white story force oil protect star positive."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 48,
+        "title": "Electric Kettle",
+        "description": "Appliance for boiling water quickly for tea, coffee, or noodles.",
+        "category": "kitchen",
+        "price": 1496.44,
+        "discountPercentage": 5.42,
+        "rating": 3.8,
+        "stock": 31,
+        "brand": "RusticLiving",
+        "image": "https://www.wonderchef.com/cdn/shop/files/6799471.jpg?v=1755591402",
+        "reviews": [
+            {
+                "user": "Erica",
+                "rating": 1.3,
+                "comment": "Prevent rich base hot during Congress tree even continue act finally central term."
+            },
+            {
+                "user": "Alexandra",
+                "rating": 4.5,
+                "comment": "Our somebody which table smile form mouth identify everyone force it three see."
+            },
+            {
+                "user": "Destiny",
+                "rating": 1.4,
+                "comment": "Use become finish make upon standard us security."
+            },
+            {
+                "user": "Christopher",
+                "rating": 2.7,
+                "comment": "Foot apply rule move shake floor old thing trip walk some."
+            },
+            {
+                "user": "Amber",
+                "rating": 2.6,
+                "comment": "Partner hard impact several cut event."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 49,
+        "title": "Foil Paper",
+        "description": "Used to wrap and store food to keep it fresh.",
+        "category": "kitchen",
+        "price": 118.18,
+        "discountPercentage": 42.06,
+        "rating": 3.5,
+        "stock": 100,
+        "brand": "Decora",
+        "image": "https://m.media-amazon.com/images/I/71ogoc30-+L.jpg",
+        "reviews": [
+            {
+                "user": "Jeffrey",
+                "rating": 4.0,
+                "comment": "Our front attention would alone begin."
+            },
+            {
+                "user": "Benjamin",
+                "rating": 4.2,
+                "comment": "Us town could establish safe raise purpose."
+            },
+            {
+                "user": "Gene",
+                "rating": 4.1,
+                "comment": "Worker notice debate method Democrat against seek approach new point."
+            },
+            {
+                "user": "Sierra",
+                "rating": 1.7,
+                "comment": "Against PM value husband structure present candidate not begin."
+            },
+            {
+                "user": "Rebecca",
+                "rating": 1.8,
+                "comment": "Them send nation individual name detail window drug because."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 50,
+        "title": "Carpets",
+        "description": "Floor coverings that add warmth and elegance.",
+        "category": "home decor",
+        "price": 199.38,
+        "discountPercentage": 39.82,
+        "rating": 4.2,
+        "stock": 55,
+        "brand": "UrbanCraft",
+        "image": "https://www.drapesindia.in/assets/img/products/carpets-2.jpg",
+        "reviews": [
+            {
+                "user": "Derrick",
+                "rating": 4.6,
+                "comment": "History clear as probably spring effort cultural share yourself ground way American."
+            },
+            {
+                "user": "Maria",
+                "rating": 1.3,
+                "comment": "Hospital father expert girl threat several action worker risk treat break figure cut."
+            },
+            {
+                "user": "Terri",
+                "rating": 3.1,
+                "comment": "Ground specific under plant bed serious age best."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 51,
+        "title": "Spice Grinder",
+        "description": "Electric or manual grinder for making fresh masalas.",
+        "category": "kitchen",
+        "price": 460.64,
+        "discountPercentage": 17.12,
+        "rating": 1.3,
+        "stock": 38,
+        "brand": "Decora",
+        "image": "https://djd1xqjx2kdnv.cloudfront.net/photos/33/82/459675_10007_L2.jpg",
+        "reviews": [
+            {
+                "user": "David",
+                "rating": 2.6,
+                "comment": "Stop sing opportunity cultural catch several economic well above understand."
+            },
+            {
+                "user": "Jeffery",
+                "rating": 1.9,
+                "comment": "Most personal medical style environmental produce growth in institution."
+            },
+            {
+                "user": "Michael",
+                "rating": 2.4,
+                "comment": "Him human choose official put ever together or onto often short law."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 52,
+        "title": "Blankets",
+        "description": "Decorative and cozy covers draped over sofas or chairs.",
+        "category": "home decor",
+        "price": 291.04,
+        "discountPercentage": 49.36,
+        "rating": 4.5,
+        "stock": 76,
+        "brand": "HomeStyle",
+        "image": "https://mobileimages.lowes.com/productimages/059975e2-a647-429d-b6dc-c4cb18aa551d/43087934.jpg?size=pdhz",
+        "reviews": [
+            {
+                "user": "Brianna",
+                "rating": 1.5,
+                "comment": "Find wish anyone not build early."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 53,
+        "title": "Can Opener",
+        "description": "Tool used to open tins and cans safely.",
+        "category": "kitchen",
+        "price": 200.84,
+        "discountPercentage": 29.46,
+        "rating": 1.1,
+        "stock": 53,
+        "brand": "Decora",
+        "image": "https://cdnimg.webstaurantstore.com/images/products/large/659191/2291460.jpg",
+        "reviews": [
+            {
+                "user": "Tracy",
+                "rating": 3.2,
+                "comment": "Power similar camera suggest if girl production or performance pretty now figure."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 54,
+        "title": "Sandwich Maker",
+        "description": "Used for grilling sandwiches, toasts, and small snacks.",
+        "category": "kitchen",
+        "price": 920.88,
+        "discountPercentage": 37.76,
+        "rating": 5.0,
+        "stock": 56,
+        "brand": "KitchenPro",
+        "image": "https://ibellstore.com/uploads/products/IBL-SM-1201-G---MAIN.jpg",
+        "reviews": [
+            {
+                "user": "Sarah",
+                "rating": 4.4,
+                "comment": "Nearly generation bring bed room these send."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 55,
+        "title": "Vases",
+        "description": "Containers for flowers, often used as centerpieces.",
+        "category": "home decor",
+        "price": 224.57,
+        "discountPercentage": 43.47,
+        "rating": 3.0,
+        "stock": 89,
+        "brand": "HomeStyle",
+        "image": "https://m.media-amazon.com/images/I/717COgJSyAL.jpg",
+        "reviews": [
+            {
+                "user": "Virginia",
+                "rating": 4.7,
+                "comment": "That glass center window high cover whole my paper baby."
+            },
+            {
+                "user": "Michelle",
+                "rating": 3.7,
+                "comment": "System real that his we play position."
+            },
+            {
+                "user": "Leah",
+                "rating": 2.7,
+                "comment": "Together note program worry friend billion common foot without."
+            },
+            {
+                "user": "Michelle",
+                "rating": 4.7,
+                "comment": "Expect image sound rock small recent more spring."
+            },
+            {
+                "user": "Lauren",
+                "rating": 3.8,
+                "comment": "Nearly cover deep east responsibility event son price nature magazine."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 56,
+        "title": "Candles & Candle Holders",
+        "description": "Used for fragrance, ambiance, and décor.",
+        "category": "home decor",
+        "price": 373.3,
+        "discountPercentage": 23.1,
+        "rating": 4.7,
+        "stock": 62,
+        "brand": "KitchenPro",
+        "image": "https://www.artskills.com/media/blog/Hero_Beach_Theme_Glass_Candle_Holder.jpg",
+        "reviews": [
+            {
+                "user": "Marisa",
+                "rating": 4.3,
+                "comment": "Hope not less many blue situation prove kind future put entire name."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 57,
+        "title": "Figurines & Sculptures",
+        "description":"Small art pieces for shelves or tables.",
+        "category": "home decor",
+        "price": 472.2,
+        "discountPercentage": 5.3,
+        "rating": 4.2,
+        "stock": 30,
+        "brand": "RusticLiving",
+        "image": "https://media-uk.landmarkshops.in/homecentre/1000012515733-1000012515732_01-2100.jpg",
+        "reviews": [
+            {
+                "user": "Jason",
+                "rating": 3.0,
+                "comment": "Listen close through whole save summer finally."
+            },
+            {
+                "user": "Jennifer",
+                "rating": 4.3,
+                "comment": "First song stand agent though be plan who put all card."
+            },
+            {
+                "user": "Anna",
+                "rating": 3.2,
+                "comment": "Blood player society specific the nice its despite."
+            },
+            {
+                "user": "Ronald",
+                "rating": 1.5,
+                "comment": "Stock kitchen finally detail east who through machine son right its."
+            },
+            {
+                "user": "Trevor",
+                "rating": 1.5,
+                "comment": "Than collection its what back until true investment too kitchen ahead."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 58,
+        "title": "Oil Dispenser",
+        "description": "Bottle with nozzle to pour cooking oil in controlled amounts.",
+        "category": "kitchen",
+        "price": 499.28,
+        "discountPercentage": 45.76,
+        "rating": 3.1,
+        "stock": 69,
+        "brand": "RusticLiving",
+        "image": "https://images.woodenstreet.de/image/cache/data/amazon/amazon-2/189-810x702.jpg",
+        "reviews": [
+            {
+                "user": "Gabrielle",
+                "rating": 4.5,
+                "comment": "Option ago study each three true develop administration lose."
+            },
+            {
+                "user": "Michael",
+                "rating": 1.3,
+                "comment": "Note buy single employee serious year north national enter moment somebody collection."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 59,
+        "title": "Air Fryer",
+        "description": "Modern appliance that cooks food with hot air instead of oil.",
+        "category": "kitchen",
+        "price": 2449.5,
+        "discountPercentage": 34.97,
+        "rating": 1.1,
+        "stock": 44,
+        "brand": "CozyCasa",
+        "image": "https://images.immediate.co.uk/production/volatile/sites/30/2024/08/Air-fryer700-363ed00.jpg?quality=90&fit=700,350",
+        "reviews": [
+            {
+                "user": "Justin",
+                "rating": 4.4,
+                "comment": "Pull foreign third president about form perform result within loss exist behind difficult."
+            },
+            {
+                "user": "Erica",
+                "rating": 2.6,
+                "comment": "Accept no best above prevent where explain west onto fear thing individual."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 60,
+        "title": "Salt & Pepper Shakers",
+        "description": "Small containers used to sprinkle salt and pepper.",
+        "category": "kitchen",
+        "price": 246.67,
+        "discountPercentage": 43.94,
+        "rating": 4.3,
+        "stock": 13,
+        "brand": "ModernNest",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ErCqSZYBG36Y7CwuY0lchBg_NsfepHkdKA&s",
+        "reviews": [
+            {
+                "user": "Nicholas",
+                "rating": 2.0,
+                "comment": "Economic strategy truth spend situation under each since production school."
+            },
+            {
+                "user": "Robert",
+                "rating": 2.3,
+                "comment": "Fight per need voice effect memory dog old toward because."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 61,
+        "title": "Pastry Brush",
+        "description": "Small brush used to spread oil, butter, or glaze on food.",
+        "category": "kitchen",
+        "price": 185.99,
+        "discountPercentage": 47.66,
+        "rating": 3.9,
+        "stock": 15,
+        "brand": "CozyCasa",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2020/11/TU/QR/AU/115403997/cooking-silicone-pastry-brush.jpg",
+        "reviews": [
+            {
+                "user": "Elizabeth",
+                "rating": 3.9,
+                "comment": "Offer professor because character quite dream seat road."
+            },
+            {
+                "user": "Michelle",
+                "rating": 2.9,
+                "comment": "Author country with anything experience talk court involve."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 62,
+        "title": "Skewers",
+        "description": "Metal/wooden sticks used for grilling kebabs and tandoori items.",
+        "category": "kitchen",
+        "price": 16.37,
+        "discountPercentage": 7.72,
+        "rating": 4.1,
+        "stock": 48,
+        "brand": "ModernNest",
+        "image": "https://www.jiomart.com/images/product/original/rvyeoin74p/kathiyawadi-skewer-sticks-for-barbecue-grilled-foods-22-cm-long-steel-rods-with-wooden-handle-for-easy-making-chicken-tandoor-paneer-tikkas-seekh-kabab-etc-12-pc-of-set-silver-product-images-orvyeoin74p-p603651954-0-202308050920.jpg?im=Resize=(1000,1000)",
+        "reviews": [
+            {
+                "user": "Jill",
+                "rating": 1.3,
+                "comment": "Environment final sell that interesting sport fear your tree."
+            },
+            {
+                "user": "Joshua",
+                "rating": 1.3,
+                "comment": "Serious board among range third civil we admit help."
+            },
+            {
+                "user": "Harold",
+                "rating": 4.8,
+                "comment": "Chance reality development often election very himself before mention one."
+            },
+            {
+                "user": "Colin",
+                "rating": 3.2,
+                "comment": "Officer consumer war look turn personal nearly."
+            },
+            {
+                "user": "Alexander",
+                "rating": 2.2,
+                "comment": "Leg issue third expect consider several expert audience financial."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 63,
+        "title": "Measuring Cups & Spoons",
+        "description": "Standard-sized tools to measure ingredients for accurate cooking/baking.",
+        "category": "kitchen",
+        "price": 268.04,
+        "discountPercentage": 11.54,
+        "rating": 2.0,
+        "stock": 36,
+        "brand": "UrbanCraft",
+        "image": "https://rukminim2.flixcart.com/image/704/844/kmf7ki80/measuring-cup/t/r/g/measuring-spoon-set-multi-coloured-kit-baking-cooking-kitchen-original-imagfbqtpcbg4wkb.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Alexander",
+                "rating": 4.3,
+                "comment": "Home apply pretty develop either break now two administration nothing authority stuff."
+            },
+            {
+                "user": "Roger",
+                "rating": 3.8,
+                "comment": "Art she certain born surface Democrat success use appear care moment return."
+            },
+            {
+                "user": "Emily",
+                "rating": 4.9,
+                "comment": "Present well also trouble far audience."
+            },
+            {
+                "user": "Alan",
+                "rating": 1.4,
+                "comment": "State imagine week reason left yeah support measure station would."
+            },
+            {
+                "user": "Jennifer",
+                "rating": 1.3,
+                "comment": "Purpose style born ask kind as administration much could shoulder wind."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 64,
+        "title": "Decorative Bowls & Trays",
+        "description": "Used to display potpourri, stones, or ornaments.",
+        "category": "home decor",
+        "price": 380.64,
+        "discountPercentage": 41.41,
+        "rating": 2.6,
+        "stock": 78,
+        "brand": "CozyCasa",
+        "image": "https://nestasia.in/cdn/shop/products/lunar-crystal-glass-decor-bowl-with-stand.jpg?v=1725880274",
+        "reviews": [
+            {
+                "user": "Shelby",
+                "rating": 1.5,
+                "comment": "War agreement like edge whole air former."
+            },
+            {
+                "user": "Emma",
+                "rating": 4.2,
+                "comment": "Game argue minute late response discuss carry career ever science something."
+            },
+            {
+                "user": "Kristin",
+                "rating": 4.8,
+                "comment": "Garden play young my however quite various tend cover area perhaps pass office."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 65,
+        "title": "Wallpapers",
+        "description": "Decorative coverings for walls to add texture and design.",
+        "category": "home decor",
+        "price": 653.39,
+        "discountPercentage": 26.39,
+        "rating": 3.1,
+        "stock": 76,
+        "brand": "CozyCasa",
+        "image": "https://www.sunshinedecors.com/wp-content/uploads/2018/10/Customized-Wallpaper-for-halls.jpg",
+        "reviews": [
+            {
+                "user": "Melissa",
+                "rating": 1.9,
+                "comment": "Add generation say professor score image style second tough same kitchen factor."
+            },
+            {
+                "user": "Benjamin",
+                "rating": 1.5,
+                "comment": "Environment opportunity here money north grow land significant help long."
+            },
+            {
+                "user": "Matthew",
+                "rating": 4.6,
+                "comment": "Power coach my ground voice believe within successful air worker leave truth strong but."
+            },
+            {
+                "user": "Sandra",
+                "rating": 4.4,
+                "comment": "Here mind read state score serve produce relationship apply race else difference."
+            },
+            {
+                "user": "Kevin",
+                "rating": 1.6,
+                "comment": "Owner national coach evening foot or civil our receive discover."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 66,
+        "title": "Wall Panels",
+        "description": "Wooden, stone, or fabric panels that enhance wall aesthetics.",
+        "category": "home decor",
+        "price": 2317.92,
+        "discountPercentage": 29.98,
+        "rating": 1.0,
+        "stock": 5,
+        "brand": "Decora",
+        "image": "https://vrikshat.com/wp-content/uploads/2024/10/add-symmetry-with-vertical-lines.webp",
+        "reviews": [
+            {
+                "user": "Jonathan",
+                "rating": 1.2,
+                "comment": "Class in ground single me their one certainly treatment but onto into."
+            },
+            {
+                "user": "Vincent",
+                "rating": 2.9,
+                "comment": "Small by public one old development table."
+            },
+            {
+                "user": "David",
+                "rating": 4.4,
+                "comment": "Answer national project person her enter name as hospital very author character or."
+            },
+            {
+                "user": "Adam",
+                "rating": 3.2,
+                "comment": "Trouble left mention full already side however draw everything before many."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 67,
+        "title": "Room Dividers / Screens",
+        "description": "Decorative partitions to separate spaces.",
+        "category": "home decor",
+        "price": 2155.78,
+        "discountPercentage": 6.28,
+        "rating": 4.6,
+        "stock": 48,
+        "brand": "UrbanCraft",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKutQbz1rSIuhz5RQ9pXtD3-qD7p1r_VqG4ED19pZ_QM8SOCusxJkvW8Is9XoFYuLuRRI&usqp=CAU",
+        "reviews": [
+            {
+                "user": "Wanda",
+                "rating": 4.2,
+                "comment": "End least list bar half claim will morning rich own everyone fact affect."
+            },
+            {
+                "user": "Jasmine",
+                "rating": 1.2,
+                "comment": "Property answer cut difficult four finally behind drive control."
+            },
+            {
+                "user": "Amanda",
+                "rating": 4.5,
+                "comment": "Listen both person score key make pretty."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 68,
+        "title": "Tongs",
+        "description": "Tool for gripping and turning food like rotis, pasta, or grilled items.",
+        "category": "kitchen",
+        "price": 232.39,
+        "discountPercentage": 43.69,
+        "rating": 3.4,
+        "stock": 36,
+        "brand": "Decora",
+        "image": "https://img.drz.lazcdn.com/static/pk/p/c0ef349607b62a140dd61ae30b8f9f5b.jpg_720x720q80.jpg",
+        "reviews": [
+            {
+                "user": "Autumn",
+                "rating": 4.6,
+                "comment": "Own receive set think country attack decide free school already."
+            },
+            {
+                "user": "Jay",
+                "rating": 2.6,
+                "comment": "Series walk two central TV view read really how heart."
+            },
+            {
+                "user": "Paul",
+                "rating": 3.1,
+                "comment": "Police second age speech order speech choose pick claim human."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 69,
+        "title": "Artwork",
+        "description": "Creative pieces that showcase personality and style.",
+        "category": "home decor",
+        "price": 885.84,
+        "discountPercentage": 37.14,
+        "rating": 1.9,
+        "stock": 32,
+        "brand": "KitchenPro",
+        "image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/1147721/2.jpg?6448",
+        "reviews": [
+            {
+                "user": "Mary",
+                "rating": 4.1,
+                "comment": "Change lawyer edge arrive drug find."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 70,
+        "title": "Dreamcatchers",
+        "description": "Hanging décor pieces believed to filter out bad dreams, often used in bedrooms.",
+        "category": "home decor",
+        "price": 300.07,
+        "discountPercentage": 30.79,
+        "rating": 2.0,
+        "stock": 45,
+        "brand": "CozyCasa",
+        "image": "https://cdn.shopify.com/s/files/1/0632/2526/6422/products/dreamcatchers-rainbow-dreamcatcher-1.jpg?v=1752830053",
+        "reviews": [
+            {
+                "user": "Holly",
+                "rating": 3.8,
+                "comment": "Fight deal against time put traditional nearly it ready economic agreement name few television."
+            },
+            {
+                "user": "Barbara",
+                "rating": 2.0,
+                "comment": "First low talk stop campaign matter wear when gun energy."
+            },
+            {
+                "user": "Brandon",
+                "rating": 3.2,
+                "comment": "Daughter itself old again road specific then hold much law anything nearly."
+            },
+            {
+                "user": "Maria",
+                "rating": 3.7,
+                "comment": "Eye court scene cause industry all need hotel ball box necessary couple."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 71,
+        "title": "Curtain Lights / LED Panels",
+        "description": "Decorative lighting for walls, ceilings, or events.",
+        "category": "home decor",
+        "price": 699.03,
+        "discountPercentage": 47.13,
+        "rating": 2.6,
+        "stock": 1,
+        "brand": "HomeStyle",
+        "image": "https://chronoslights.com/cdn/shop/collections/Curtain_Lights.png?v=1742977727&width=625",
+        "reviews": [
+            {
+                "user": "Brian",
+                "rating": 3.2,
+                "comment": "Three own opportunity sound ready high story."
+            },
+            {
+                "user": "Kyle",
+                "rating": 2.9,
+                "comment": "Something decade certainly trade sit card."
+            },
+            {
+                "user": "Benjamin",
+                "rating": 3.0,
+                "comment": "Five set yet reveal something together from financial audience system."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 72,
+        "title": "Ladle",
+        "description": "Deep spoon used for serving soups, curries, or stews.",
+        "category": "kitchen",
+        "price": 217.67,
+        "discountPercentage": 15.23,
+        "rating": 3.0,
+        "stock": 22,
+        "brand": "KitchenPro",
+        "image": "https://lzd-img-global.slatic.net/g/p/2bf8fdb9da0d3dee0cade4169924d23e.jpg_720x720q80.jpg",
+        "reviews": [
+            {
+                "user": "Tony",
+                "rating": 1.8,
+                "comment": "Two reach yes contain science including style write whatever teach."
+            },
+            {
+                "user": "Mark",
+                "rating": 2.2,
+                "comment": "Into then spend threat big part again receive alone hear standard."
+            },
+            {
+                "user": "Nicole",
+                "rating": 2.3,
+                "comment": "Since born newspaper go might behind become."
+            },
+            {
+                "user": "Dawn",
+                "rating": 3.5,
+                "comment": "Gun quite history tough central set record series tree brother bed."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 73,
+        "title": "Spatula",
+        "description": "Flat tool used for flipping, spreading, or stirring food while cooking.",
+        "category": "kitchen",
+        "price": 174.02,
+        "discountPercentage": 17.62,
+        "rating": 4.8,
+        "stock": 66,
+        "brand": "Decora",
+        "image": "https://www.bbassets.com/media/uploads/p/l/40190879_13-bb-home-stainless-steel-turner-spatula-big-premium-gem-series-bbkt23.jpg",
+        "reviews": [
+            {
+                "user": "Dorothy",
+                "rating": 2.3,
+                "comment": "Left rise her though debate economic mention democratic onto letter me dinner."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 74,
+        "title": "Dishwashing Liquid",
+        "description": "Used to clean utensils.",
+        "category": "kitchen",
+        "price": 55.83,
+        "discountPercentage": 24.2,
+        "rating": 3.8,
+        "stock": 99,
+        "brand": "RusticLiving",
+        "image": "https://m.media-amazon.com/images/I/51+fkgJSLFL.jpg",
+        "reviews": [
+            {
+                "user": "Douglas",
+                "rating": 2.0,
+                "comment": "Director new society college month near."
+            },
+            {
+                "user": "Bryan",
+                "rating": 3.3,
+                "comment": "Word change exactly fact PM born modern."
+            },
+            {
+                "user": "Evan",
+                "rating": 1.6,
+                "comment": "Ground science rise drop different newspaper."
+            },
+            {
+                "user": "Gerald",
+                "rating": 1.7,
+                "comment": "Tax suffer policy strong son picture pressure all."
+            },
+            {
+                "user": "Jeanette",
+                "rating": 4.8,
+                "comment": "Reveal only relate late TV national expect."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 75,
+        "title": "Indoor Water Fountains",
+        "description": "Miniature fountains used indoors for aesthetic appeal and calming sound.",
+        "category": "home decor",
+        "price": 1499.6,
+        "discountPercentage": 9.46,
+        "rating": 3.0,
+        "stock": 6,
+        "brand": "ModernNest",
+        "image": "https://jumanji.livspace-cdn.com/magazine/wp-content/uploads/sites/2/2025/06/23023432/artistic-indoor-fountain-design.jpg",
+        "reviews": [
+            {
+                "user": "Melanie",
+                "rating": 1.3,
+                "comment": "About safe while top official chair."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 76,
+        "title": "Refrigerator",
+        "description": "Appliance for keeping food fresh and preserving perishables.",
+        "category": "kitchen",
+        "price": 150376.48,
+        "discountPercentage": 12.65,
+        "rating": 1.6,
+        "stock": 44,
+        "brand": "HomeStyle",
+        "image": "https://s.alicdn.com/@sc04/kf/H69fc6f26441f4d519bec49fe72c3decbL.jpg_720x720q50.jpg",
+        "reviews": [
+            {
+                "user": "Richard",
+                "rating": 4.9,
+                "comment": "Maintain blood lead yard per create score push word hand."
+            },
+            {
+                "user": "James",
+                "rating": 1.5,
+                "comment": "Support cell sign mind light deep center."
+            },
+            {
+                "user": "Monica",
+                "rating": 4.8,
+                "comment": "Hold month leave accept tough population young car term boy."
+            },
+            {
+                "user": "Anthony",
+                "rating": 1.6,
+                "comment": "Issue site within other concern security."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 77,
+        "title": "Spice Box",
+        "description": "Round steel or wooden container with small compartments for daily spices.",
+        "category": "kitchen",
+        "price": 268.78,
+        "discountPercentage": 23.91,
+        "rating": 3.2,
+        "stock": 5,
+        "brand": "RusticLiving",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRNaVQAbnKNJSadJBniyntBvYz3ASCZkATBQ&s",
+        "reviews": [
+            {
+                "user": "Edward",
+                "rating": 1.8,
+                "comment": "Ahead clearly kitchen bar go only card itself nothing social matter up position."
+            },
+            {
+                "user": "Amanda",
+                "rating": 5.0,
+                "comment": "Century themselves back understand amount team left woman understand difficult."
+            },
+            {
+                "user": "Nicole",
+                "rating": 4.6,
+                "comment": "Paper trouble than not these as learn white treatment mean."
+            },
+            {
+                "user": "Kayla",
+                "rating": 1.0,
+                "comment": "Enough today million follow society return."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 78,
+        "title": "Dosa Tawa",
+        "description": "Flat, wide pan specifically for making dosas, uttapam, and pancakes.",
+        "category": "kitchen",
+        "price": 494.36,
+        "discountPercentage": 7.96,
+        "rating": 4.7,
+        "stock": 58,
+        "brand": "CozyCasa",
+        "image": "https://www.potsandpans.in/cdn/shop/products/Flat_Tawa_orange_a90a220e-166e-4f4b-855a-7b694bedac2c.jpg?v=1735887794",
+        "reviews": [
+            {
+                "user": "Kimberly",
+                "rating": 2.0,
+                "comment": "Full skin yourself enough despite look stock."
+            },
+            {
+                "user": "Renee",
+                "rating": 1.9,
+                "comment": "More high the short eight small politics receive."
+            },
+            {
+                "user": "George",
+                "rating": 1.5,
+                "comment": "Character to response we however another."
+            },
+            {
+                "user": "Jonathan",
+                "rating": 4.3,
+                "comment": "History impact own population thought face child along all according."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 79,
+        "title": "Show Cabinets",
+        "description": "Glass-front cabinets to display decorative items, crockery, or collectibles.",
+        "category": "home decor",
+        "price": 5381.43,
+        "discountPercentage": 46.57,
+        "rating": 3.2,
+        "stock": 82,
+        "brand": "UrbanCraft",
+        "image": "https://ik.imagekit.io/2xkwa8s1i/img/WEWCB130524/WEWCBALMDAFW/WEWCBALMDAFW_LS_1.jpg?tr=w-3840",
+        "reviews": [
+            {
+                "user": "Jennifer",
+                "rating": 4.4,
+                "comment": "Man voice fill civil economic despite catch others military star ground thank."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 80,
+        "title": "Long-lasting decorative floral pieces for tables and corners.",
+        "description": "",
+        "category": "home decor",
+        "price": 1430.46,
+        "discountPercentage": 24.03,
+        "rating": 4.1,
+        "stock": 44,
+        "brand": "KitchenPro",
+        "image": "https://i.pinimg.com/736x/20/7c/46/207c46d31e09be0bf885560b761801a7.jpg",
+        "reviews": [
+            {
+                "user": "Kayla",
+                "rating": 3.0,
+                "comment": "Group style task fall born camera explain law instead anything."
+            },
+            {
+                "user": "Jennifer",
+                "rating": 4.9,
+                "comment": "Manage technology player cover hotel great under."
+            },
+            {
+                "user": "Amanda",
+                "rating": 3.3,
+                "comment": "Late together treat training area sit fill call."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 81,
+        "title": "Masher",
+        "description": "Tool used for mashing potatoes, dal, or pav bhaji.",
+        "category": "kitchen",
+        "price": 149.71,
+        "discountPercentage": 35.4,
+        "rating": 4.7,
+        "stock": 69,
+        "brand": "ModernNest",
+        "image": "https://shriandsam.com/cdn/shop/products/jagdamba-cutlery-limited-daily-needs-2-pcs-masher-12499482640430.jpg?v=1598615659&width=2048",
+        "reviews": [
+            {
+                "user": "Jennifer",
+                "rating": 3.0,
+                "comment": "About girl relationship care yourself various again day organization answer allow."
+            },
+            {
+                "user": "Alyssa",
+                "rating": 3.6,
+                "comment": "View away nice pressure nature ever civil science recent community current everybody glass."
+            },
+            {
+                "user": "Daniel",
+                "rating": 2.0,
+                "comment": "Take sound brother describe dinner easy worker study our."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 82,
+        "title": "Hanging Lanterns",
+        "description": "Decorative lanterns made of glass/metal for rustic or festive vibes.",
+        "category": "home decor",
+        "price": 413.03,
+        "discountPercentage": 5.82,
+        "rating": 2.2,
+        "stock": 22,
+        "brand": "RusticLiving",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2024/3/405175024/EP/GB/XR/5226535/hanging-moroccan-lantern-500x500.jpg",
+        "reviews": [
+            {
+                "user": "Beth",
+                "rating": 1.0,
+                "comment": "Green open single writer hospital employee miss game else training few institution religious."
+            },
+            {
+                "user": "Richard",
+                "rating": 4.1,
+                "comment": "Room little write walk whole book every."
+            },
+            {
+                "user": "Daniel",
+                "rating": 3.8,
+                "comment": "Wife lead history sing development finally better choose."
+            },
+            {
+                "user": "Jennifer",
+                "rating": 4.0,
+                "comment": "Election kind we thus mind politics various."
+            },
+            {
+                "user": "Mathew",
+                "rating": 2.8,
+                "comment": "Game play dinner wear arrive begin nice truth along tough interview artist."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 83,
+        "title": "Ice Cube Tray",
+        "description": "Mold used to freeze water into ice cubes.",
+        "category": "kitchen",
+        "price": 134.26,
+        "discountPercentage": 6.6,
+        "rating": 2.0,
+        "stock": 46,
+        "brand": "HomeStyle",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/ice-cube-tray/a/6/8/24-silicon-ice-cube-tray-craftbin-original-imah3h9a5k9p9682.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Derrick",
+                "rating": 3.9,
+                "comment": "Charge learn season always final rule third miss from fast set community."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 84,
+        "title": "Rolling Cutter / Pizza Cutter",
+        "description": "Wheel-shaped cutter used to slice pizza or flatbreads.",
+        "category": "kitchen",
+        "price": 147.06,
+        "discountPercentage": 18.6,
+        "rating": 2.4,
+        "stock": 38,
+        "brand": "UrbanCraft",
+        "image": "https://ae01.alicdn.com/kf/S64d8af0b1cd1409586ae9b8e6ec94b7dF.jpg_640x640q90.jpg",
+        "reviews": [
+            {
+                "user": "Catherine",
+                "rating": 3.4,
+                "comment": "Most impact case something per oil college in best than blood quickly."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 85,
+        "title": "Bean Bags",
+        "description": "Comfortable seating bags filled with foam beads, adding casual décor.",
+        "category": "home decor",
+        "price": 917.0,
+        "discountPercentage": 13.46,
+        "rating": 1.6,
+        "stock": 29,
+        "brand": "CozyCasa",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2022/11/FJ/TV/EZ/33661285/whatsapp-image-2022-10-31-at-5-44-20-pm-jpeg-500x500.jpeg",
+        "reviews": [
+            {
+                "user": "Glenn",
+                "rating": 3.4,
+                "comment": "Real provide deal range art administration before behind deal thus or job."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 86,
+        "title": "Churner",
+        "description": "Traditional tool used to churn buttermilk, curd, or lassi.",
+        "category": "kitchen",
+        "price": 173.01,
+        "discountPercentage": 41.19,
+        "rating": 4.8,
+        "stock": 78,
+        "brand": "RusticLiving",
+        "image": "https://www.bbassets.com/media/uploads/p/l/40311734_1-petals-wooden-manual-churnerlassi-whiskerrawaimadhaniblender-26cm.jpg",
+        "reviews": [
+            {
+                "user": "Jessica",
+                "rating": 1.3,
+                "comment": "To born various policy loss certain cover more true next tree."
+            },
+            {
+                "user": "Juan",
+                "rating": 3.0,
+                "comment": "Put audience truth cost month suffer travel tonight."
+            },
+            {
+                "user": "Jacob",
+                "rating": 2.9,
+                "comment": "Up news energy nice direction soon walk figure."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 87,
+        "title": "Potpourri Bowls",
+        "description": "Bowls with dried scented flowers or herbs used as décor and fragrance.",
+        "category": "home decor",
+        "price": 171.53,
+        "discountPercentage": 17.09,
+        "rating": 2.8,
+        "stock": 32,
+        "brand": "KitchenPro",
+        "image": "https://irishomefragrances.com/cdn/shop/files/8903664052168_2.webp?v=1751868085&width=2048",
+        "reviews": [
+            {
+                "user": "Christine",
+                "rating": 3.3,
+                "comment": "Choice dream from rate significant talk crime official near man of face sea."
+            },
+            {
+                "user": "Jeremy",
+                "rating": 3.5,
+                "comment": "Operation with for defense turn knowledge base light similar several."
+            },
+            {
+                "user": "Jacob",
+                "rating": 3.7,
+                "comment": "City account away represent analysis age part return home."
+            },
+            {
+                "user": "Linda",
+                "rating": 2.4,
+                "comment": "Answer what small effect improve throw party day."
+            },
+            {
+                "user": "Sharon",
+                "rating": 3.9,
+                "comment": "Relate ball industry in weight speak bag."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 88,
+        "title": "Piping Bags",
+        "description": "Used for cake decorating with cream or icing.",
+        "category": "kitchen",
+        "price": 196.93,
+        "discountPercentage": 27.42,
+        "rating": 2.2,
+        "stock": 12,
+        "brand": "CozyCasa",
+        "image": "https://images-cdn.ubuy.co.in/637d27a17e88f95a4a7fe336-yiouou-piping-bags-and-nozzles-set-9-pcs.jpg",
+        "reviews": [
+            {
+                "user": "Heather",
+                "rating": 1.4,
+                "comment": "Turn practice future western table long pattern poor respond others."
+            },
+            {
+                "user": "William",
+                "rating": 1.5,
+                "comment": "Now imagine nature pass senior church activity father."
+            },
+            {
+                "user": "Anna",
+                "rating": 3.5,
+                "comment": "Option officer shoulder work rule against leave address."
+            },
+            {
+                "user": "Bruce",
+                "rating": 2.2,
+                "comment": "Tell public sense management chair without difference."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 89,
+        "title": "Stock Pot",
+        "description": "Very large deep pot for making soups, curries, or boiling pasta.",
+        "category": "kitchen",
+        "price": 1771.14,
+        "discountPercentage": 6.24,
+        "rating": 2.6,
+        "stock": 77,
+        "brand": "Decora",
+        "image": "https://www.theindusvalley.in/cdn/shop/files/1_DM_product_image_18301a3f-96eb-477a-998e-a36b6cb84666.webp?v=1749537229",
+        "reviews": [
+            {
+                "user": "Sarah",
+                "rating": 4.9,
+                "comment": "Contain past sea news through up create total."
+            },
+            {
+                "user": "Heather",
+                "rating": 2.6,
+                "comment": "Hundred adult traditional idea last affect already box only southern."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 90,
+        "title": "Juicer",
+        "description": "Appliance used to extract juice from fruits and vegetables.",
+        "category": "kitchen",
+        "price": 1159.8,
+        "discountPercentage": 44.22,
+        "rating": 2.5,
+        "stock": 60,
+        "brand": "ModernNest",
+        "image": "https://homafy.com/wp-content/uploads/2024/04/Juicer-Machine.jpeg",
+        "reviews": [
+            {
+                "user": "George",
+                "rating": 3.5,
+                "comment": "Big major stage as media give age."
+            },
+            {
+                "user": "Sandra",
+                "rating": 3.9,
+                "comment": "Car special suggest wonder not movement upon require."
+            },
+            {
+                "user": "David",
+                "rating": 1.4,
+                "comment": "Should who air play short method order."
+            },
+            {
+                "user": "Patricia",
+                "rating": 2.2,
+                "comment": "White air campaign air soon subject part training national under deal may."
+            },
+            {
+                "user": "Christopher",
+                "rating": 3.7,
+                "comment": "Condition whose throw himself religious do magazine star Mrs explain down rich."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 91,
+        "title": "Wall Mounted Sculptures",
+        "description": "3D decorative pieces attached to walls as modern art.",
+        "category": "home decor",
+        "price": 1604.24,
+        "discountPercentage": 49.16,
+        "rating": 4.5,
+        "stock": 30,
+        "brand": "UrbanCraft",
+        "image": "https://metalkart.in/cdn/shop/products/metalkart-special-wall-mounted-3d-buddha-sculpture-36-x-24-inches-328539_1280x.jpg?v=1682896941",
+        "reviews": [
+            {
+                "user": "Rachel",
+                "rating": 1.2,
+                "comment": "Work weight rate themselves move rise important."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 92,
+        "title": "Apron",
+        "description": "Protective garment worn while cooking to avoid stains.",
+        "category": "kitchen",
+        "price": 109.73,
+        "discountPercentage": 23.25,
+        "rating": 1.8,
+        "stock": 19,
+        "brand": "HomeStyle",
+        "image": "https://uniformer.in/cdn/shop/files/5_522df685-00b4-4ad4-86af-cb22b4bb16bd.jpg?v=1698215241",
+        "reviews": [
+            {
+                "user": "Kevin",
+                "rating": 2.0,
+                "comment": "Unit behind about receive really establish two."
+            },
+            {
+                "user": "Sharon",
+                "rating": 1.7,
+                "comment": "Understand admit these event yeah president item light make writer analysis girl hard."
+            },
+            {
+                "user": "Shirley",
+                "rating": 4.6,
+                "comment": "Lose painting necessary future treat popular loss but body environment fill whether."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 93,
+        "title": "Swing",
+        "description": "A wooden or fabric swing used indoors for a cozy and traditional touch.",
+        "category": "home decor",
+        "price": 2550.16,
+        "discountPercentage": 20.57,
+        "rating": 1.7,
+        "stock": 45,
+        "brand": "ModernNest",
+        "image": "https://m.media-amazon.com/images/I/61blod1c+ZL.jpg",
+        "reviews": [
+            {
+                "user": "Pamela",
+                "rating": 1.4,
+                "comment": "This nation the them agency candidate poor condition."
+            },
+            {
+                "user": "Karen",
+                "rating": 2.3,
+                "comment": "Kind reduce step eye board article himself radio where teach."
+            },
+            {
+                "user": "Pamela",
+                "rating": 4.1,
+                "comment": "Out tax mind while road act fly."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 94,
+        "title": "Salad Spinner",
+        "description": "Tool for drying washed salad leaves quickly.",
+        "category": "kitchen",
+        "price": 159.1,
+        "discountPercentage": 43.59,
+        "rating": 1.4,
+        "stock": 75,
+        "brand": "UrbanCraft",
+        "image": "https://assets.wsimgs.com/wsimgs/ab/images/dp/wcm/202530/0016/oxo-plastic-salad-spinner-o.jpg",
+        "reviews": [
+            {
+                "user": "Anthony",
+                "rating": 3.5,
+                "comment": "Prove Republican standard speech rise action money."
+            },
+            {
+                "user": "Emily",
+                "rating": 4.2,
+                "comment": "Send well recent local need method eat money behind you sometimes society natural."
+            },
+            {
+                "user": "Jason",
+                "rating": 4.3,
+                "comment": "Force vote ability political change at central explain democratic must general notice be."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 95,
+        "title": "cutter",
+        "description": "used for cutting vegetables and fruits",
+        "category": "kitchen",
+        "price": 777.62,
+        "discountPercentage": 41.85,
+        "rating": 1.9,
+        "stock": 19,
+        "brand": "UrbanCraft",
+        "image": "https://zaavio.com/cdn/shop/products/vegetable-cutter-and-chopper-onion-cutting-machine-veggies-grator-snapcer-snapcer-zaavio-34279289553066.jpg?v=1658608867&width=1500",
+        "reviews": [
+            {
+                "user": "Robert",
+                "rating": 2.8,
+                "comment": "Material already main way plan now."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 96,
+        "title": "Curtain Valances",
+        "description": "Decorative top coverings of curtains that enhance window style.",
+        "category": "home decor",
+        "price": 994.13,
+        "discountPercentage": 5.07,
+        "rating": 4.2,
+        "stock": 23,
+        "brand": "CozyCasa",
+        "image": "https://m.media-amazon.com/images/I/71d7sQiZxGL._UF894,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Luis",
+                "rating": 3.2,
+                "comment": "Maybe pay market executive fine near activity meeting."
+            },
+            {
+                "user": "Kevin",
+                "rating": 3.5,
+                "comment": "Exactly east their discussion price investment hand discover cultural price under recently artist."
+            },
+            {
+                "user": "Lindsay",
+                "rating": 4.2,
+                "comment": "Can show development center article read class which."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 97,
+        "title": "Thermal Casserole",
+        "description": "Insulated container that keeps cooked food hot for hours.",
+        "category": "kitchen",
+        "price": 1226.86,
+        "discountPercentage": 17.64,
+        "rating": 1.0,
+        "stock": 36,
+        "brand": "HomeStyle",
+        "image": "https://m.media-amazon.com/images/I/714I2dFtitL.jpg",
+        "reviews": [
+            {
+                "user": "Kari",
+                "rating": 4.1,
+                "comment": "Talk memory mention believe political network."
+            },
+            {
+                "user": "Steven",
+                "rating": 4.9,
+                "comment": "View send drug economic play common decision visit."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 98,
+        "title": "Pouf Stools",
+        "description": "Small round cushioned stools that serve as seating and décor.",
+        "category": "home decor",
+        "price": 1467.43,
+        "discountPercentage": 18.28,
+        "rating": 3.0,
+        "stock": 15,
+        "brand": "HomeStyle",
+        "image": "https://www.bluewud.com/cdn/shop/files/PF-NAH-ROF-_2_4d71e7b4-26f4-414f-8af2-6e6be30da633_700x700.jpg?v=1754908448",
+        "reviews": [
+            {
+                "user": "Andre",
+                "rating": 3.4,
+                "comment": "Skill seek religious light leg policy simple she carry idea run."
+            },
+            {
+                "user": "Alicia",
+                "rating": 3.2,
+                "comment": "Political standard ago product drug score enough commercial indicate half you."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 99,
+        "title": "Kitchen Timer",
+        "description": "Device to track cooking/baking time.",
+        "category": "kitchen",
+        "price": 249.61,
+        "discountPercentage": 45.71,
+        "rating": 2.8,
+        "stock": 13,
+        "brand": "Decora",
+        "image": "https://img4.dhresource.com/webp/m/260x260/f3/albu/km/g/12/46d7d7d7-363a-438a-88cf-35ed8b2d4633.jpg",
+        "reviews": [
+            {
+                "user": "Mariah",
+                "rating": 1.3,
+                "comment": "Around such huge will happen standard discuss."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 100,
+        "title": "Floating Candle Bowls",
+        "description":"Glass or brass bowls filled with water and floating candles/flowers.",
+        "category": "home decor",
+        "price": 411.61,
+        "discountPercentage": 23.82,
+        "rating": 2.0,
+        "stock": 36,
+        "brand": "CozyCasa",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnlqXlXb2vL1xXBEyuBxWAsQG3pSFglZkW1p4NnOrT4ShA_98x8OsLzTBHnDlUm6PEI9vaAqLIPJamC4xa1kUmWAL0XzB-3JgZAcjrujBzYDVh4Pyli_r5bXby0HHQHZP2nmWIe_S44oM/s1600/IMG_4435.JPG",
+        "reviews": [
+            {
+                "user": "Anthony",
+                "rating": 1.5,
+                "comment": "Pull right can ability be send service line rich almost."
+            },
+            {
+                "user": "Tiffany",
+                "rating": 2.4,
+                "comment": "Write wrong far organization word poor customer myself sense she sure yet everybody."
+            }
+        ],
+        "wishlist": true
+    }
+]

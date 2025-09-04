@@ -1,0 +1,4117 @@
+[
+    {
+        "id": 1,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 3782.26,
+        "discountPercentage": 38.81,
+        "rating": 4.1,
+        "stock": 105,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 2,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1765.45,
+        "discountPercentage": 38.38,
+        "rating": 4.5,
+        "stock": 58,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 3,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1294.82,
+        "discountPercentage": 24.68,
+        "rating": 3.4,
+        "stock": 38,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 4,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1689.77,
+        "discountPercentage": 21.02,
+        "rating": 3.1,
+        "stock": 131,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 5,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 3723.04,
+        "discountPercentage": 14.06,
+        "rating": 3.8,
+        "stock": 115,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 6,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 2896.3,
+        "discountPercentage": 32.84,
+        "rating": 4.6,
+        "stock": 54,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 7,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1930.54,
+        "discountPercentage": 38.72,
+        "rating": 3.2,
+        "stock": 74,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.3,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 8,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2272.92,
+        "discountPercentage": 11.83,
+        "rating": 3.9,
+        "stock": 144,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 9,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 1452.63,
+        "discountPercentage": 7.18,
+        "rating": 4.1,
+        "stock": 37,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 10,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2168.58,
+        "discountPercentage": 33.83,
+        "rating": 3.9,
+        "stock": 198,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 11,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2756.52,
+        "discountPercentage": 37.45,
+        "rating": 3.5,
+        "stock": 49,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 12,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2201.84,
+        "discountPercentage": 10.26,
+        "rating": 4.4,
+        "stock": 72,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 13,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1284.3,
+        "discountPercentage": 30.12,
+        "rating": 4.6,
+        "stock": 170,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 14,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1581.9,
+        "discountPercentage": 30.58,
+        "rating": 4.5,
+        "stock": 179,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 15,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2498.32,
+        "discountPercentage": 14.27,
+        "rating": 4.3,
+        "stock": 44,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 16,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 466.33,
+        "discountPercentage": 38.75,
+        "rating": 4.6,
+        "stock": 51,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 17,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2296.42,
+        "discountPercentage": 10.05,
+        "rating": 4.1,
+        "stock": 120,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 18,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 776.1,
+        "discountPercentage": 27.85,
+        "rating": 4.9,
+        "stock": 48,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 19,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 908.63,
+        "discountPercentage": 8.25,
+        "rating": 3.4,
+        "stock": 102,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 20,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3590.74,
+        "discountPercentage": 8.05,
+        "rating": 4.6,
+        "stock": 37,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 21,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1046.73,
+        "discountPercentage": 25.06,
+        "rating": 4.2,
+        "stock": 23,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 5.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 22,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 3930.39,
+        "discountPercentage": 26.85,
+        "rating": 3.3,
+        "stock": 21,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 23,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 1165.35,
+        "discountPercentage": 25.83,
+        "rating": 4.4,
+        "stock": 120,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 24,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 601.37,
+        "discountPercentage": 21.53,
+        "rating": 3.2,
+        "stock": 151,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 25,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1700.31,
+        "discountPercentage": 34.99,
+        "rating": 3.8,
+        "stock": 26,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 26,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 3041.63,
+        "discountPercentage": 7.4,
+        "rating": 4.6,
+        "stock": 139,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 27,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2742.3,
+        "discountPercentage": 31.48,
+        "rating": 4.3,
+        "stock": 185,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 28,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 3892.13,
+        "discountPercentage": 12.29,
+        "rating": 3.9,
+        "stock": 178,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 29,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 943.26,
+        "discountPercentage": 20.62,
+        "rating": 4.6,
+        "stock": 176,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 30,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1588.77,
+        "discountPercentage": 11.87,
+        "rating": 4.1,
+        "stock": 148,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 31,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1553.38,
+        "discountPercentage": 17.35,
+        "rating": 3.3,
+        "stock": 120,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 32,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 2739.25,
+        "discountPercentage": 13.86,
+        "rating": 4.8,
+        "stock": 171,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 33,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3602.68,
+        "discountPercentage": 38.32,
+        "rating": 3.9,
+        "stock": 31,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 34,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 3450.18,
+        "discountPercentage": 33.68,
+        "rating": 4.7,
+        "stock": 158,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 35,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 3431.22,
+        "discountPercentage": 33.25,
+        "rating": 3.9,
+        "stock": 179,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 36,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3811.51,
+        "discountPercentage": 27.74,
+        "rating": 3.7,
+        "stock": 157,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 37,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2889.16,
+        "discountPercentage": 7.94,
+        "rating": 4.0,
+        "stock": 45,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 38,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2878.24,
+        "discountPercentage": 11.84,
+        "rating": 5.0,
+        "stock": 137,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 39,
+        "title": "Men's Slim Fit Jeans",
+        "description": "High-quality men's slim fit jeans made from premium material.",
+        "category": "men's clothing",
+        "price": 3226.39,
+        "discountPercentage": 36.01,
+        "rating": 3.3,
+        "stock": 21,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 40,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 1728.78,
+        "discountPercentage": 18.79,
+        "rating": 4.8,
+        "stock": 85,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 41,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 2422.34,
+        "discountPercentage": 37.03,
+        "rating": 4.9,
+        "stock": 105,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 42,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3089.66,
+        "discountPercentage": 22.2,
+        "rating": 3.5,
+        "stock": 11,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 43,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 355.25,
+        "discountPercentage": 38.68,
+        "rating": 3.5,
+        "stock": 81,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 44,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 506.26,
+        "discountPercentage": 38.4,
+        "rating": 4.8,
+        "stock": 162,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 45,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 790.1,
+        "discountPercentage": 18.25,
+        "rating": 4.7,
+        "stock": 192,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 46,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3157.16,
+        "discountPercentage": 15.67,
+        "rating": 3.7,
+        "stock": 183,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 47,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3706.65,
+        "discountPercentage": 23.93,
+        "rating": 4.5,
+        "stock": 91,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 48,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3294.38,
+        "discountPercentage": 26.05,
+        "rating": 4.2,
+        "stock": 171,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 49,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1521.3,
+        "discountPercentage": 27.57,
+        "rating": 4.6,
+        "stock": 195,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 50,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1377.76,
+        "discountPercentage": 17.4,
+        "rating": 4.4,
+        "stock": 11,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 51,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 2565.99,
+        "discountPercentage": 18.79,
+        "rating": 4.8,
+        "stock": 23,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 52,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 1837.09,
+        "discountPercentage": 17.2,
+        "rating": 4.1,
+        "stock": 80,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 53,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 3149.46,
+        "discountPercentage": 13.49,
+        "rating": 4.6,
+        "stock": 126,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 54,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 394.63,
+        "discountPercentage": 17.93,
+        "rating": 3.3,
+        "stock": 172,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 55,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 490.46,
+        "discountPercentage": 35.98,
+        "rating": 4.3,
+        "stock": 148,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 56,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 3255.73,
+        "discountPercentage": 5.22,
+        "rating": 4.1,
+        "stock": 74,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 57,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 3926.49,
+        "discountPercentage": 12.34,
+        "rating": 3.6,
+        "stock": 152,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 58,
+        "title": "Women's Hoodie",
+        "description": "High-quality women's hoodie made from premium material.",
+        "category": "women's clothing",
+        "price": 1962.63,
+        "discountPercentage": 14.33,
+        "rating": 4.4,
+        "stock": 82,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 59,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 2873.85,
+        "discountPercentage": 20.2,
+        "rating": 3.9,
+        "stock": 12,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 60,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 979.64,
+        "discountPercentage": 32.54,
+        "rating": 4.4,
+        "stock": 190,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 61,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 2677.73,
+        "discountPercentage": 34.94,
+        "rating": 4.6,
+        "stock": 51,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 62,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 1890.82,
+        "discountPercentage": 19.93,
+        "rating": 3.8,
+        "stock": 70,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 63,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 2616.25,
+        "discountPercentage": 5.34,
+        "rating": 3.4,
+        "stock": 122,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.4,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 64,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 3288.49,
+        "discountPercentage": 19.62,
+        "rating": 4.7,
+        "stock": 147,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 5.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 65,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 3236.66,
+        "discountPercentage": 9.58,
+        "rating": 4.8,
+        "stock": 136,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 66,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 634.96,
+        "discountPercentage": 38.24,
+        "rating": 4.7,
+        "stock": 170,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 67,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 1573.77,
+        "discountPercentage": 32.5,
+        "rating": 3.3,
+        "stock": 34,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 68,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 1717.54,
+        "discountPercentage": 39.57,
+        "rating": 4.2,
+        "stock": 111,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 69,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 508.0,
+        "discountPercentage": 31.95,
+        "rating": 5.0,
+        "stock": 85,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 70,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 3817.31,
+        "discountPercentage": 13.55,
+        "rating": 3.9,
+        "stock": 73,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 71,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 332.94,
+        "discountPercentage": 38.96,
+        "rating": 3.3,
+        "stock": 85,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 72,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 1527.42,
+        "discountPercentage": 27.98,
+        "rating": 5.0,
+        "stock": 31,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 73,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 1643.91,
+        "discountPercentage": 19.17,
+        "rating": 3.7,
+        "stock": 124,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 74,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 2439.79,
+        "discountPercentage": 27.6,
+        "rating": 4.3,
+        "stock": 72,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 75,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 2297.81,
+        "discountPercentage": 22.7,
+        "rating": 4.8,
+        "stock": 104,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 76,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 515.02,
+        "discountPercentage": 5.25,
+        "rating": 4.5,
+        "stock": 170,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 77,
+        "title": "Women's Skinny Jeans",
+        "description": "High-quality women's skinny jeans made from premium material.",
+        "category": "women's clothing",
+        "price": 2417.98,
+        "discountPercentage": 36.51,
+        "rating": 4.3,
+        "stock": 101,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 78,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 3841.9,
+        "discountPercentage": 32.31,
+        "rating": 3.1,
+        "stock": 149,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 79,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 2438.04,
+        "discountPercentage": 13.73,
+        "rating": 4.2,
+        "stock": 164,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 80,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 514.72,
+        "discountPercentage": 19.27,
+        "rating": 4.6,
+        "stock": 89,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 81,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 1919.83,
+        "discountPercentage": 14.88,
+        "rating": 4.4,
+        "stock": 101,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 82,
+        "title": "Women's Hoodie",
+        "description": "High-quality women's hoodie made from premium material.",
+        "category": "women's clothing",
+        "price": 1257.75,
+        "discountPercentage": 7.96,
+        "rating": 4.5,
+        "stock": 102,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 83,
+        "title": "Women's Hoodie",
+        "description": "High-quality women's hoodie made from premium material.",
+        "category": "women's clothing",
+        "price": 1801.48,
+        "discountPercentage": 18.88,
+        "rating": 4.3,
+        "stock": 86,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 84,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 3946.41,
+        "discountPercentage": 35.1,
+        "rating": 3.2,
+        "stock": 66,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 85,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 2226.85,
+        "discountPercentage": 29.65,
+        "rating": 4.3,
+        "stock": 49,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 86,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 2648.76,
+        "discountPercentage": 26.66,
+        "rating": 4.9,
+        "stock": 174,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 87,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 1895.3,
+        "discountPercentage": 28.77,
+        "rating": 3.5,
+        "stock": 60,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 88,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 1740.17,
+        "discountPercentage": 17.03,
+        "rating": 4.2,
+        "stock": 122,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 89,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 901.97,
+        "discountPercentage": 21.09,
+        "rating": 3.1,
+        "stock": 125,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 90,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 3902.23,
+        "discountPercentage": 10.09,
+        "rating": 3.7,
+        "stock": 155,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 91,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 3890.47,
+        "discountPercentage": 7.35,
+        "rating": 3.5,
+        "stock": 175,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 92,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 1062.21,
+        "discountPercentage": 15.46,
+        "rating": 3.9,
+        "stock": 186,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 93,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 2146.75,
+        "discountPercentage": 8.75,
+        "rating": 4.8,
+        "stock": 133,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 94,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 2543.7,
+        "discountPercentage": 34.73,
+        "rating": 4.0,
+        "stock": 57,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 95,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 568.39,
+        "discountPercentage": 15.95,
+        "rating": 4.3,
+        "stock": 164,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 96,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 3382.44,
+        "discountPercentage": 25.88,
+        "rating": 4.3,
+        "stock": 135,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 97,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 1074.93,
+        "discountPercentage": 31.81,
+        "rating": 4.8,
+        "stock": 191,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 98,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 2027.94,
+        "discountPercentage": 10.17,
+        "rating": 3.2,
+        "stock": 132,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 99,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 2854.11,
+        "discountPercentage": 28.55,
+        "rating": 4.0,
+        "stock": 80,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 100,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 2086.39,
+        "discountPercentage": 10.35,
+        "rating": 4.5,
+        "stock": 185,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 101,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 909.65,
+        "discountPercentage": 6.75,
+        "rating": 4.2,
+        "stock": 93,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 102,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 1166.66,
+        "discountPercentage": 33.21,
+        "rating": 3.6,
+        "stock": 93,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 103,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1582.95,
+        "discountPercentage": 38.33,
+        "rating": 3.2,
+        "stock": 154,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 104,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3303.63,
+        "discountPercentage": 39.68,
+        "rating": 3.4,
+        "stock": 146,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 105,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 1820.98,
+        "discountPercentage": 6.95,
+        "rating": 3.0,
+        "stock": 105,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 106,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 3544.46,
+        "discountPercentage": 30.33,
+        "rating": 4.1,
+        "stock": 174,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 107,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2345.06,
+        "discountPercentage": 27.43,
+        "rating": 4.3,
+        "stock": 178,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 108,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 1238.21,
+        "discountPercentage": 26.87,
+        "rating": 4.9,
+        "stock": 179,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 109,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 1256.38,
+        "discountPercentage": 12.04,
+        "rating": 4.0,
+        "stock": 56,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 110,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 2291.84,
+        "discountPercentage": 10.2,
+        "rating": 4.9,
+        "stock": 130,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.5,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 111,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 591.22,
+        "discountPercentage": 24.98,
+        "rating": 4.1,
+        "stock": 25,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 112,
+        "title": "Kids' Frock",
+        "description": "High-quality kids' frock made from premium material.",
+        "category": "kids clothing",
+        "price": 1325.76,
+        "discountPercentage": 37.42,
+        "rating": 3.3,
+        "stock": 151,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 113,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2058.88,
+        "discountPercentage": 23.02,
+        "rating": 4.0,
+        "stock": 113,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 114,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2484.71,
+        "discountPercentage": 32.03,
+        "rating": 4.9,
+        "stock": 15,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 115,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3087.47,
+        "discountPercentage": 28.44,
+        "rating": 3.8,
+        "stock": 34,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 116,
+        "title": "Kids' Frock",
+        "description": "High-quality kids' frock made from premium material.",
+        "category": "kids clothing",
+        "price": 1699.5,
+        "discountPercentage": 12.52,
+        "rating": 4.1,
+        "stock": 177,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 117,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2965.47,
+        "discountPercentage": 39.34,
+        "rating": 3.4,
+        "stock": 122,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 118,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 1602.79,
+        "discountPercentage": 17.58,
+        "rating": 3.0,
+        "stock": 77,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 119,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3052.31,
+        "discountPercentage": 19.29,
+        "rating": 3.5,
+        "stock": 185,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 120,
+        "title": "Kids' Frock",
+        "description": "High-quality kids' frock made from premium material.",
+        "category": "kids clothing",
+        "price": 2705.59,
+        "discountPercentage": 38.5,
+        "rating": 4.4,
+        "stock": 109,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 121,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 3311.3,
+        "discountPercentage": 21.71,
+        "rating": 5.0,
+        "stock": 178,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 5.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 122,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 2601.72,
+        "discountPercentage": 20.06,
+        "rating": 5.0,
+        "stock": 159,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 123,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 2012.13,
+        "discountPercentage": 13.12,
+        "rating": 3.4,
+        "stock": 147,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 124,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3213.53,
+        "discountPercentage": 29.56,
+        "rating": 4.4,
+        "stock": 153,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 125,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 3606.9,
+        "discountPercentage": 8.7,
+        "rating": 4.1,
+        "stock": 192,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 126,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1646.69,
+        "discountPercentage": 27.2,
+        "rating": 5.0,
+        "stock": 192,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 127,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2781.15,
+        "discountPercentage": 30.1,
+        "rating": 3.6,
+        "stock": 23,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 128,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 3246.27,
+        "discountPercentage": 34.07,
+        "rating": 4.9,
+        "stock": 43,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 129,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 2585.64,
+        "discountPercentage": 20.27,
+        "rating": 4.1,
+        "stock": 181,
+        "brand": "Prada",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 130,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 1309.72,
+        "discountPercentage": 18.27,
+        "rating": 3.7,
+        "stock": 175,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 5.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 131,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1905.33,
+        "discountPercentage": 16.21,
+        "rating": 4.6,
+        "stock": 195,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 132,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 2608.68,
+        "discountPercentage": 13.73,
+        "rating": 4.7,
+        "stock": 98,
+        "brand": "Levi's",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.9,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 133,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2529.23,
+        "discountPercentage": 32.04,
+        "rating": 3.5,
+        "stock": 19,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 134,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 992.94,
+        "discountPercentage": 18.68,
+        "rating": 3.3,
+        "stock": 76,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 135,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 3715.83,
+        "discountPercentage": 16.03,
+        "rating": 4.0,
+        "stock": 13,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 136,
+        "title": "Kids' Nightwear",
+        "description": "High-quality kids' nightwear made from premium material.",
+        "category": "kids clothing",
+        "price": 1652.86,
+        "discountPercentage": 13.14,
+        "rating": 3.5,
+        "stock": 34,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 137,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2925.02,
+        "discountPercentage": 38.14,
+        "rating": 3.8,
+        "stock": 141,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 138,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2622.97,
+        "discountPercentage": 23.81,
+        "rating": 4.0,
+        "stock": 11,
+        "brand": "Gucci",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 139,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 2679.33,
+        "discountPercentage": 32.95,
+        "rating": 4.8,
+        "stock": 34,
+        "brand": "Nike",
+        "image": "https://dummyjson.com/image/i/products/5/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 140,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 2891.36,
+        "discountPercentage": 17.33,
+        "rating": 4.0,
+        "stock": 156,
+        "brand": "Allen Solly",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 141,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2997.8,
+        "discountPercentage": 21.12,
+        "rating": 4.8,
+        "stock": 78,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 142,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2414.21,
+        "discountPercentage": 35.43,
+        "rating": 4.4,
+        "stock": 182,
+        "brand": "Van Heusen",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 143,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 893.41,
+        "discountPercentage": 14.93,
+        "rating": 3.2,
+        "stock": 124,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 144,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1704.21,
+        "discountPercentage": 37.65,
+        "rating": 4.9,
+        "stock": 47,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 145,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 2993.47,
+        "discountPercentage": 21.84,
+        "rating": 3.4,
+        "stock": 83,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/2/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 146,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 2387.5,
+        "discountPercentage": 11.65,
+        "rating": 4.8,
+        "stock": 68,
+        "brand": "H&M",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 147,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 1199.98,
+        "discountPercentage": 17.03,
+        "rating": 3.4,
+        "stock": 134,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/3/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 148,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 887.36,
+        "discountPercentage": 6.18,
+        "rating": 4.2,
+        "stock": 88,
+        "brand": "Zara",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 149,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1488.93,
+        "discountPercentage": 22.06,
+        "rating": 4.5,
+        "stock": 74,
+        "brand": "Puma",
+        "image": "https://dummyjson.com/image/i/products/1/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 150,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 1116.49,
+        "discountPercentage": 34.56,
+        "rating": 4.3,
+        "stock": 181,
+        "brand": "Adidas",
+        "image": "https://dummyjson.com/image/i/products/4/thumbnail.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    }
+]

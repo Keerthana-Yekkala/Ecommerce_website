@@ -1,0 +1,2762 @@
+[
+    {
+        "id": 1,
+        "title": "Nothing Phone 2",
+        "description": "High-quality nothing phone 2 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3395.92,
+        "discountPercentage": 34.56,
+        "rating": 4.9,
+        "stock": 140,
+        "brand": "Zara",
+        "image": "https://www.techadvisor.com/wp-content/uploads/2023/11/Nothing-Phone-2-review.jpg?quality=50&strip=all",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 2,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3023.3,
+        "discountPercentage": 12.49,
+        "rating": 3.5,
+        "stock": 94,
+        "brand": "Nike",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/mobile/6/x/j/-original-imaghxejqvpwfqh2.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 3,
+        "title": "Samsung Galaxy S23 Ultra",
+        "description": "High-quality samsung galaxy s23 ultra made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1358.75,
+        "discountPercentage": 35.02,
+        "rating": 4.4,
+        "stock": 136,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/71goZuIha-L._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 4,
+        "title": "OnePlus 11R",
+        "description": "High-quality oneplus 11r made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3783.05,
+        "discountPercentage": 5.72,
+        "rating": 5.0,
+        "stock": 137,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/51LdDwqc3ZL.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 5,
+        "title": "Nothing Phone 2",
+        "description": "High-quality nothing phone 2 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 349.26,
+        "discountPercentage": 36.65,
+        "rating": 3.1,
+        "stock": 117,
+        "brand": "Gucci",
+        "image": "https://images-cdn.ubuy.co.in/6513d18b836813692d5f0d0a-nothing-phone-2-smartphone-unlocked-5g.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 6,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1448.22,
+        "discountPercentage": 20.51,
+        "rating": 4.9,
+        "stock": 116,
+        "brand": "Puma",
+        "image": "https://m.media-amazon.com/images/I/71T5NVOgbpL._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 7,
+        "title": "Xiaomi Redmi Note 12",
+        "description": "High-quality xiaomi redmi note 12 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2196.77,
+        "discountPercentage": 16.4,
+        "rating": 4.3,
+        "stock": 191,
+        "brand": "Zara",
+        "image": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1680028893.42691134.jpg?thumb=1&w=606&h=404&width=606&height=404",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.5,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 8,
+        "title": "Vivo X90 Pro",
+        "description": "High-quality vivo x90 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 898.93,
+        "discountPercentage": 5.86,
+        "rating": 3.7,
+        "stock": 177,
+        "brand": "Nike",
+        "image": "https://m.media-amazon.com/images/I/61aSBP-1ldL._UF894,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 9,
+        "title": "Xiaomi Redmi Note 12",
+        "description": "High-quality xiaomi redmi note 12 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3163.19,
+        "discountPercentage": 27.6,
+        "rating": 3.7,
+        "stock": 70,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT57dw9a_W0QpiCqGuQRLX7rxnOaetnXj3npw&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 10,
+        "title": "Vivo X90 Pro",
+        "description": "High-quality vivo x90 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 794.84,
+        "discountPercentage": 22.77,
+        "rating": 3.0,
+        "stock": 116,
+        "brand": "Van Heusen",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-JBOFf771TgG6b2yHfJM_yswcY2X2BCO_1A&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.5,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 11,
+        "title": "Nothing Phone 2",
+        "description": "High-quality nothing phone 2 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1692.43,
+        "discountPercentage": 10.46,
+        "rating": 3.4,
+        "stock": 178,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7iAUcp9H9j-o_ghMxiD1DdV54fBHEN_5WhA&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 5.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 12,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2912.52,
+        "discountPercentage": 19.78,
+        "rating": 4.3,
+        "stock": 60,
+        "brand": "Prada",
+        "image": "https://m.media-amazon.com/images/I/71T5NVOgbpL._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 5.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 13,
+        "title": "Nothing Phone 2",
+        "description": "High-quality nothing phone 2 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2420.81,
+        "discountPercentage": 39.77,
+        "rating": 3.6,
+        "stock": 100,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuUU-GLZsi_CNHM3vYjrCcGNgBzCtHkW2R0w&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 14,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2582.27,
+        "discountPercentage": 24.46,
+        "rating": 4.3,
+        "stock": 127,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSE5fX1XTsHiimaCXfyWUfbIfC7c3FXI41tg&s",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 15,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2509.68,
+        "discountPercentage": 23.83,
+        "rating": 4.7,
+        "stock": 36,
+        "brand": "Prada",
+        "image": "https://ringke.co.in/cdn/shop/files/614F-xT8frL._SL1500_c9b4e55e-e7c1-40de-abcf-aab756ab6871.jpg?v=1685618647",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 16,
+        "title": "Vivo X90 Pro",
+        "description": "High-quality vivo x90 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3390.53,
+        "discountPercentage": 34.92,
+        "rating": 4.4,
+        "stock": 87,
+        "brand": "Van Heusen",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6EYwOag23Kpgp0oOEfH8BnUtlWLo0yqqeqQ&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 17,
+        "title": "Motorola Edge 40",
+        "description": "High-quality motorola edge 40 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3207.76,
+        "discountPercentage": 26.85,
+        "rating": 3.2,
+        "stock": 58,
+        "brand": "H&M",
+        "image": "https://motorolain.vtexassets.com/arquivos/ids/158526/moto-edge-40-neo-pdp-ecom-render-17-color-3-smqzdx76.png?v=638294917385700000",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 18,
+        "title": "Vivo X90 Pro",
+        "description": "High-quality vivo x90 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2323.1,
+        "discountPercentage": 11.17,
+        "rating": 3.3,
+        "stock": 104,
+        "brand": "Puma",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStJfmoBJllvGkdy2q18eAkxp7UJRJ9lMPfrw&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 19,
+        "title": "Realme Narzo 60",
+        "description": "High-quality realme narzo 60 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3738.06,
+        "discountPercentage": 17.11,
+        "rating": 4.0,
+        "stock": 87,
+        "brand": "Allen Solly",
+        "image": "https://m.media-amazon.com/images/I/41snmTn9mrL._AC_SY350_QL15_.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 20,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1209.44,
+        "discountPercentage": 28.82,
+        "rating": 3.8,
+        "stock": 13,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGoeE7WuNNZwjwRxzBr_xWKNgI7nk-cusBsA&s",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 21,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1292.76,
+        "discountPercentage": 13.0,
+        "rating": 4.5,
+        "stock": 78,
+        "brand": "Zara",
+        "image": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/261990_4_hrk3z5.png",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.9,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 22,
+        "title": "Oppo Reno 10 Pro",
+        "description": "High-quality oppo reno 10 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2616.27,
+        "discountPercentage": 16.56,
+        "rating": 3.7,
+        "stock": 148,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/71SgqjoTNzL.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 23,
+        "title": "Vivo X90 Pro",
+        "description": "High-quality vivo x90 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3290.04,
+        "discountPercentage": 14.81,
+        "rating": 3.0,
+        "stock": 18,
+        "brand": "Gucci",
+        "image": "https://cdn1.smartprix.com/rx-i6Ev662mf-w420-h420/vivo-x90-pro-5g.webp",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 24,
+        "title": "Samsung Galaxy S23 Ultra",
+        "description": "High-quality samsung galaxy s23 ultra made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2324.97,
+        "discountPercentage": 33.94,
+        "rating": 3.7,
+        "stock": 69,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROuwULHow6QgrvtW-7Y9r1IgR57A8a2T6d5g&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 5.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 25,
+        "title": "Vivo X90 Pro",
+        "description": "High-quality vivo x90 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2864.46,
+        "discountPercentage": 25.42,
+        "rating": 4.1,
+        "stock": 57,
+        "brand": "Nike",
+        "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202305/untitled_design_-_2023-05-05t171404-sixteen_nine_0.jpg?size=948:533",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 26,
+        "title": "Google Pixel 7 Pro",
+        "description": "High-quality google pixel 7 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 300.21,
+        "discountPercentage": 22.66,
+        "rating": 3.7,
+        "stock": 178,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU5Y9NjMWp93vaiuCuPKT8YZ776BZepC_KwQ&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 27,
+        "title": "Nothing Phone 2",
+        "description": "High-quality nothing phone 2 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2961.19,
+        "discountPercentage": 22.09,
+        "rating": 4.5,
+        "stock": 69,
+        "brand": "H&M",
+        "image": "https://s.yimg.com/ny/api/res/1.2/GnFFV_Ds5Q7rx.I8SIWLEw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xNDQw/https://s.yimg.com/os/creatr-uploaded-images/2023-07/ebf45430-263e-11ee-b9bd-70f7acf0f838",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 28,
+        "title": "Samsung Galaxy S23 Ultra",
+        "description": "High-quality samsung galaxy s23 ultra made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2269.49,
+        "discountPercentage": 12.62,
+        "rating": 3.2,
+        "stock": 58,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQof0qhwBlikQ66N_8Olzwq-VlGMRxoR2B9_w&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 29,
+        "title": "Motorola Edge 40",
+        "description": "High-quality motorola edge 40 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2230.79,
+        "discountPercentage": 24.24,
+        "rating": 3.3,
+        "stock": 70,
+        "brand": "Gucci",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/mobile/2/m/o/edge-40-pay40030in-motorola-original-imagpqzchzhg6fex.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 30,
+        "title": "Nothing Phone 2",
+        "description": "High-quality nothing phone 2 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 2333.19,
+        "discountPercentage": 9.69,
+        "rating": 4.8,
+        "stock": 93,
+        "brand": "Zara",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqngQmD6SJMASLxvt-ktc15pwaC2RPSteWxg&s",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 31,
+        "title": "OnePlus 11R",
+        "description": "High-quality oneplus 11r made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3029.48,
+        "discountPercentage": 39.48,
+        "rating": 3.3,
+        "stock": 105,
+        "brand": "Van Heusen",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZl4QVHYTA-2PxvkbU70OZIPx_-E475kH-vA&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 32,
+        "title": "Xiaomi Redmi Note 12",
+        "description": "High-quality xiaomi redmi note 12 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3453.61,
+        "discountPercentage": 18.98,
+        "rating": 3.7,
+        "stock": 76,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThl6oDiDHGYzdPWuTXnm7-RscCbYaEJvN7rQ&s",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 33,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3307.94,
+        "discountPercentage": 13.13,
+        "rating": 4.2,
+        "stock": 82,
+        "brand": "Zara",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2023/10/357389670/LZ/XP/VG/201348579/s-l1600-23-500x500.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 34,
+        "title": "Samsung Galaxy S23 Ultra",
+        "description": "High-quality samsung galaxy s23 ultra made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 604.99,
+        "discountPercentage": 17.47,
+        "rating": 3.2,
+        "stock": 107,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGgLo0b1Jo6bLsrs9Vym0HvLQ5YsV3vams6g&s",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 35,
+        "title": "Oppo Reno 10 Pro",
+        "description": "High-quality oppo reno 10 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3843.06,
+        "discountPercentage": 5.01,
+        "rating": 3.3,
+        "stock": 90,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-mkV48pR-gibUnV5t-ezY0BfeLtkAvOK9Gw&s",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 36,
+        "title": "OnePlus 11R",
+        "description": "High-quality oneplus 11r made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1839.6,
+        "discountPercentage": 17.13,
+        "rating": 3.8,
+        "stock": 51,
+        "brand": "Prada",
+        "image": "https://trentit.in/wp-content/uploads/2024/11/11-R.jpeg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 37,
+        "title": "Oppo Reno 10 Pro",
+        "description": "High-quality oppo reno 10 pro made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 617.28,
+        "discountPercentage": 16.97,
+        "rating": 4.6,
+        "stock": 149,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrShVdWxMm3fkvphYIiH1dYm427-RfwuyuEQ&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 38,
+        "title": "Xiaomi Redmi Note 12",
+        "description": "High-quality xiaomi redmi note 12 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 3736.1,
+        "discountPercentage": 22.26,
+        "rating": 3.2,
+        "stock": 74,
+        "brand": "Zara",
+        "image": "https://m.media-amazon.com/images/I/51RqvUpLWPL.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 39,
+        "title": "iPhone 14 Pro Max",
+        "description": "High-quality iphone 14 pro max made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 1875.18,
+        "discountPercentage": 35.41,
+        "rating": 3.7,
+        "stock": 37,
+        "brand": "Levi's",
+        "image": "https://img-new.cgtrader.com/items/4000916/5ea88756f2/large/iphone-14-pro-max-space-black-3d-model-5ea88756f2.webp",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 40,
+        "title": "Realme Narzo 60",
+        "description": "High-quality realme narzo 60 made from premium material.",
+        "category": "electronics - mobiles",
+        "price": 397.75,
+        "discountPercentage": 9.47,
+        "rating": 4.9,
+        "stock": 195,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCxmb2RTFzNzcxM9_fuRy5sJXVot2kAkXEXw&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 41,
+        "title": "Panasonic Android LED TV",
+        "description": "High-quality panasonic android led tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3141.11,
+        "discountPercentage": 19.64,
+        "rating": 3.6,
+        "stock": 12,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrQTvP_6Ydfr_icwUhi-KH0KU69broXgVTQ&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 42,
+        "title": "Samsung QLED 4K Smart TV",
+        "description": "High-quality samsung qled 4k smart tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3938.61,
+        "discountPercentage": 6.5,
+        "rating": 5.0,
+        "stock": 179,
+        "brand": "H&M",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/television/s/h/e/-original-imahy9qxhpvgvsbb.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.6,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 43,
+        "title": "Panasonic Android LED TV",
+        "description": "High-quality panasonic android led tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3488.34,
+        "discountPercentage": 29.59,
+        "rating": 3.4,
+        "stock": 142,
+        "brand": "Levi's",
+        "image": "https://static.wixstatic.com/media/94060f_0670f7d62672416f87ddd15eab3d9cb9~mv2.png/v1/fill/w_490,h_490,al_c,lg_1,q_85,enc_avif,quality_auto/94060f_0670f7d62672416f87ddd15eab3d9cb9~mv2.png",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 44,
+        "title": "TCL 4K QLED TV",
+        "description": "High-quality tcl 4k qled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1862.71,
+        "discountPercentage": 21.06,
+        "rating": 4.9,
+        "stock": 39,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq9QM9aai9K81sZVjE4jNppkdJWP1bSqO_bg&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 45,
+        "title": "Samsung QLED 4K Smart TV",
+        "description": "High-quality samsung qled 4k smart tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3209.76,
+        "discountPercentage": 21.05,
+        "rating": 3.7,
+        "stock": 70,
+        "brand": "Adidas",
+        "image": "https://images.samsung.com/is/image/samsung/p6pim/in/qa75q60dauxxl/gallery/in-qled-q60d-qa75q60dauxxl-539976138?$684_547_PNG$",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 46,
+        "title": "Realme 4K UHD TV",
+        "description": "High-quality realme 4k uhd tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1066.75,
+        "discountPercentage": 37.42,
+        "rating": 4.6,
+        "stock": 88,
+        "brand": "Puma",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/television/h/0/x/-original-imaghgphu8kjtgvs.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 47,
+        "title": "Realme 4K UHD TV",
+        "description": "High-quality realme 4k uhd tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3675.74,
+        "discountPercentage": 19.72,
+        "rating": 3.2,
+        "stock": 51,
+        "brand": "Puma",
+        "image": "https://tiimg.tistatic.com/fp/1/007/984/realme-65-inches-4k-ultra-hd-smart-led-google-tv-with-alexa-compatibility-606.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.7,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 48,
+        "title": "Hisense Tornado 4K TV",
+        "description": "High-quality hisense tornado 4k tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1612.96,
+        "discountPercentage": 34.1,
+        "rating": 4.2,
+        "stock": 180,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpDtVdnaOuIsaHSyl5VaPp8RxEYr2Ti-xRZA&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.6,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 49,
+        "title": "Sony Bravia OLED TV",
+        "description": "High-quality sony bravia oled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 2208.87,
+        "discountPercentage": 18.62,
+        "rating": 4.0,
+        "stock": 41,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkHmIX1AbtM0qFANwGTDWRL6qFQlS0PRzTRw&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 50,
+        "title": "LG NanoCell UHD TV",
+        "description": "High-quality lg nanocell uhd tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3680.79,
+        "discountPercentage": 22.77,
+        "rating": 4.9,
+        "stock": 156,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWSwFKe8GbHBaGDusV-a9HeOCmMee69_9HXg&s",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 5.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 51,
+        "title": "Vu Cinema Smart TV",
+        "description": "High-quality vu cinema smart tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3231.49,
+        "discountPercentage": 20.03,
+        "rating": 4.7,
+        "stock": 150,
+        "brand": "Allen Solly",
+        "image": "https://static.toiimg.com/thumb/msid-73277163,width-400,resizemode-4/73277163.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 52,
+        "title": "Hisense Tornado 4K TV",
+        "description": "High-quality hisense tornado 4k tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3237.72,
+        "discountPercentage": 9.63,
+        "rating": 4.9,
+        "stock": 82,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYKULsIcUcMdnE9StsfoAD4z6JWZLHq2dJDQ&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 53,
+        "title": "Panasonic Android LED TV",
+        "description": "High-quality panasonic android led tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1329.75,
+        "discountPercentage": 7.14,
+        "rating": 4.8,
+        "stock": 85,
+        "brand": "Van Heusen",
+        "image": "https://m.media-amazon.com/images/I/814ODe0DZlL.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 54,
+        "title": "Mi LED Smart TV 5X",
+        "description": "High-quality mi led smart tv 5x made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1206.64,
+        "discountPercentage": 16.65,
+        "rating": 3.9,
+        "stock": 96,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0sjDpu8HlyGau2Jp4uT1_--8_kaJpnB30Xg&s",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 55,
+        "title": "OnePlus Y1S Pro",
+        "description": "High-quality oneplus y1s pro made from premium material.",
+        "category": "electronics - tvs",
+        "price": 690.49,
+        "discountPercentage": 29.35,
+        "rating": 3.6,
+        "stock": 133,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8A-BLtB_cW4xz5zChn3xOTs0ynV73xPnkWw&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 56,
+        "title": "Hisense Tornado 4K TV",
+        "description": "High-quality hisense tornado 4k tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1943.26,
+        "discountPercentage": 8.19,
+        "rating": 4.5,
+        "stock": 159,
+        "brand": "Zara",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLce1JXNQk88WOtj_FAY-Oc7UR9jaDRUNHg&s",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.4,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 57,
+        "title": "Mi LED Smart TV 5X",
+        "description": "High-quality mi led smart tv 5x made from premium material.",
+        "category": "electronics - tvs",
+        "price": 818.79,
+        "discountPercentage": 27.7,
+        "rating": 3.2,
+        "stock": 94,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZgkUj2p0aR-lWP192LoTDAScRm3a8Ts4o0Q&s",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 58,
+        "title": "TCL 4K QLED TV",
+        "description": "High-quality tcl 4k qled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3308.06,
+        "discountPercentage": 6.22,
+        "rating": 3.6,
+        "stock": 186,
+        "brand": "Zara",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn8nM_knKRl_424STr3qvNEWJJcnMQFqRAFA&s",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 59,
+        "title": "Vu Cinema Smart TV",
+        "description": "High-quality vu cinema smart tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 2445.78,
+        "discountPercentage": 20.42,
+        "rating": 3.8,
+        "stock": 61,
+        "brand": "Van Heusen",
+        "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/television/e/x/r/55cinema-vu-original-imahy3fvn5q5meks.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 60,
+        "title": "TCL 4K QLED TV",
+        "description": "High-quality tcl 4k qled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1767.65,
+        "discountPercentage": 13.68,
+        "rating": 3.4,
+        "stock": 150,
+        "brand": "Van Heusen",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-cP9eqfP0vn4Nh8PsnEZMu2cRipJmGN5KdA&s",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 61,
+        "title": "Hisense Tornado 4K TV",
+        "description": "High-quality hisense tornado 4k tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3935.29,
+        "discountPercentage": 32.61,
+        "rating": 3.6,
+        "stock": 162,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqZuse1a5A_4CLWywWkzAzOID7Xv1oRr88jg&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 5.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 62,
+        "title": "Sony Bravia OLED TV",
+        "description": "High-quality sony bravia oled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3824.97,
+        "discountPercentage": 5.2,
+        "rating": 4.4,
+        "stock": 24,
+        "brand": "Van Heusen",
+        "image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2022/08/sony-bravia-xr-master-series-a95k-oled-tv-1659965510.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.1,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 63,
+        "title": "LG NanoCell UHD TV",
+        "description": "High-quality lg nanocell uhd tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 2132.38,
+        "discountPercentage": 36.56,
+        "rating": 4.9,
+        "stock": 53,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZTyfh0WuW4iF7MTRLSvTGPtvE7hrid_9PuQ&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 5.0,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 64,
+        "title": "Sony Bravia OLED TV",
+        "description": "High-quality sony bravia oled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 648.5,
+        "discountPercentage": 23.47,
+        "rating": 4.0,
+        "stock": 67,
+        "brand": "Van Heusen",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqfrfA0F_pkZgaZlO-MPmDRctCvv-l9oG_Cg&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 65,
+        "title": "OnePlus Y1S Pro",
+        "description": "High-quality oneplus y1s pro made from premium material.",
+        "category": "electronics - tvs",
+        "price": 2357.41,
+        "discountPercentage": 9.53,
+        "rating": 4.0,
+        "stock": 112,
+        "brand": "Allen Solly",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2uc0lZrPHepD9y7h-LmZEZjmbHMeIvAo6Kw&s",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 66,
+        "title": "Vu Cinema Smart TV",
+        "description": "High-quality vu cinema smart tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1982.7,
+        "discountPercentage": 27.36,
+        "rating": 4.9,
+        "stock": 59,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIM__73FA8bRaDa3TyJaFpQ5wqHZ9Vr-0n7A&s",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.4,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 67,
+        "title": "TCL 4K QLED TV",
+        "description": "High-quality tcl 4k qled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3372.93,
+        "discountPercentage": 7.81,
+        "rating": 4.8,
+        "stock": 68,
+        "brand": "Adidas",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzrSMlYOlQfIHulw5ZbbIhOZ9brlllh-bz6w&s",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 5.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 68,
+        "title": "Samsung QLED 4K Smart TV",
+        "description": "High-quality samsung qled 4k smart tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 2058.21,
+        "discountPercentage": 18.66,
+        "rating": 4.2,
+        "stock": 167,
+        "brand": "Zara",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT37B4OLzKBBd1tlOMzCXT67MP02Z-FuCHMmA&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 69,
+        "title": "Mi LED Smart TV 5X",
+        "description": "High-quality mi led smart tv 5x made from premium material.",
+        "category": "electronics - tvs",
+        "price": 1350.79,
+        "discountPercentage": 33.25,
+        "rating": 3.3,
+        "stock": 90,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtBsoT8rRw9o1P8IuC7ze3rsNswoqCCVcROA&s",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 70,
+        "title": "TCL 4K QLED TV",
+        "description": "High-quality tcl 4k qled tv made from premium material.",
+        "category": "electronics - tvs",
+        "price": 3433.84,
+        "discountPercentage": 32.91,
+        "rating": 3.3,
+        "stock": 116,
+        "brand": "Zara",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWGnOBn5vtBqKEvDJv5b8Tav2ZRT3rJU1zrg&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 71,
+        "title": "Acer Predator Helios 300",
+        "description": "High-quality acer predator helios 300 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 772.97,
+        "discountPercentage": 29.9,
+        "rating": 3.3,
+        "stock": 128,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlfM9ec9x8wCWppVhlWs6wCfPpYfy6PTZA5A&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 72,
+        "title": "Acer Predator Helios 300",
+        "description": "High-quality acer predator helios 300 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 1784.88,
+        "discountPercentage": 9.01,
+        "rating": 3.7,
+        "stock": 110,
+        "brand": "Gucci",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqXYc8cZjVwj006BsUhZvtU1GoZ8ISR5KsbQ&s",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 73,
+        "title": "HP Spectre x360",
+        "description": "High-quality hp spectre x360 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3397.41,
+        "discountPercentage": 20.19,
+        "rating": 4.0,
+        "stock": 22,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/71vFiBdplZL._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 74,
+        "title": "Microsoft Surface Laptop 5",
+        "description": "High-quality microsoft surface laptop 5 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3244.78,
+        "discountPercentage": 11.47,
+        "rating": 3.8,
+        "stock": 118,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/61TcwMvDs7L._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 75,
+        "title": "Lenovo Legion 5 Pro",
+        "description": "High-quality lenovo legion 5 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3041.93,
+        "discountPercentage": 8.62,
+        "rating": 3.3,
+        "stock": 114,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/61SAVk2BzpL._UF1000,1000_QL80_.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 76,
+        "title": "Apple MacBook Pro M2",
+        "description": "High-quality apple macbook pro m2 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 423.91,
+        "discountPercentage": 13.98,
+        "rating": 3.8,
+        "stock": 184,
+        "brand": "Adidas",
+        "image": "https://techcrunch.com/wp-content/uploads/2022/06/CMC_1384.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 77,
+        "title": "Microsoft Surface Laptop 5",
+        "description": "High-quality microsoft surface laptop 5 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 2279.73,
+        "discountPercentage": 19.87,
+        "rating": 4.5,
+        "stock": 118,
+        "brand": "H&M",
+        "image": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/MSFT-Surface-Laptop-5-shown-back-Platinum-colour-RE50wFq?fmt=png-alpha&scl=1",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 78,
+        "title": "HP Spectre x360",
+        "description": "High-quality hp spectre x360 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 835.29,
+        "discountPercentage": 30.21,
+        "rating": 4.9,
+        "stock": 128,
+        "brand": "Puma",
+        "image": "https://techstore.co.in/cdn/shop/articles/Hp-Spectre-07.jpg?v=1487510918",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 5.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 79,
+        "title": "Lenovo Legion 5 Pro",
+        "description": "High-quality lenovo legion 5 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 2097.49,
+        "discountPercentage": 23.25,
+        "rating": 3.6,
+        "stock": 74,
+        "brand": "Adidas",
+        "image": "https://images-cdn.ubuy.co.in/6361bc1783239549757f3a43-2021-lenovo-legion-5i-pro-gen-6-gaming.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.3,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 80,
+        "title": "Dell XPS 15",
+        "description": "High-quality dell xps 15 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 1334.48,
+        "discountPercentage": 38.74,
+        "rating": 4.2,
+        "stock": 129,
+        "brand": "Levi's",
+        "image": "https://dellstatic.luroconnect.com/media/catalog/product/cache/74ae05ef3745aec30d7f5a287debd7f5/i/n/indhs-xps-9530-co_2.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 81,
+        "title": "Samsung Galaxy Book3 Pro",
+        "description": "High-quality samsung galaxy book3 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 2490.45,
+        "discountPercentage": 18.65,
+        "rating": 3.5,
+        "stock": 197,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFOe91liMLGYuYUD0txgN9n6FRleSvlFZ17Q&s",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 82,
+        "title": "MSI Katana GF76",
+        "description": "High-quality msi katana gf76 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3270.12,
+        "discountPercentage": 15.48,
+        "rating": 3.5,
+        "stock": 129,
+        "brand": "Adidas",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS14TWikKPv8b0eO3owi2NBVSpBQhuQn3YO5w&s",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 83,
+        "title": "LG Gram 17",
+        "description": "High-quality lg gram 17 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3702.02,
+        "discountPercentage": 18.59,
+        "rating": 3.1,
+        "stock": 123,
+        "brand": "Van Heusen",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhOfyYr55pxHcXQr4-uejsr292wN7RO3e5yQ&s",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 84,
+        "title": "Dell XPS 15",
+        "description": "High-quality dell xps 15 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3119.19,
+        "discountPercentage": 38.58,
+        "rating": 4.1,
+        "stock": 147,
+        "brand": "Gucci",
+        "image": "https://images-cdn.ubuy.co.in/634f08b944cc7b01e01734f3-dell-xps-15-9510-15-6-34-notebook.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 85,
+        "title": "Lenovo Legion 5 Pro",
+        "description": "High-quality lenovo legion 5 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3693.58,
+        "discountPercentage": 8.87,
+        "rating": 3.6,
+        "stock": 25,
+        "brand": "Allen Solly",
+        "image": "https://p4-ofp.static.pub/fes/cms/2022/06/16/s444ye7sqwg6rv1b8on54vm77eopra543125.png",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 86,
+        "title": "Lenovo Legion 5 Pro",
+        "description": "High-quality lenovo legion 5 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 624.56,
+        "discountPercentage": 17.0,
+        "rating": 3.3,
+        "stock": 188,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV4j5tL2zSn2VxoAVd_0GuOE6mD-BhsNXFVQ&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 87,
+        "title": "Apple MacBook Pro M2",
+        "description": "High-quality apple macbook pro m2 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 387.45,
+        "discountPercentage": 9.71,
+        "rating": 4.3,
+        "stock": 73,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk1sZYEC1bVu7jolHgw0vudVawvsFZV0slHg&s",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 88,
+        "title": "Apple MacBook Pro M2",
+        "description": "High-quality apple macbook pro m2 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 962.0,
+        "discountPercentage": 13.68,
+        "rating": 3.9,
+        "stock": 14,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRreczaCYUQGVxeONelnVRCXVggAWUb-hQAKg&s",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 89,
+        "title": "Dell XPS 15",
+        "description": "High-quality dell xps 15 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3053.34,
+        "discountPercentage": 9.07,
+        "rating": 3.9,
+        "stock": 31,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH8fgLeLUU4qu-H6dgQBE4SEEGw2Y7kLUgBA&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 90,
+        "title": "Microsoft Surface Laptop 5",
+        "description": "High-quality microsoft surface laptop 5 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3420.26,
+        "discountPercentage": 35.2,
+        "rating": 4.0,
+        "stock": 109,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxnDv-hv2HbciKWsBNxxdqFREASICIdDpsTQ&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 91,
+        "title": "LG Gram 17",
+        "description": "High-quality lg gram 17 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 1511.13,
+        "discountPercentage": 25.51,
+        "rating": 4.7,
+        "stock": 69,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwGF9HWV6CR_mFbxHx7fVsu-BHbG35bgPN_g&s",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 92,
+        "title": "Lenovo Legion 5 Pro",
+        "description": "High-quality lenovo legion 5 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 347.69,
+        "discountPercentage": 35.05,
+        "rating": 3.7,
+        "stock": 29,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg2Wk9Gk2kxVcWIwjyVnK9jCvaObNXmZAWxw&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 93,
+        "title": "Dell XPS 15",
+        "description": "High-quality dell xps 15 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 744.81,
+        "discountPercentage": 30.22,
+        "rating": 4.5,
+        "stock": 98,
+        "brand": "Puma",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMVesAYnfzDqIjQWZpLRk1C8ZIB3Y0weijKQ&s",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 94,
+        "title": "HP Spectre x360",
+        "description": "High-quality hp spectre x360 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3452.17,
+        "discountPercentage": 14.59,
+        "rating": 4.1,
+        "stock": 12,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjjDMMazCb87vvExhx5L4lWL5QsI_SGo3fgA&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 95,
+        "title": "MSI Katana GF76",
+        "description": "High-quality msi katana gf76 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 798.44,
+        "discountPercentage": 28.69,
+        "rating": 4.5,
+        "stock": 63,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1q5oN21SHBFxc74YPrCrAyo4Jtgmo2lMirg&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 96,
+        "title": "Samsung Galaxy Book3 Pro",
+        "description": "High-quality samsung galaxy book3 pro made from premium material.",
+        "category": "electronics - laptops",
+        "price": 2107.52,
+        "discountPercentage": 7.53,
+        "rating": 3.1,
+        "stock": 25,
+        "brand": "Van Heusen",
+        "image": "https://m.media-amazon.com/images/I/71eEJsedjoL.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 97,
+        "title": "ASUS ROG Strix G16",
+        "description": "High-quality asus rog strix g16 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3304.59,
+        "discountPercentage": 18.65,
+        "rating": 4.2,
+        "stock": 136,
+        "brand": "Allen Solly",
+        "image": "https://m.media-amazon.com/images/I/71xhw+ElylL.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 98,
+        "title": "Acer Predator Helios 300",
+        "description": "High-quality acer predator helios 300 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3976.42,
+        "discountPercentage": 23.93,
+        "rating": 4.6,
+        "stock": 37,
+        "brand": "Allen Solly",
+        "image": "https://i.ytimg.com/vi/vQJeIQYHCnE/maxresdefault.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 99,
+        "title": "Microsoft Surface Laptop 5",
+        "description": "High-quality microsoft surface laptop 5 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 1223.39,
+        "discountPercentage": 31.83,
+        "rating": 4.9,
+        "stock": 63,
+        "brand": "Puma",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwnbWHPGcUgfgHOIym7r327HNZHvmXwC1cKg&s",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.8,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 100,
+        "title": "Microsoft Surface Laptop 5",
+        "description": "High-quality microsoft surface laptop 5 made from premium material.",
+        "category": "electronics - laptops",
+        "price": 3444.57,
+        "discountPercentage": 38.06,
+        "rating": 4.5,
+        "stock": 197,
+        "brand": "Adidas",
+        "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/302366_0_bighua.png?tr=w-600",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    }
+]
