@@ -3,11 +3,165 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Wishlist</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0d6efd;
+            padding: 15px 30px;
+            color: white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .top-nav h1 {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .top-nav a {
+            text-decoration: none;
+            color: white;
+            background: #0056d2;
+            padding: 8px 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .top-nav a:hover {
+            background-color: #ffb703;
+            color: black;
+        }
+
+        #wishlist-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            max-width: 200px;
+            height: 200px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            color: #0d6efd;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .card p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .remove-btn {
+            background-color: #dc3545;
+            color: white;
+            padding: 6px 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .remove-btn:hover {
+            background-color: #b02a37;
+        }
+
+        #empty-message {
+            text-align: center;
+            font-size: 18px;
+            color: red;
+            margin-top: 30px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Wishlist</h1>
-    
-    
+
+<div class="top-nav">
+    <h1>My Wishlist ❤️</h1>
+    <a href="index.html">🏠 Back to Shop</a>
+</div>
+
+<p id="empty-message" style="display:none;">Your wishlist is empty!</p>
+<div id="wishlist-container"></div>
+
+<script>
+    const wishlistContainer = document.getElementById("wishlist-container");
+    const emptyMessage = document.getElementById("empty-message");
+
+    let allProducts = JSON.parse(localStorage.getItem("allProducts")) || [];
+    let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    function displayWishlist() {
+        wishlistContainer.innerHTML = "";
+
+        if (wishlist.length === 0) {
+            emptyMessage.style.display = "block";
+            return;
+        } else {
+            emptyMessage.style.display = "none";
+        }
+
+        const wishlistProducts = allProducts.filter(item => wishlist.includes(item.id));
+
+        wishlistProducts.forEach(product => {
+            const card = document.createElement("div");
+            card.classList.add("card");
+
+            card.innerHTML = `
+                <img src="${product.image}" alt="${product.title}">
+                <h2>${product.title}</h2>
+                <p>Price: ₹${product.price}</p>
+                <button class="remove-btn" data-id="${product.id}">Remove</button>
+            `;
+
+            wishlistContainer.appendChild(card);
+
+            card.querySelector(".remove-btn").addEventListener("click", () => {
+                removeFromWishlist(product.id);
+            });
+        });
+    }
+
+    function removeFromWishlist(productId) {
+        wishlist = wishlist.filter(id => id !== productId);
+        localStorage.setItem("wishlist", JSON.stringify(wishlist));
+        displayWishlist();
+    }
+
+    displayWishlist();
+</script>
+
 </body>
 </html>
