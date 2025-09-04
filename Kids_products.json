@@ -1,0 +1,1386 @@
+ [{
+        "id": 100,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 2086.39,
+        "discountPercentage": 10.35,
+        "rating": 4.5,
+        "stock": 185,
+        "brand": "Prada",
+        "image": "https://nolabels.in/cdn/shop/files/DSC09318_7ebc01b9-799d-4206-8140-8160c7d2e934.jpg?v=1736237418&width=1080",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 101,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 909.65,
+        "discountPercentage": 6.75,
+        "rating": 4.2,
+        "stock": 93,
+        "brand": "Nike",
+        "image": "https://images-cdn.ubuy.co.in/66b7afb3177320116f66a9eb-boys-girls-sport-shorts-kids-summer.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 102,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 1166.66,
+        "discountPercentage": 33.21,
+        "rating": 3.6,
+        "stock": 93,
+        "brand": "Zara",
+        "image": "https://thebanyantee.com/cdn/shop/files/kids-hoodie-2-baby-pink.jpg?v=1751706178&width=1445",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 103,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1582.95,
+        "discountPercentage": 38.33,
+        "rating": 3.2,
+        "stock": 154,
+        "brand": "Puma",
+        "image":"https://cdn.shopaccino.com/ajoobaa/products/handknitted-full-sleeves-colourful-striped-sweater-for-kids-red-873079_m.jpg?v=589",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 104,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3303.63,
+        "discountPercentage": 39.68,
+        "rating": 3.4,
+        "stock": 146,
+        "brand": "Nike",
+        "image": "https://m.media-amazon.com/images/I/81Y8vzvU5WL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 105,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 1820.98,
+        "discountPercentage": 6.95,
+        "rating": 3.0,
+        "stock": 105,
+        "brand": "Levi's",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/APRIL/23/5KXeoywk_74f8bbb2cf544511bdfd821d799384f8.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 106,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 3544.46,
+        "discountPercentage": 30.33,
+        "rating": 4.1,
+        "stock": 174,
+        "brand": "Levi's",
+        "image": "https://images.jdmagicbox.com/quickquotes/images_main/children-s-jean-2026204952-m5rlkuf6.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 107,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2345.06,
+        "discountPercentage": 27.43,
+        "rating": 4.3,
+        "stock": 178,
+        "brand": "H&M",
+        "image": "https://images.meesho.com/images/products/290872556/xp62n_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 108,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 1238.21,
+        "discountPercentage": 26.87,
+        "rating": 4.9,
+        "stock": 179,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/814ni7i-6FL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 109,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 1256.38,
+        "discountPercentage": 12.04,
+        "rating": 4.0,
+        "stock": 56,
+        "brand": "Van Heusen",
+        "image": "https://brownliving.in/cdn/shop/files/human-nature-kids-unisex-organic-cotton-t-shirt-white-ek-saath-sustainable-kids-t-shirts-brown-living-hn-kt-white-2-473026.jpg?v=1720439122",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 110,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 2291.84,
+        "discountPercentage": 10.2,
+        "rating": 4.9,
+        "stock": 130,
+        "brand": "Zara",
+        "image": "https://images.meesho.com/images/products/65146693/n8x8i_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.5,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 111,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 591.22,
+        "discountPercentage": 24.98,
+        "rating": 4.1,
+        "stock": 25,
+        "brand": "Levi's",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2024/DECEMBER/2/15FsilNs_31a957b3099847798c93576baa7877e0.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 112,
+        "title": "Kids' Frock",
+        "description": "High-quality kids' frock made from premium material.",
+        "category": "kids clothing",
+        "price": 1325.76,
+        "discountPercentage": 37.42,
+        "rating": 3.3,
+        "stock": 151,
+        "brand": "Prada",
+        "image": "https://stanwellskids.in/cdn/shop/files/Peach_Shade_Swan_Theme_Handmade_Applique_Partywear_Step_Frock_Stanwells_Kids_1.jpg?v=1737107173&width=1080",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 113,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2058.88,
+        "discountPercentage": 23.02,
+        "rating": 4.0,
+        "stock": 113,
+        "brand": "H&M",
+        "image": "https://img.tatacliq.com/images/i25//437Wx649H/MP000000026953466_437Wx649H_202507031820571.jpeg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 114,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2484.71,
+        "discountPercentage": 32.03,
+        "rating": 4.9,
+        "stock": 15,
+        "brand": "Adidas",
+        "image": "https://m.media-amazon.com/images/I/811gsOIz-5L._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 115,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3087.47,
+        "discountPercentage": 28.44,
+        "rating": 3.8,
+        "stock": 34,
+        "brand": "Puma",
+        "image": "https://images.meesho.com/images/products/309070393/nmk12_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 116,
+        "title": "Kids' Frock",
+        "description": "High-quality kids' frock made from premium material.",
+        "category": "kids clothing",
+        "price": 1699.5,
+        "discountPercentage": 12.52,
+        "rating": 4.1,
+        "stock": 177,
+        "brand": "Levi's",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/29524966/2024/5/13/3658e688-470e-4cd0-9294-2065ddb8ab751715622996827BAESDFlutterSleeveNetFitFlareDress1.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 117,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2965.47,
+        "discountPercentage": 39.34,
+        "rating": 3.4,
+        "stock": 122,
+        "brand": "Adidas",
+        "image": "https://brownliving.in/cdn/shop/files/human-nature-kids-unisex-organic-cotton-t-shirt-white-ek-saath-sustainable-kids-t-shirts-brown-living-hn-kt-white-2-325646.jpg?v=1720439122&width=1200",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 118,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 1602.79,
+        "discountPercentage": 17.58,
+        "rating": 3.0,
+        "stock": 77,
+        "brand": "Prada",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/JULY/17/owmacYlQ_23247e6a70224cc596c2727d956214da.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 119,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3052.31,
+        "discountPercentage": 19.29,
+        "rating": 3.5,
+        "stock": 185,
+        "brand": "Zara",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIJM7SQ6OTO_ewAOBAd-F5D9wLUlMQHnL2aQ&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 120,
+        "title": "Kids' Frock",
+        "description": "High-quality kids' frock made from premium material.",
+        "category": "kids clothing",
+        "price": 2705.59,
+        "discountPercentage": 38.5,
+        "rating": 4.4,
+        "stock": 109,
+        "brand": "Puma",
+        "image": "https://www.jiomart.com/images/product/original/rvriwubuvd/aashrun-kids-frocks-kids-dress-party-wear-party-frocks-fancy-frocks-fancy-frockrocks-rayon-frocks-rayon-frock-blue-frock-knee-length-frock-frock-for-girls-frocks-for-kids-baby-dress-baby-frocks-white-product-images-rvriwubuvd-0-202309081315.jpg?im=Resize=(500,630)",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 121,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 3311.3,
+        "discountPercentage": 21.71,
+        "rating": 5.0,
+        "stock": 178,
+        "brand": "Nike",
+        "image": "https://images.meesho.com/images/products/485591916/f9pqp_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 5.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 122,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 2601.72,
+        "discountPercentage": 20.06,
+        "rating": 5.0,
+        "stock": 159,
+        "brand": "Puma",
+        "image": "https://m.media-amazon.com/images/I/519hYu5ACZL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 123,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 2012.13,
+        "discountPercentage": 13.12,
+        "rating": 3.4,
+        "stock": 147,
+        "brand": "Zara",
+        "image": "https://trenz.co.in/cdn/shop/products/skate-all-day-hoodie-sweatshirt-kids-201648.jpg?v=1705656085",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 124,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 3213.53,
+        "discountPercentage": 29.56,
+        "rating": 4.4,
+        "stock": 153,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrC8_7DEsxUDKPiuQFTG_xh5hUFDtg3zYM4w&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 125,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 3606.9,
+        "discountPercentage": 8.7,
+        "rating": 4.1,
+        "stock": 192,
+        "brand": "Allen Solly",
+        "image": "https://miarcus.com/cdn/shop/files/farm-friends-knitted-colorblock-sweater-for-kids-8904351944926-360457.webp?v=1750156687",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 126,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1646.69,
+        "discountPercentage": 27.2,
+        "rating": 5.0,
+        "stock": 192,
+        "brand": "Gucci",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTuOPRqUt7jBwmPr8nr1vhpNobSyUm_e-rXw&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 127,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2781.15,
+        "discountPercentage": 30.1,
+        "rating": 3.6,
+        "stock": 23,
+        "brand": "Levi's",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/29524964/2024/5/14/28f21d13-9753-4337-b032-e41403e6eb3e1715663385068BAESDFloralFlutterSleeveNetFitFlareDress1.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.1,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 128,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 3246.27,
+        "discountPercentage": 34.07,
+        "rating": 4.9,
+        "stock": 43,
+        "brand": "Allen Solly",
+        "image": "https://assets.ajio.com/medias/sys_master/root/20240220/NHdx/65d4bd2505ac7d77bb6a208a/-473Wx593H-410353425-black-MODEL.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 129,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 2585.64,
+        "discountPercentage": 20.27,
+        "rating": 4.1,
+        "stock": 181,
+        "brand": "Prada",
+        "image": "https://images.meesho.com/images/products/143521215/r9vxu_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 130,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 1309.72,
+        "discountPercentage": 18.27,
+        "rating": 3.7,
+        "stock": 175,
+        "brand": "Puma",
+        "image": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/cbb7ae2c7fe640beb5feaef9011a3051_9366/club-tennis-3-stripes-shorts.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 5.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 131,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1905.33,
+        "discountPercentage": 16.21,
+        "rating": 4.6,
+        "stock": 195,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT38I1zjEtp4kA0A9wDC2wb_VYqlFJEJncbyA&s",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 132,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 2608.68,
+        "discountPercentage": 13.73,
+        "rating": 4.7,
+        "stock": 98,
+        "brand": "Levi's",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/JANUARY/13/C7xISoER_7ad42747d63d48a2a9d013ba38c16bff.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.9,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 133,
+        "title": "Kids' Cotton T-Shirt",
+        "description": "High-quality kids' cotton t-shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 2529.23,
+        "discountPercentage": 32.04,
+        "rating": 3.5,
+        "stock": 19,
+        "brand": "Zara",
+        "image": "https://tirupurbrands.com/wp-content/uploads/2021/09/Toddler-mint-color-T-Shirt-in-Tirupur.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 134,
+        "title": "Kids' Hoodie",
+        "description": "High-quality kids' hoodie made from premium material.",
+        "category": "kids clothing",
+        "price": 992.94,
+        "discountPercentage": 18.68,
+        "rating": 3.3,
+        "stock": 76,
+        "brand": "H&M",
+        "image": "https://fullyfilmy.in/cdn/shop/files/THE-BOYS-HOODIE.jpg?v=1747991175",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 135,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 3715.83,
+        "discountPercentage": 16.03,
+        "rating": 4.0,
+        "stock": 13,
+        "brand": "Zara",
+        "image": "https://m.media-amazon.com/images/I/61fAUpfhYOL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 136,
+        "title": "Kids' Nightwear",
+        "description": "High-quality kids' nightwear made from premium material.",
+        "category": "kids clothing",
+        "price": 1652.86,
+        "discountPercentage": 13.14,
+        "rating": 3.5,
+        "stock": 34,
+        "brand": "Puma",
+        "image": "https://cdn-lkjcp.nitrocdn.com/TTzjESNKDJTFfIZroHkrsysXJTbHIAbV/assets/images/optimized/rev-7a2139f/www.pinkblueindia.com/wp-content/uploads/2021/07/twins-baby-satin-night-suit.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 137,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2925.02,
+        "discountPercentage": 38.14,
+        "rating": 3.8,
+        "stock": 141,
+        "brand": "Allen Solly",
+        "image": "https://www.cutedoll.in/cdn/shop/files/3158A.jpg?v=1715855457",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 138,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2622.97,
+        "discountPercentage": 23.81,
+        "rating": 4.0,
+        "stock": 11,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/81FI4CWKN+L._UY350_.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 139,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 2679.33,
+        "discountPercentage": 32.95,
+        "rating": 4.8,
+        "stock": 34,
+        "brand": "Nike",
+        "image": "https://www.jiomart.com/images/product/original/rvenckznak/gs-enterprise-fashion-boys-black-denim-jeans-5-6-years-product-images-rvenckznak-0-202302111226.jpg?im=Resize=(500,630)",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 140,
+        "title": "Kids' Sports Shorts",
+        "description": "High-quality kids' sports shorts made from premium material.",
+        "category": "kids clothing",
+        "price": 2891.36,
+        "discountPercentage": 17.33,
+        "rating": 4.0,
+        "stock": 156,
+        "brand": "Allen Solly",
+        "image": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/0fc609b691b44a85b9bf804cc9abf412_9366/tiro-24-shorts-kids.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 141,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2997.8,
+        "discountPercentage": 21.12,
+        "rating": 4.8,
+        "stock": 78,
+        "brand": "Van Heusen",
+        "image": "https://www.kidsbee.in/wp-content/uploads/2023/06/kids-birthday-frock-party-wear.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 142,
+        "title": "Kids' Party Dress",
+        "description": "High-quality kids' party dress made from premium material.",
+        "category": "kids clothing",
+        "price": 2414.21,
+        "discountPercentage": 35.43,
+        "rating": 4.4,
+        "stock": 182,
+        "brand": "Van Heusen",
+        "image": "https://i.pinimg.com/236x/44/ce/ff/44ceffa8034bb95ad6c4dbd9f90bb7e1.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 143,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 893.41,
+        "discountPercentage": 14.93,
+        "rating": 3.2,
+        "stock": 124,
+        "brand": "H&M",
+        "image": "https://www.jiomart.com/images/product/original/rvy0bskhw0/chhutku-chhutki-kids-solid-soft-cotton-fabric-shirt-for-baby-boy-casual-wear-slim-fit-long-sleeve-comfortable-stylish-shirt-colour-beige-green-size-5-6-years-product-images-rvy0bskhw0-0-202402131531.jpg?im=Resize=(1000,1000)",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 144,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1704.21,
+        "discountPercentage": 37.65,
+        "rating": 4.9,
+        "stock": 47,
+        "brand": "H&M",
+        "image": "https://images.meesho.com/images/products/430438353/c7gix_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 145,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 2993.47,
+        "discountPercentage": 21.84,
+        "rating": 3.4,
+        "stock": 83,
+        "brand": "Zara",
+        "image": "https://www.jiomart.com/images/product/original/rvb7aua82u/palay-unisex-yellow-polyester-raincoat-for-school-boys-girls-with-hood-pockets-and-school-bag-coverage-bright-color-raincoat-product-images-rvb7aua82u-0-202306142037.jpg?im=Resize=(500,630)",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 146,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 2387.5,
+        "discountPercentage": 11.65,
+        "rating": 4.8,
+        "stock": 68,
+        "brand": "H&M",
+        "image": "https://www.allextreme.in/media/catalog/product/b/0/b0bnw1r7m7_1.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 147,
+        "title": "Kids' Denim Jeans",
+        "description": "High-quality kids' denim jeans made from premium material.",
+        "category": "kids clothing",
+        "price": 1199.98,
+        "discountPercentage": 17.03,
+        "rating": 3.4,
+        "stock": 134,
+        "brand": "Adidas",
+        "image": "https://www.mumkins.in/cdn/shop/products/jeans-for-kids-gl064956-lightblue-4.jpg?v=1755694463&width=1080",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 148,
+        "title": "Kids' Casual Shirt",
+        "description": "High-quality kids' casual shirt made from premium material.",
+        "category": "kids clothing",
+        "price": 887.36,
+        "discountPercentage": 6.18,
+        "rating": 4.2,
+        "stock": 88,
+        "brand": "Zara",
+        "image": "https://www.popees.com/cdn/shop/files/004A-KF-B-SH-634.jpg?v=1725094274",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 149,
+        "title": "Kids' Sweater",
+        "description": "High-quality kids' sweater made from premium material.",
+        "category": "kids clothing",
+        "price": 1488.93,
+        "discountPercentage": 22.06,
+        "rating": 4.5,
+        "stock": 74,
+        "brand": "Puma",
+        "image": "https://miarcus.com/cdn/shop/files/misty-glimmer-knitted-sweater-for-kids-8904351948139-541910.webp?v=1721277050",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 150,
+        "title": "Kids' Raincoat",
+        "description": "High-quality kids' raincoat made from premium material.",
+        "category": "kids clothing",
+        "price": 1116.49,
+        "discountPercentage": 34.56,
+        "rating": 4.3,
+        "stock": 181,
+        "brand": "Adidas",
+        "image": "https://image.made-in-china.com/2f0j00BeFGadMWrHch/Waterproof-Raincoat-for-Kids-Rain-Coat-Children-Korea-Style-Rain.webp",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    }
+]

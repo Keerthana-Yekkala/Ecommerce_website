@@ -1,0 +1,1351 @@
+[
+    {
+        "id": 1,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 3782.26,
+        "discountPercentage": 38.81,
+        "rating": 4.1,
+        "stock": 105,
+        "brand": "H&M",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/JULY/16/P6hDiKd7_dc393c5be4d944d0bfd497e71f6681e2.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 2,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1765.45,
+        "discountPercentage": 38.38,
+        "rating": 4.5,
+        "stock": 58,
+        "brand": "Prada",
+        "image": "https://m.media-amazon.com/images/I/71MV4SurNJL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 3,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1294.82,
+        "discountPercentage": 24.68,
+        "rating": 3.4,
+        "stock": 38,
+        "brand": "H&M",
+        "image": "https://ttbazaar.com/cdn/shop/products/COOL-TS134-GML-1-1_2cd177aa-354d-4625-9856-2f12e1d4b8c8.jpg?v=1748594986",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 4,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1689.77,
+        "discountPercentage": 21.02,
+        "rating": 3.1,
+        "stock": 131,
+        "brand": "H&M",
+        "image": "https://5.imimg.com/data5/LQ/KL/MY-26510312/party-wear-shirt-500x500.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 5,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 3723.04,
+        "discountPercentage": 14.06,
+        "rating": 3.8,
+        "stock": 115,
+        "brand": "Adidas",
+        "image": "https://www.hugme.fashion/image/cache/catalog/Leather%20Jacket/JK110/Leather_Jacket_100_S_Women_Pure_Ship_Skin-600x764.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 6,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 2896.3,
+        "discountPercentage": 32.84,
+        "rating": 4.6,
+        "stock": 54,
+        "brand": "H&M",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/FEBRUARY/20/m9P8n1ZX_79408d312e5d4095bde726b3effc7858.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 7,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1930.54,
+        "discountPercentage": 38.72,
+        "rating": 3.2,
+        "stock": 74,
+        "brand": "Prada",
+        "image": "https://thehouseofrare.com/cdn/shop/files/mano-mens-t-shirt-white27624_12378c0a-13fe-4ae7-898c-97937bbc2aae.jpg?v=1719483708",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.3,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 8,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2272.92,
+        "discountPercentage": 11.83,
+        "rating": 3.9,
+        "stock": 144,
+        "brand": "Allen Solly",
+        "image": "https://www.indianterrain.com/cdn/shop/files/ITMTS01764-SS-Light-Khaki-01.jpg?v=1711022484",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 9,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 1452.63,
+        "discountPercentage": 7.18,
+        "rating": 4.1,
+        "stock": 37,
+        "brand": "Levi's",
+        "image": "https://www.voganow.com/cdn/shop/files/BBGJ-1108-014_2_copy.jpg?v=1752318542",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 10,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2168.58,
+        "discountPercentage": 33.83,
+        "rating": 3.9,
+        "stock": 198,
+        "brand": "Adidas",
+        "image": "https://imagescdn.peterengland.com/img/app/product/8/887338-16586511.jpg?auto=format&w=390",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 11,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2756.52,
+        "discountPercentage": 37.45,
+        "rating": 3.5,
+        "stock": 49,
+        "brand": "Van Heusen",
+        "image": "https://myraymond.com/cdn/shop/files/CMSS30011-B3-1.jpg?v=1725608561",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 12,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2201.84,
+        "discountPercentage": 10.26,
+        "rating": 4.4,
+        "stock": 72,
+        "brand": "Allen Solly",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/28851028/2024/8/28/e87a4c5c-4f40-4b3f-8a0e-37683c5960f71724819715465-HRX-by-Hrithik-Roshan-Men-Jackets-7011724819714967-1.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 13,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1284.3,
+        "discountPercentage": 30.12,
+        "rating": 4.6,
+        "stock": 170,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/71wT1h5hGwL._UY350_.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 14,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 1581.9,
+        "discountPercentage": 30.58,
+        "rating": 4.5,
+        "stock": 179,
+        "brand": "H&M",
+        "image": "https://fortcollins.co.in/cdn/shop/files/fort-collins-men-tan-regular-fit-track-pants-with-zipper-pockets-8095p-1.webp?v=1725282517",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 15,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 2498.32,
+        "discountPercentage": 14.27,
+        "rating": 4.3,
+        "stock": 44,
+        "brand": "Zara",
+        "image": "https://peplosjeans.in/cdn/shop/files/56A8592_ba400c6e-759c-4ad5-b8c4-d429772b82cc.jpg?v=1722856766&width=1080",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 16,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 466.33,
+        "discountPercentage": 38.75,
+        "rating": 4.6,
+        "stock": 51,
+        "brand": "Levi's",
+        "image": "https://d1ejm5im4bv2vf.cloudfront.net/pub/media/mf_webp/jpg/media/catalog/product/cache/718154c3aff62b1ad64160986aa81112/m/i/mint-cotton-lycra-premium-polo-front-1.webp",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 17,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2296.42,
+        "discountPercentage": 10.05,
+        "rating": 4.1,
+        "stock": 120,
+        "brand": "Prada",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvM-insPTspzvWwyVTdBIevCl4tyMMGDK2ow&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 18,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 776.1,
+        "discountPercentage": 27.85,
+        "rating": 4.9,
+        "stock": 48,
+        "brand": "H&M",
+        "image": "https://images.meesho.com/images/products/432113074/xhwhu_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 19,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 908.63,
+        "discountPercentage": 8.25,
+        "rating": 3.4,
+        "stock": 102,
+        "brand": "Nike",
+        "image": "https://d2fy0k1bcbbnwr.cloudfront.net/Designs_Inners_and_Outers/Tshirts/Men/Men_Plain_Sunset_Orange_1.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 20,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3590.74,
+        "discountPercentage": 8.05,
+        "rating": 4.6,
+        "stock": 37,
+        "brand": "Levi's",
+        "image": "https://cottonfolk.in/cdn/shop/files/34.jpg?v=1726315713&width=2048",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 21,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1046.73,
+        "discountPercentage": 25.06,
+        "rating": 4.2,
+        "stock": 23,
+        "brand": "Levi's",
+        "image": "https://assets.ajio.com/medias/sys_master/root/20241118/UCbP/673b27660f47f80c8792b16a/-286Wx359H-443061825-teal-MODEL.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 5.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 22,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 3930.39,
+        "discountPercentage": 26.85,
+        "rating": 3.3,
+        "stock": 21,
+        "brand": "Puma",
+        "image": "https://assets.ajio.com/medias/sys_master/root/20240703/iKkT/6684656a1d763220faa91f3f/-473Wx593H-700109081-grey-MODEL.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 23,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 1165.35,
+        "discountPercentage": 25.83,
+        "rating": 4.4,
+        "stock": 120,
+        "brand": "Zara",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2023/11/363037076/XZ/OL/US/40445960/5290288fc677dcc2c7098f0f030c5e65-500x500.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 24,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 601.37,
+        "discountPercentage": 21.53,
+        "rating": 3.2,
+        "stock": 151,
+        "brand": "Allen Solly",
+        "image": "https://www.jiomart.com/images/product/original/rv4tmdzdzy/masch-sports-men-s-dri-fit-sports-active-wear-running-training-sleeveless-t-shirt-product-images-rv4tmdzdzy-1-202207140027.jpg?im=Resize=(500,630)",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 25,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1700.31,
+        "discountPercentage": 34.99,
+        "rating": 3.8,
+        "stock": 26,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX9z8M5llNh44w5Y5NydCQc5NMzWpNjpGeIw&s",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 26,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 3041.63,
+        "discountPercentage": 7.4,
+        "rating": 4.6,
+        "stock": 139,
+        "brand": "Nike",
+        "image": "https://5.imimg.com/data5/WM/UJ/WG/ANDROID-45455973/product-jpeg-500x500.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 27,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2742.3,
+        "discountPercentage": 31.48,
+        "rating": 4.3,
+        "stock": 185,
+        "brand": "Puma",
+        "image": "https://chkokko.com/cdn/shop/files/044A9225-2.jpg?v=1726297235&width=1946",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 28,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 3892.13,
+        "discountPercentage": 12.29,
+        "rating": 3.9,
+        "stock": 178,
+        "brand": "Gucci",
+        "image": "https://img.tatacliq.com/images/i12/437Wx649H/MP000000018375971_437Wx649H_202307191350251.jpeg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 29,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 943.26,
+        "discountPercentage": 20.62,
+        "rating": 4.6,
+        "stock": 176,
+        "brand": "Levi's",
+        "image": "https://www.technosport.in/cdn/shop/files/PM86Black_1.jpg?v=1738844186&width=1100",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 3.9,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 30,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1588.77,
+        "discountPercentage": 11.87,
+        "rating": 4.1,
+        "stock": 148,
+        "brand": "Levi's",
+        "image": "https://myraymond.com/cdn/shop/files/RMSU13071-B7-1.jpg?v=1725603487",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 31,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1553.38,
+        "discountPercentage": 17.35,
+        "rating": 3.3,
+        "stock": 120,
+        "brand": "Allen Solly",
+        "image": "https://rukminim2.flixcart.com/image/514/616/xif0q/shirt/r/q/h/l-jypt-dhaduk-original-imah7u6apnx6bbbq.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.0,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 32,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 2739.25,
+        "discountPercentage": 13.86,
+        "rating": 4.8,
+        "stock": 171,
+        "brand": "Gucci",
+        "image": "https://rukminim3.flixcart.com/image/388/494/xif0q/shopsy-short/d/a/c/m-shortsk3-sports-shorts-skyrow-men-original-imah6ahn4ajnfzhj.jpeg?q=60&crop=false",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 33,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3602.68,
+        "discountPercentage": 38.32,
+        "rating": 3.9,
+        "stock": 31,
+        "brand": "Levi's",
+        "image": "https://imagescdn.louisphilippe.com/img/app/product/9/916657-16341724.jpg?auto=format&w=390",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 34,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 3450.18,
+        "discountPercentage": 33.68,
+        "rating": 4.7,
+        "stock": 158,
+        "brand": "Levi's",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/30702699/2024/9/11/b349afb0-2257-4b0a-9a88-03534b652dc41726057998052-New-Balance-Sport-Essentials-French-Terry-Logo-Hoodie-911726-1.jpg",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 35,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 3431.22,
+        "discountPercentage": 33.25,
+        "rating": 3.9,
+        "stock": 179,
+        "brand": "Adidas",
+        "image": "https://aestheticnation.co.in/cdn/shop/files/PulloverHoodieRoyal_1.jpg?v=1701682914",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 36,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3811.51,
+        "discountPercentage": 27.74,
+        "rating": 3.7,
+        "stock": 157,
+        "brand": "Adidas",
+        "image": "https://m.media-amazon.com/images/I/81JBh-yrZ8L._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 37,
+        "title": "Men's Leather Jacket",
+        "description": "High-quality men's leather jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2889.16,
+        "discountPercentage": 7.94,
+        "rating": 4.0,
+        "stock": 45,
+        "brand": "Prada",
+        "image": "https://i.pinimg.com/736x/11/0b/cb/110bcbf1f9321b0c7ef6d6896645c5ea.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 38,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 2878.24,
+        "discountPercentage": 11.84,
+        "rating": 5.0,
+        "stock": 137,
+        "brand": "Gucci",
+        "image": "https://fitinc.in/cdn/shop/files/1_f9af922f-4ccb-428d-8820-654aaad371c8_800x.jpg?v=1709312884",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 39,
+        "title": "Men's Slim Fit Jeans",
+        "description": "High-quality men's slim fit jeans made from premium material.",
+        "category": "men's clothing",
+        "price": 3226.39,
+        "discountPercentage": 36.01,
+        "rating": 3.3,
+        "stock": 21,
+        "brand": "Zara",
+        "image": "https://static.cilory.com/694817-thickbox_default/grunt-light-blue-washed-mens-slim-fit-jeans.jpg.webp",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 40,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 1728.78,
+        "discountPercentage": 18.79,
+        "rating": 4.8,
+        "stock": 85,
+        "brand": "H&M",
+        "image": "https://m.media-amazon.com/images/I/91NLs-Q9BWL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 41,
+        "title": "Men's Track Pants",
+        "description": "High-quality men's track pants made from premium material.",
+        "category": "men's clothing",
+        "price": 2422.34,
+        "discountPercentage": 37.03,
+        "rating": 4.9,
+        "stock": 105,
+        "brand": "Puma",
+        "image": "https://www.jeffa.in/cdn/shop/files/123A8709.webp?v=1700718820",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 42,
+        "title": "Men's Casual Shirt",
+        "description": "High-quality men's casual shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3089.66,
+        "discountPercentage": 22.2,
+        "rating": 3.5,
+        "stock": 11,
+        "brand": "H&M",
+        "image": "https://northrepublic.com/cdn/shop/products/smart-casual-panel-shirt-for-work-wear-267436.jpg?v=1691561829&width=1946",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.6,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 43,
+        "title": "Men's Sports Jacket",
+        "description": "High-quality men's sports jacket made from premium material.",
+        "category": "men's clothing",
+        "price": 355.25,
+        "discountPercentage": 38.68,
+        "rating": 3.5,
+        "stock": 81,
+        "brand": "Van Heusen",
+        "image": "https://www.technosport.in/cdn/shop/products/PM86_20Beetle_1_e1ae33c4-adc9-4b4a-b951-cdcc9fcecd0b.webp?v=1741764498",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 44,
+        "title": "Men's Shorts",
+        "description": "High-quality men's shorts made from premium material.",
+        "category": "men's clothing",
+        "price": 506.26,
+        "discountPercentage": 38.4,
+        "rating": 4.8,
+        "stock": 162,
+        "brand": "Prada",
+        "image": "https://www.indianterrain.com/cdn/shop/files/ITMSO00328-Khaki_04_db45e27a-7baf-44e5-93a0-135a0fff2b7d.jpg?v=1719482120",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 45,
+        "title": "Men's Hoodie",
+        "description": "High-quality men's hoodie made from premium material.",
+        "category": "men's clothing",
+        "price": 790.1,
+        "discountPercentage": 18.25,
+        "rating": 4.7,
+        "stock": 192,
+        "brand": "H&M",
+        "image": "https://veirdo.in/cdn/shop/files/30_2.jpg?v=1754546336",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.1,
+                "comment": "Good material."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 46,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3157.16,
+        "discountPercentage": 15.67,
+        "rating": 3.7,
+        "stock": 183,
+        "brand": "Prada",
+        "image": "https://uathayam.in/cdn/shop/files/02_fc6d441e-a7bc-4123-9c05-65a0d0f42237.jpg?v=1741863909",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 47,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3706.65,
+        "discountPercentage": 23.93,
+        "rating": 4.5,
+        "stock": 91,
+        "brand": "Allen Solly",
+        "image": "https://assets.ajio.com/medias/sys_master/root/20230614/oWSa/6489eb2c42f9e729d7430243/-473Wx593H-469514981-black-MODEL.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 48,
+        "title": "Men's Formal Shirt",
+        "description": "High-quality men's formal shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 3294.38,
+        "discountPercentage": 26.05,
+        "rating": 4.2,
+        "stock": 171,
+        "brand": "Prada",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2023/12/368334062/DP/HR/EJ/32968154/t-shirtzmq6b-512.webp",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 4.7,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 49,
+        "title": "Men's Polo T-Shirt",
+        "description": "High-quality men's polo t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1521.3,
+        "discountPercentage": 27.57,
+        "rating": 4.6,
+        "stock": 195,
+        "brand": "H&M",
+        "image": "https://www.indianterrain.com/cdn/shop/files/ITMTS02040SS-Yellow_01_7b4e56bb-5b95-43cf-beea-e0a7e23ffbe0.jpg?v=1729144225",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 50,
+        "title": "Men's Cotton T-Shirt",
+        "description": "High-quality men's cotton t-shirt made from premium material.",
+        "category": "men's clothing",
+        "price": 1377.76,
+        "discountPercentage": 17.4,
+        "rating": 4.4,
+        "stock": 11,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWe_qNpTXFB4wfby-6NaCocqffWy6bXqgBqg&s",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    }]

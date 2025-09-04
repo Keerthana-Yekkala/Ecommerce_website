@@ -1,0 +1,1380 @@
+[{
+        "id": 51,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 2565.99,
+        "discountPercentage": 18.79,
+        "rating": 4.8,
+        "stock": 23,
+        "brand": "Zara",
+        "image": "https://i.pinimg.com/236x/26/b1/27/26b1277fee7ff4265bdaaa1f5d7c3282.jpg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 52,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 1837.09,
+        "discountPercentage": 17.2,
+        "rating": 4.1,
+        "stock": 80,
+        "brand": "Nike",
+        "image": "https://m.media-amazon.com/images/I/91kvH28lONL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.0,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.0,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 53,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 3149.46,
+        "discountPercentage": 13.49,
+        "rating": 4.6,
+        "stock": 126,
+        "brand": "Puma",
+        "image": "https://rukminim2.flixcart.com/image/514/616/xif0q/jacket/r/2/o/m-1-no-karori-1-onion-karori-original-imah2yhtpx8f9sg9.jpeg?q=90&crop=false",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 54,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 394.63,
+        "discountPercentage": 17.93,
+        "rating": 3.3,
+        "stock": 172,
+        "brand": "Prada",
+        "image": "https://5.imimg.com/data5/SD/FD/CZ/SELLER-23600402/ladies-party-wear-gown.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 55,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 490.46,
+        "discountPercentage": 35.98,
+        "rating": 4.3,
+        "stock": 148,
+        "brand": "Levi's",
+        "image": "https://assets.ajio.com/medias/sys_master/root/20240915/Jrhp/66e60ce76f60443f317bd14c/-473Wx593H-700417355-aqua-MODEL.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 4.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.0,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 56,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 3255.73,
+        "discountPercentage": 5.22,
+        "rating": 4.1,
+        "stock": 74,
+        "brand": "Adidas",
+        "image": "https://m.media-amazon.com/images/I/81YLhd4n4JL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.2,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 57,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 3926.49,
+        "discountPercentage": 12.34,
+        "rating": 3.6,
+        "stock": 152,
+        "brand": "Adidas",
+        "image": "https://img.faballey.com/images/Product/ISS00144Z/d3.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 58,
+        "title": "Women's Hoodie",
+        "description": "High-quality women's hoodie made from premium material.",
+        "category": "women's clothing",
+        "price": 1962.63,
+        "discountPercentage": 14.33,
+        "rating": 4.4,
+        "stock": 82,
+        "brand": "Gucci",
+        "image": "https://m.media-amazon.com/images/I/51g90r7nYBL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.7,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 59,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 2873.85,
+        "discountPercentage": 20.2,
+        "rating": 3.9,
+        "stock": 12,
+        "brand": "Allen Solly",
+        "image": "https://m.media-amazon.com/images/I/71wsJUe2ExL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.6,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.2,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 60,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 979.64,
+        "discountPercentage": 32.54,
+        "rating": 4.4,
+        "stock": 190,
+        "brand": "Adidas",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgA3nsfPv22wz9bBIkT8Men9wM3GAtUuvbQ&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 61,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 2677.73,
+        "discountPercentage": 34.94,
+        "rating": 4.6,
+        "stock": 51,
+        "brand": "Zara",
+        "image": "https://m.media-amazon.com/images/I/51-ytuuhBjL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.6,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 62,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 1890.82,
+        "discountPercentage": 19.93,
+        "rating": 3.8,
+        "stock": 70,
+        "brand": "Allen Solly",
+        "image": "https://sassafras.in/cdn/shop/products/SHSKR30316-1_1800x.jpg?v=1755768958",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.8,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 63,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 2616.25,
+        "discountPercentage": 5.34,
+        "rating": 3.4,
+        "stock": 122,
+        "brand": "Puma",
+        "image": "https://www.jiomart.com/images/product/original/rvnmwzlds9/pt-z-women-s-banarasi-art-silk-woven-design-saree-with-unstitched-blouse-piece-product-images-rvnmwzlds9-0-202309251148.jpg?im=Resize=(500,630)",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 3.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.4,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 64,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 3288.49,
+        "discountPercentage": 19.62,
+        "rating": 4.7,
+        "stock": 147,
+        "brand": "Puma",
+        "image": "https://m.media-amazon.com/images/I/815DY3+-WvL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 5.0,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 65,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 3236.66,
+        "discountPercentage": 9.58,
+        "rating": 4.8,
+        "stock": 136,
+        "brand": "Nike",
+        "image": "https://tigc.in/cdn/shop/files/compress_0322-wjkt011_1-mint__1.jpg?v=1720797022",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 66,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 634.96,
+        "discountPercentage": 38.24,
+        "rating": 4.7,
+        "stock": 170,
+        "brand": "Nike",
+        "image": "https://brownliving.in/cdn/shop/products/mrinal-handloom-cotton-trench-coat-jacket-for-women-verified-sustainable-womens-jacket-on-brown-living-944813.jpg?v=1705569542",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.4,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 67,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 1573.77,
+        "discountPercentage": 32.5,
+        "rating": 3.3,
+        "stock": 34,
+        "brand": "Levi's",
+        "image": "https://media.boohoo.com/i/boohoo/gzz36091_blue_xl?w=900&qlt=default&fmt.jp2.qlt=70&fmt=auto&sm=fit",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Good material."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 68,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 1717.54,
+        "discountPercentage": 39.57,
+        "rating": 4.2,
+        "stock": 111,
+        "brand": "Adidas",
+        "image": "https://cdn.zivame.com/ik-seo/media/zcmsimages/configimages/ZC40S5-Wild%20Dove/1_medium/zelocity-high-impact-moisture-wicking-sports-bra-wild-dove.JPG?t=1751613056",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 69,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 508.0,
+        "discountPercentage": 31.95,
+        "rating": 5.0,
+        "stock": 85,
+        "brand": "Adidas",
+        "image": "https://images.meesho.com/images/products/359093620/imjdi_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 5.0,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 70,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 3817.31,
+        "discountPercentage": 13.55,
+        "rating": 3.9,
+        "stock": 73,
+        "brand": "Levi's",
+        "image": "https://i5.walmartimages.com/seo/iOPQO-summer-dress-Women-Floral-Backless-Evening-Party-Beach-Long-Maxi-Dresses-Boho-Sundress-Sleeveless-Maxi-dress-Crew-Neck-Blue_58737f3f-897a-4f0b-922e-4d3fdf977168.f8194044c2202cea59b96fc662129b92.jpeg",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.1,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Kabir",
+                "rating": 4.3,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 71,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 332.94,
+        "discountPercentage": 38.96,
+        "rating": 3.3,
+        "stock": 85,
+        "brand": "Nike",
+        "image": "https://www.littledesire.com/uploads/products/e1600432769l356.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 4.5,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.6,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 72,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 1527.42,
+        "discountPercentage": 27.98,
+        "rating": 5.0,
+        "stock": 31,
+        "brand": "Nike",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/33792350/2025/5/31/f9057ef5-f328-4ffc-9dea-b2c1bdac55281748696829387-Dora-Dori-Women-Checked-Fit--Flare-Dress-8941748696828697-1.jpg",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Meera",
+                "rating": 3.5,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 73,
+        "title": "Women's Jacket",
+        "description": "High-quality women's jacket made from premium material.",
+        "category": "women's clothing",
+        "price": 1643.91,
+        "discountPercentage": 19.17,
+        "rating": 3.7,
+        "stock": 124,
+        "brand": "Allen Solly",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7NaqnRVjZ_lmdY7uvahGi1LHmHnWGfGmYzw&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Diya",
+                "rating": 4.5,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.9,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 74,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 2439.79,
+        "discountPercentage": 27.6,
+        "rating": 4.3,
+        "stock": 72,
+        "brand": "Zara",
+        "image": "https://trendtronee.ronishainformatics.com/public/assets/app/public/product/1710652589.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 4.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 75,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 2297.81,
+        "discountPercentage": 22.7,
+        "rating": 4.8,
+        "stock": 104,
+        "brand": "Nike",
+        "image": "https://img.tatacliq.com/images/i12/437Wx649H/MP000000018611884_437Wx649H_202308071545311.jpeg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 4.7,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Kabir",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 76,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 515.02,
+        "discountPercentage": 5.25,
+        "rating": 4.5,
+        "stock": 170,
+        "brand": "Allen Solly",
+        "image": "https://www.theambitioncollective.in/cdn/shop/products/ClassicWorkBlazer_TrouserSet-Grey_14_jpg_jpg_jpg.jpg?v=1670826761",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.6,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.4,
+                "comment": "Good material."
+            },
+            {
+                "user": "Diya",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 77,
+        "title": "Women's Skinny Jeans",
+        "description": "High-quality women's skinny jeans made from premium material.",
+        "category": "women's clothing",
+        "price": 2417.98,
+        "discountPercentage": 36.51,
+        "rating": 4.3,
+        "stock": 101,
+        "brand": "Nike",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB1-8S9_6kF-YM-MI8UpFERx8eyiuPjULRGg&s",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.9,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.3,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 78,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 3841.9,
+        "discountPercentage": 32.31,
+        "rating": 3.1,
+        "stock": 149,
+        "brand": "Van Heusen",
+        "image": "https://m.media-amazon.com/images/I/71QU2qMOSZL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.4,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 79,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 2438.04,
+        "discountPercentage": 13.73,
+        "rating": 4.2,
+        "stock": 164,
+        "brand": "Levi's",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ1hjbfF6fKIB7mCWRNRepRwLoiHJ79VOLJg&s",
+        "reviews": [
+            {
+                "user": "Vivaan",
+                "rating": 3.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.3,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.0,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 80,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 514.72,
+        "discountPercentage": 19.27,
+        "rating": 4.6,
+        "stock": 89,
+        "brand": "Levi's",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2021/8/AL/LB/GA/113884685/2-500x500.jpeg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 81,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 1919.83,
+        "discountPercentage": 14.88,
+        "rating": 4.4,
+        "stock": 101,
+        "brand": "Prada",
+        "image": "https://stylequotient.co.in/cdn/shop/products/22391504_1.jpg?v=1679458962",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 82,
+        "title": "Women's Hoodie",
+        "description": "High-quality women's hoodie made from premium material.",
+        "category": "women's clothing",
+        "price": 1257.75,
+        "discountPercentage": 7.96,
+        "rating": 4.5,
+        "stock": 102,
+        "brand": "Gucci",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNgaLB1Tn3FrriNLbuzPqINQbsdqn-T13Wyw&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Worth the price."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Diya",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 83,
+        "title": "Women's Hoodie",
+        "description": "High-quality women's hoodie made from premium material.",
+        "category": "women's clothing",
+        "price": 1801.48,
+        "discountPercentage": 18.88,
+        "rating": 4.3,
+        "stock": 86,
+        "brand": "Levi's",
+        "image": "https://images.bewakoof.com/original/women-s-pink-oversized-hoodies-368340-1736429890-1.jpg",
+        "reviews": [
+            {
+                "user": "Kabir",
+                "rating": 3.5,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Meera",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 84,
+        "title": "Women's Summer Dress",
+        "description": "High-quality women's summer dress made from premium material.",
+        "category": "women's clothing",
+        "price": 3946.41,
+        "discountPercentage": 35.1,
+        "rating": 3.2,
+        "stock": 66,
+        "brand": "Nike",
+        "image": "https://m.media-amazon.com/images/I/81ZR+jA48VL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Ishaan",
+                "rating": 3.7,
+                "comment": "Good material."
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.7,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Anaya",
+                "rating": 3.9,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 85,
+        "title": "Women's Skirt",
+        "description": "High-quality women's skirt made from premium material.",
+        "category": "women's clothing",
+        "price": 2226.85,
+        "discountPercentage": 29.65,
+        "rating": 4.3,
+        "stock": 49,
+        "brand": "Levi's",
+        "image": "https://chidiyaa.com/cdn/shop/files/IMG_4365.jpg?v=1746014583&width=3435",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 4.9,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.4,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 86,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 2648.76,
+        "discountPercentage": 26.66,
+        "rating": 4.9,
+        "stock": 174,
+        "brand": "Nike",
+        "image": "https://cdn.zivame.com/ik-seo/media/zcmsimages/configimages/ZC45BJ-Naval%20Academy/1_medium/zelocity-quick-dry-gym-leggings-naval-academy.jpg?t=1747997415",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 87,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 1895.3,
+        "discountPercentage": 28.77,
+        "rating": 3.5,
+        "stock": 60,
+        "brand": "Puma",
+        "image": "https://images.meesho.com/images/products/422848607/jw9vw_512.webp?width=512",
+        "reviews": [
+            {
+                "user": "Saanvi",
+                "rating": 4.5,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 88,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 1740.17,
+        "discountPercentage": 17.03,
+        "rating": 4.2,
+        "stock": 122,
+        "brand": "Puma",
+        "image": "https://m.media-amazon.com/images/I/619zpvjvrTL._UY1100_.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.9,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.2,
+                "comment": "Good material."
+            },
+            {
+                "user": "Vivaan",
+                "rating": 3.8,
+                "comment": "Good material."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 89,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 901.97,
+        "discountPercentage": 21.09,
+        "rating": 3.1,
+        "stock": 125,
+        "brand": "H&M",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Kf0wKDCvhfIu7vaJ8alRRlMaC1c5ggF8Tg&s",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.5,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Ishaan",
+                "rating": 4.0,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 90,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 3902.23,
+        "discountPercentage": 10.09,
+        "rating": 3.7,
+        "stock": 155,
+        "brand": "Levi's",
+        "image": "https://diwalistyle.com/wp-content/uploads/2022/02/aglow-pink-color-party-wear-heavy-sequence-work-gown2-400x800.jpeg",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 3.2,
+                "comment": "Worth the price."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 91,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 3890.47,
+        "discountPercentage": 7.35,
+        "rating": 3.5,
+        "stock": 175,
+        "brand": "Zara",
+        "image": "https://static.fibre2fashion.com//articleresources/images/80/7916/sportswear_small_Small.jpg",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 92,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 1062.21,
+        "discountPercentage": 15.46,
+        "rating": 3.9,
+        "stock": 186,
+        "brand": "Prada",
+        "image": "https://clothsvilla.com/cdn/shop/files/ElegantWomen_sSoftKotaSilkPrintedSareewithWeavingPattuBorder_3_1024x1024.jpg?v=1693809841",
+        "reviews": [
+            {
+                "user": "Diya",
+                "rating": 4.8,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 93,
+        "title": "Women's Saree",
+        "description": "High-quality women's saree made from premium material.",
+        "category": "women's clothing",
+        "price": 2146.75,
+        "discountPercentage": 8.75,
+        "rating": 4.8,
+        "stock": 133,
+        "brand": "Prada",
+        "image": "https://ilovesarees.com/cdn/shop/files/Himani-Rose-Gold-Tissue-Cotton-Saree8_a36aeedb-234f-4d6b-9da4-377c018a473e.webp?v=1717568699&width=1445",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 4.7,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 94,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 2543.7,
+        "discountPercentage": 34.73,
+        "rating": 4.0,
+        "stock": 57,
+        "brand": "Nike",
+        "image": "https://www.jiomart.com/images/product/original/rvaayr57es/mans-fab-solid-single-breasted-formal-women-blazer-light-pink-xs-product-images-rvaayr57es-3-202308290636.jpg?im=Resize=(500,630)",
+        "reviews": [
+            {
+                "user": "Rohan",
+                "rating": 3.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Arjun",
+                "rating": 3.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Rohan",
+                "rating": 3.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Arjun",
+                "rating": 4.9,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 95,
+        "title": "Women's Formal Blazer",
+        "description": "High-quality women's formal blazer made from premium material.",
+        "category": "women's clothing",
+        "price": 568.39,
+        "discountPercentage": 15.95,
+        "rating": 4.3,
+        "stock": 164,
+        "brand": "Van Heusen",
+        "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/33178585/2025/4/14/8c7b3cbe-a4fd-490e-adef-341e839f7d761744639684947-MANGO-Women-Blazers-9531744639684170-1.jpg",
+        "reviews": [
+            {
+                "user": "Anaya",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.3,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Saanvi",
+                "rating": 3.4,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Vivaan",
+                "rating": 4.2,
+                "comment": "Stylish and comfortable."
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 96,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 3382.44,
+        "discountPercentage": 25.88,
+        "rating": 4.3,
+        "stock": 135,
+        "brand": "Puma",
+        "image": "https://mahezon.in/cdn/shop/files/IMG-20241126-WA0674_800x1026_crop_center@2x.jpg?v=1732617734",
+        "reviews": [
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Great quality!"
+            },
+            {
+                "user": "Aarav",
+                "rating": 3.8,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Meera",
+                "rating": 4.1,
+                "comment": "Loved it!"
+            },
+            {
+                "user": "Ishaan",
+                "rating": 3.8,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 97,
+        "title": "Women's Sportswear",
+        "description": "High-quality women's sportswear made from premium material.",
+        "category": "women's clothing",
+        "price": 1074.93,
+        "discountPercentage": 31.81,
+        "rating": 4.8,
+        "stock": 191,
+        "brand": "Allen Solly",
+        "image": "https://www.amantelingerie.in/cdn/shop/files/1_a730c0a2-1e29-4d05-96eb-1f22f358e5db.jpg?v=1698917598",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 4.6,
+                "comment": "Stylish and comfortable."
+            },
+            {
+                "user": "Meera",
+                "rating": 4.2,
+                "comment": "Loved it!"
+            }
+        ],
+        "wishlist": false
+    },
+    {
+        "id": 98,
+        "title": "Women's Casual Top",
+        "description": "High-quality women's casual top made from premium material.",
+        "category": "women's clothing",
+        "price": 2027.94,
+        "discountPercentage": 10.17,
+        "rating": 3.2,
+        "stock": 132,
+        "brand": "Gucci",
+        "image": "https://images-cdn.ubuy.co.in/651d7c749e448340fe65a5d8-fashion-ladies-casual-tops-t-shirt-women.jpg",
+        "reviews": [
+            {
+                "user": "Aarav",
+                "rating": 3.1,
+                "comment": "Great quality!"
+            }
+        ],
+        "wishlist": true
+    },
+    {
+        "id": 99,
+        "title": "Women's Party Gown",
+        "description": "High-quality women's party gown made from premium material.",
+        "category": "women's clothing",
+        "price": 2854.11,
+        "discountPercentage": 28.55,
+        "rating": 4.0,
+        "stock": 80,
+        "brand": "Gucci",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPNn0pFVWQ9CuDLQ41ZOkpPEIWEsPRiS6nYw&s",
+        "reviews": [
+            {
+                "user": "Arjun",
+                "rating": 4.5,
+                "comment": "Good material."
+            }
+        ],
+        "wishlist": false
+    }]
