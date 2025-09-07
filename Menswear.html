@@ -25,10 +25,10 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background-color: #0d6efd;
-            padding: 15px 30px;
+            background-color:rgb(27, 27, 116);
+            padding: 20px 30px;
             color: white;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); */
         }
 
         .top-nav h1 {
@@ -51,18 +51,23 @@
         /* Filters Section */
         .filters {
             display: flex;
-            justify-content: center;
-            align-items: center;
+            /* justify-content: center; */
+            /* align-items: center; */
             margin: 20px auto;
-            gap: 15px;
+            gap: 95px;
+            margin-left: 250px;
             flex-wrap: wrap;
+            font-family: sans-serif;
+            font-weight: 700;
         }
 
         .filters input[type="text"] {
+            font-family: sans-serif;
+            font-weight: 700;
             padding: 10px 15px;
-            border: 1px solid #ccc;
+            border: 2px solid rgb(214, 212, 212);
             border-radius: 8px;
-            width: 250px;
+            width: 500px;
             font-size: 16px;
             outline: none;
             transition: 0.3s;
@@ -81,6 +86,8 @@
             font-size: 16px;
             cursor: pointer;
             transition: 0.3s;
+            margin-left: 100px;
+            gap: 10px;
         }
 
         select:hover {
@@ -89,26 +96,38 @@
 
         /* Product Grid */
         #output {
-            display: grid;
+            /* display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
+            gap: 52px;
             padding: 20px;
             max-width: 1200px;
-            margin: auto;
+            margin: auto; */
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: space-around;
+            row-gap: 10px;
+            margin-top: 60px;
+             
         }
 
         /* Product Cards */
         .card {
             background-color: white;
             padding: 15px;
-            border-radius: 12px;
+            height: 480px;
+            width: 300px;
+            border-radius: 8px;
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
             transition: 0.3s ease;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
+            justify-content: space-between;
             position: relative;
+            gap: 1px;
+            cursor: pointer;
         }
 
         .card:hover {
@@ -119,19 +138,22 @@
         .card img {
             border-radius: 8px;
             margin-bottom: 10px;
-            max-height: 250px;
+            max-height: 200px;
+            max-width: 210px;
             object-fit: cover;
         }
 
         .card h2 {
+            font-family: sans-serif;
             font-size: 18px;
             margin: 10px 0;
-            color: #0d6efd;
-            font-weight: bold;
+            color:rgb(27, 27, 116);
+            font-weight: 800;
         }
 
         .card p {
             font-size: 14px;
+            font-family: sans-serif;
             margin: 5px 0;
         }
 
@@ -140,11 +162,11 @@
             top: 15px;
             right: 15px;
             cursor: pointer;
-            transition: 0.3s;
+            transition: transform 0.4s ease;
         }
 
         .wishlist-icon:hover {
-            transform: scale(1.1);
+            transform: scale(1.2);
         }
 
         /* Rating */
@@ -153,8 +175,9 @@
             align-items: center;
             justify-content: center;
             gap: 5px;
-            background-color: #d1f7c4;
-            padding: 4px 10px;
+            /* color: white; */
+            background-color: #a4f3aa;
+            padding: 5px 20px;
             border-radius: 8px;
             margin: 8px 0;
             font-size: 13px;
@@ -163,19 +186,22 @@
 
         /* Buttons */
         .add-cart {
-            background-color: #0d6efd;
+            background-color: rgb(90, 90, 237);
+            font-family: sans-serif;
+            font-weight: 700;
             color: white;
-            padding: 8px 15px;
+            padding: 10px 20px;
             margin-top: 10px;
             border: none;
             border-radius: 8px;
             cursor: pointer;
-            font-size: 14px;
-            transition: 0.3s ease;
+            font-size: 16px;
+            transition:transform 0.3s ease;
         }
 
         .add-cart:hover {
-            background-color: #0056d2;
+            background-color: rgb(27, 27, 116);
+            transform: scale(1.1);
         }
 
         /* No Results */
@@ -185,6 +211,23 @@
             color: red;
             margin-top: 20px;
             font-weight: bold;
+        }
+        .Bbtn{
+            padding: 10px 20px;
+            font-family: sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            border-radius: 8px;
+            border: none;
+            transition: transform 0.4s ease;
+            cursor: pointer;
+        }
+        .Bbtn:hover{
+            transform: scale(1.0.5);
+            background-color:orangered;
+            color: white;
+            box-shadow: 0px 0px 5px 1px rgb(248, 246, 246);
+
         }
 
         /* Responsive */
@@ -205,10 +248,10 @@
         }
     </style>
 <div class="top-nav">
-    <button onclick="window.location.href='Web_App2.html'"><--Back</button>
-    <h1>MENS WEAR</h1>
+    <button onclick="window.location.href='Web_App2.html'"class=Bbtn><--Back</button>
+    <h1>Mens Wear</h1>
     <div class="nav-icons">
-        <a href="wishlist.html">
+        <a href="wishlist.html" class="list">
             ❤️ Wishlist (<span id="wishlist-count">0</span>)
         </a>
         <a href="cart.html">
@@ -296,10 +339,10 @@ function displayProducts(products) {
                     </div>
                     <p style="font-weight:bold">Flash Sale: ₹${item.price}</p>
                     <div id="rating1">
-                        <img src="./star-fill.svg" style="width:12px">
+                        <img src="./star-fill.svg" style="width:12px  ">
                         <p>${item.reviews[0].rating}</p>
                     </div>
-                     <p style="width:250px;height:50px">Description: ${item.description}</p>
+                      <p style="width:250px;height:50px">Description: ${item.description}</p>
             <button class="add-cart" data-id="${item.id}">
                 ${isInCart ? "Added to Cart" : "Add to Cart"}
             </button>
