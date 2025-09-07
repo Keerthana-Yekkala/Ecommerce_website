@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Www.shoppingInfinite.in</title>
   <style>
-    .lg{
+    html {
+      scroll-behavior: smooth; /* Smooth scrolling */
+    }
+     .lg{
       height: 90px;
     }
     .lg1{
@@ -448,55 +451,57 @@
   </style>
 </head>
 <body>
+  <!-- NAVBAR -->
   <div class="navbar">
     <div class="logo">
-      <!-- <img src="./logo.png" alt="" class="lg1 lg"> -->
       <img src="./logo2.png" alt="" class="lg2 lg">
     </div>
 
+    <!-- Search Bar -->
     <div class="srch">
       <input type="text" id="sb" placeholder="Search Infinite..." class="srch1">
       <div class="srch2">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="s-icon1" viewBox="0 0 16 16" >
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="s-icon1" viewBox="0 0 16 16">
           <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
         </svg>
       </div>
     </div>
 
+    <!-- Navbar Buttons -->
     <div class="nav-items">
-      <button class="navbtn" onclick="location.href='#women'">Home</button>
-      <button class="navbtn" onclick="location.href='#Abt'">About</button>
-      <button class="navbtn " id="S1">Sign In</button>
-      <button class="navbtn " id="S2">Sign Up</button>
+      <button class="navbtn" onclick="document.querySelector('#womens-wear').scrollIntoView({behavior: 'smooth'})">Home</button>
+      <button class="navbtn" onclick="document.querySelector('#Abt').scrollIntoView({behavior: 'smooth'})">About</button>
+      <button class="navbtn" id="S1" onclick="location.href='sign_in.html'">Sign In</button>
+      <button class="navbtn" id="S2" onclick="location.href='register.html'">Sign Up</button>
     </div>
 
+    <!-- Dropdown -->
     <div class="dropdown">          
-      <select id="Category" class="opt cat">
-            <optgroup label="">
-              <option class="optn  ">Categories</option>
-            </optgroup>
-          <optgroup label="Fashion">
-              <option class="optn">Men's Clothing</option>
-              <option class="optn">Women's Clothing</option>
-              <option class="optn">Kid's Clothing</option>
-          </optgroup>
-          <optgroup label="Electronics">
-              <option class="optn">Mobiles</option>
-              <option class="optn">Laptops</option>
-              <option class="optn">TV's & Audio Items</option>
-          </optgroup>
-          <optgroup label="Home &Kitchen">
-              <option class="optn">Home Decors</option>
-              <option class="optn">Bath Essentials</option>
-              <option class="optn">Kitchen Tools</option>
-          </optgroup>
+      <select id="Category" class="opt cat" onchange="scrollToSection()">
+        <option class="optn">Categories</option>
+        <optgroup label="Fashion">
+          <option value="mens-wear">Men's Clothing</option>
+          <option value="womens-wear">Women's Clothing</option>
+          <option value="kids-wear">Kid's Clothing</option>
+        </optgroup>
+        <optgroup label="Electronics">
+          <option value="electronic">Mobiles</option>
+          <option value="electronic">Laptops</option>
+          <option value="electronic">TV's & Audio Items</option>
+        </optgroup>
+        <optgroup label="Home &Kitchen">
+          <option value="home">Home Decors</option>
+          <option value="home">Bath Essentials</option>
+          <option value="home">Kitchen Tools</option>
+        </optgroup>
       </select>
     </div>
   </div>
 
- <hr class="linefornav">
+  <hr class="linefornav">
 
-  <div class="womens" id="women">
+  <!-- WOMENS WEAR -->
+  <div class="womens" id="womens-wear">
     <img src="./fashion1.png" alt="SHOPPING INFINITE" class="fashion1 ">
     <p class="wtxt">WOMENS WEAR</p>
     <div class="wbody">
@@ -523,10 +528,10 @@
      </div>
   </div>
 
+  <!-- MENS WEAR -->
   <p class="wtxt ">MENS WEAR</p>
-
-  <div class="mens">
-        <img src="./Mfashion1.png" alt="SHOPPING INFINITE.COM" class="Mfashion1">
+  <div class="mens" id="mens-wear">
+     <img src="./Mfashion1.png" alt="SHOPPING INFINITE.COM" class="Mfashion1">
         <div class="Mvideo">
                  <video loop autoplay muted class="Mvideo_1">
                     <source src="./Mvideo.mp4" type="video/mp4">
@@ -550,10 +555,10 @@
       </div>
   </div>
 
+  <!-- KIDS WEAR -->
   <p class="wtxt">KIDS WEAR</p>
-
-  <div class="kids">
-     <img src="./Kfash1.png" alt="SHOPPING INFINITE.COM" class="kfash1">
+  <div class="kids" id="kids-wear">
+    <img src="./Kfash1.png" alt="SHOPPING INFINITE.COM" class="kfash1">
       <div class="Kvideo">
         <video loop autoplay muted class="Kvideo_1">
            <source src="./Kvideo.mp4" type="video/mp4">
@@ -576,10 +581,10 @@
       <hr class="hrformore">
   </div>
 
+  <!-- ELECTRONICS -->
   <p class="wtxt etxt">ELECTRONICS</p>
-   
- <div class="electronics">
-    <img src="./Electronics4.png" alt="SHOPPING INFINITE.COM" class="elec4">
+  <div class="electronics" id="electronic">
+     <img src="./Electronics4.png" alt="SHOPPING INFINITE.COM" class="elec4">
     <img src="./Electronics1.avif" alt="SHOPPING INFINITE.COM" class="elec1">
     <img src="./Electronics.jpg" alt="SHOPPING INFINITE.COM" class="elec">
     <div class="eevideo">
@@ -617,13 +622,12 @@
         </svg>
       </div>
   </div>
- </div>
+  </div>
 
- <p class="wtxt">HOME & KITCHEN</p> 
-
- <div class="home&kitchen">
-    <div class="home-main">
-        <div class="hh">
+  <!-- HOME & KITCHEN -->
+  <p class="wtxt">HOME & KITCHEN</p>
+  <div class="home&kitchen" id="home">
+     <div class="hh">
          <p class="home">Home Decor's</p>
         </div>
         <div class="Hvideo1">
@@ -641,7 +645,7 @@
                Your browser does not support the video .
           </video>
         </div>
-          <!-- <div class="mbtn mmbtn m1btn">
+          <div class="mbtn mmbtn m1btn">
            <button class="mbtn1">MORE</button>
             <div class="r-arrow1">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="r-arrow mbtn11" viewBox="0 0 16 16">
@@ -649,7 +653,7 @@
                 <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z"/>
               </svg>
             </div>
-          </div> -->
+          </div>
     </div><br>
 
     <div class="kitchen-main">
@@ -676,10 +680,11 @@
           </div>
       </div> 
     </div>
- </div>
+  </div>
 
-<div class="about" id="Abt">
-  <div class="logos">
+  <!-- ABOUT -->
+  <div class="about" id="Abt">
+       <div class="logos">
     <img src="./logo.png" alt="SHOPPING INFINITE.COM" class="lg">
     <img src="./logo2.png" alt="SHOPPING INFINITE.COM" class="lg">
   </div>
@@ -712,22 +717,17 @@
   <div class="footer">
     <p>@2000-25 Shopping Infinite.com</p>
   </div>
-</div>
+  </div>
 
-<script>
-  const s1=document.getElementById("S1")
-  s1.addEventListener("click",()=>{
-    window.location.href="sign_in.html"
-  });
-  // for Search (before sign in)
-  const dropdown=document.getElementById("Category");
-  const searchbox=document.getElementById("sb");
-  dropdown.addEventListener("change",function(){
-    searchbox.value=this.value;
-    });
-</script>
-
-
-  </body>
+  <script>
+    // Scroll to selected category
+    function scrollToSection() {
+      const select = document.getElementById('Category');
+      const value = select.value;
+      if (value) {
+        document.querySelector(`#${value}`).scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+</body>
 </html>
-
