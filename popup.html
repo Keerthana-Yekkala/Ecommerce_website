@@ -1,39 +1,134 @@
-<!-- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Order Success Popup</title>
+    <style>
+        body {
+            background-color: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .btn {
+            background-color: #63dd67;
+            font-family: sans-serif;
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 800;
+            transition: transform 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #357f39;
+            transform: scale(1.05);
+        }
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        .popup {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: popupShow 0.4s ease-in-out;
+        }
+
+        @keyframes popupShow {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .check-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: #4CAF50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 15px;
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.5);
+            animation: bounce 1s ease;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .check-icon svg {
+            width: 40px;
+            height: 40px;
+            fill: white;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 5px;
+            font-size: 22px;
+        }
+
+        p {
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+        .close-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .close-btn:hover {
+            background-color: #43a047;
+        }
+    </style>
 </head>
 <body>
-    <button onclick="showCustomPopup()">Add to Cart</button>
+    <button class="btn" onclick="showPopup()">Payment Completed</button>
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup">
+            <div class="check-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M20.285 6.709l-11.285 11.284-5.285-5.284 1.414-1.414 3.871 3.871 9.871-9.871z"/>
+                </svg>
+            </div>
+            <h2>Order & Payment Successful!</h2>
+            <p>Your order has been placed and payment processed successfully.</p>
+            <button class="close-btn" onclick="location.href='cart.html'">OK</button>
+        </div>
+    </div>
 
-<div id="popup" style="
-    display:none;
-    position:fixed;
-    top:30%;
-    left:50%;
-    transform:translate(-50%,-50%);
-    background:#fff;
-    padding:20px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.3);
-    border-radius:10px;
-    text-align:center;
-    z-index:1000;
-">
-    <p>🛒 Product added to your cart!</p>
-    <button onclick="closePopup()">OK</button>
-</div>
+    <script>
+        function showPopup() {
+            document.getElementById("popupOverlay").style.display = "flex";
+        }
+        function closePopup() {
+            document.getElementById("popupOverlay").style.display = "none";
+        }
+    </script>
 
 </body>
-<script>
-    function showCustomPopup() {
-    document.getElementById("popup").style.display = "block";
-}
-
-function closePopup() {
-    document.getElementById("popup").style.display = "none";
-} -->
-
-</script>
 </html>
+
