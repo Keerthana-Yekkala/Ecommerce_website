@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        /* Navbar */
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0d6efd;
+            padding: 15px 30px;
+            color: white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .top-nav h1 {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-icons a {
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .nav-icons a:hover {
+            color: #ffde59;
+        }
+
+        /* Filters Section */
+        .filters {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px auto;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .filters input[type="text"] {
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            width: 250px;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .filters input[type="text"]:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+        }
+
+        select {
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        select:hover {
+            border-color: #0d6efd;
+        }
+
+        /* Product Grid */
+        #output {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* Product Cards */
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            border-radius: 8px;
+            margin-bottom: 10px;
+            max-height: 250px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin: 10px 0;
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .card p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .wishlist-icon {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .wishlist-icon:hover {
+            transform: scale(1.1);
+        }
+
+        /* Rating */
+        #rating1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            background-color: #d1f7c4;
+            padding: 4px 10px;
+            border-radius: 8px;
+            margin: 8px 0;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* Buttons */
+        .add-cart {
+            background-color: #0d6efd;
+            color: white;
+            padding: 8px 15px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s ease;
+        }
+
+        .add-cart:hover {
+            background-color: #0056d2;
+        }
+
+        /* No Results */
+        #noResult {
+            text-align: center;
+            font-size: 18px;
+            color: red;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 768px) {
+            .filters {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-icons a {
+                font-size: 16px;
+                margin-left: 10px;
+            }
+
+            #output {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+        }
+    </style>
+<div class="top-nav">
+    <button onclick="window.location.href='Web_App2.html'"><--Back</button>
+    <h1>KIDS WEAR</h1>
+    <div class="nav-icons">
+        <a href="wishlist.html">
+            ❤️ Wishlist (<span id="wishlist-count">0</span>)
+        </a>
+        <a href="cart.html">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </div>
+</div>
+<hr>
+
+<!-- Search, Sort, and Filter -->
+<div class="filters">
+    <input type="text" placeholder="Search products..." class="srch1" />
+    <select id="sort">
+        <option>Sort by</option>
+        <option value="low-high">Price: Low → High</option>
+        <option value="high-low">Price: High → Low</option>
+    </select>
+
+    <select id="filterBy">
+        <option value="all">Filter By</option>
+        <optgroup label="Price Range">
+            <option value="price-0">Below ₹300</option>
+            <option value="price-300">₹300 - ₹500</option>
+            <option value="price-500">₹500 - ₹1000</option>
+            <option value="price-1000+">Above ₹1000</option>
+        </optgroup>
+        <optgroup label="Discount">
+            <option value="discount-10">10% & above</option>
+            <option value="discount-20">20% & above</option>
+            <option value="discount-30">30% & above</option>
+            <option value="discount-40">40% & above</option>
+        </optgroup>
+    </select>
+</div>
+
+<p id="noResult" style="display:none">No products found!</p>
+<div id="output"></div>
+
+<script>
+    let allProducts = [];
+let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+const container = document.getElementById("output");
+const srch1 = document.querySelector(".srch1");
+const noResult = document.getElementById("noResult");
+const sortSelect = document.getElementById("sort");
+const filterBy = document.getElementById("filterBy");
+const wishlistCount = document.getElementById("wishlist-count");
+const cartCount = document.getElementById("cart-count");
+
+// Fetch Products
+fetch("Kids_products.json")
+    .then(res => res.json())
+    .then(data => {
+        allProducts = data;
+        localStorage.setItem("allProducts", JSON.stringify(allProducts)); // Save for cart & wishlist pages
+        displayProducts(allProducts);
+        updateCounts();
+    })
+    .catch(err => console.error("Error loading JSON:", err));
+
+// Display Products
+function displayProducts(products) {
+    container.innerHTML = "";
+    if (products.length === 0) {
+        noResult.style.display = "block";
+        return;
+    } else {
+        noResult.style.display = "none";
+    }
+
+    products.forEach(item => {
+        const card = document.createElement("div");
+        card.classList.add("card");
+
+        const isWishlisted = wishlist.includes(item.id);
+        const isInCart = cart.find(c => c.id === item.id);
+
+        card.innerHTML = `
+             <img src="${item.image}" alt="${item.name}" height="250px" width="250px">
+                    <div>
+                        <h2>${item.title}</h2>
+                        <img class="wishlist-icon" data-id="${item.id}" src="${isWishlisted ? './heartfill.svg' : 'heart.svg'}" width="25px">
+                    </div>
+                    <p style="font-weight:bold">Flash Sale: ₹${item.price}</p>
+                    <div id="rating1">
+                        <img src="./star-fill.svg" style="width:12px">
+                        <p>${item.reviews[0].rating}</p>
+                    </div>
+                     <p style="width:250px;height:50px">Description: ${item.description}</p>
+            <button class="add-cart" data-id="${item.id}">
+                ${isInCart ? "Added to Cart" : "Add to Cart"}
+            </button>
+        `;
+        container.appendChild(card);
+
+        // Wishlist toggle
+        card.querySelector(".wishlist-icon").addEventListener("click", (e) => {
+            toggleWishlist(item.id, e.target);
+        });
+
+        // Add to Cart
+        card.querySelector(".add-cart").addEventListener("click", () => {
+            addToCart(item.id);
+        });
+    });
+}
+
+// Wishlist
+function toggleWishlist(productId, icon) {
+    const index = wishlist.indexOf(productId);
+    if (index === -1) {
+        wishlist.push(productId);
+        icon.src = "./heartfill.svg";
+    } else {
+        wishlist.splice(index, 1);
+        icon.src = "./heart.svg";
+    }
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+    updateCounts();
+}
+
+// Add to Cart
+function addToCart(productId) {
+    const existingItem = cart.find(p => p.id === productId);
+    if (existingItem) {
+        existingItem.quantity += 1;
+    } else {
+        cart.push({ id: productId, quantity: 1 });
+    }
+    localStorage.setItem("cart", JSON.stringify(cart));
+    displayProducts(allProducts);
+    updateCounts();
+}
+
+// Update Counts
+function updateCounts() {
+    if (wishlistCount) wishlistCount.textContent = wishlist.length;
+    if (cartCount) cartCount.textContent = cart.length;
+}
+
+// Search
+srch1.addEventListener("keyup", () => {
+    const keyword = srch1.value.toLowerCase();
+    const filteredProducts = allProducts.filter(item =>
+        item.title.toLowerCase().includes(keyword)
+    );
+    displayProducts(filteredProducts);
+});
+
+// Sort
+sortSelect.addEventListener("change", () => {
+    let sortedProducts = [...allProducts];
+    if (sortSelect.value === "low-high") {
+        sortedProducts.sort((a, b) => a.price - b.price);
+    } else if (sortSelect.value === "high-low") {
+        sortedProducts.sort((a, b) => b.price - a.price);
+    }
+    displayProducts(sortedProducts);
+});
+
+// Filter
+filterBy.addEventListener("change", () => {
+    let filteredProducts = [...allProducts];
+    const filterValue = filterBy.value;
+
+    if (filterValue.startsWith("price")) {
+        const range = filterValue.split("-")[1];
+        if (range === "0") filteredProducts = filteredProducts.filter(p => p.price < 300);
+        else if (range === "300") filteredProducts = filteredProducts.filter(p => p.price >= 300 && p.price <= 500);
+        else if (range === "500") filteredProducts = filteredProducts.filter(p => p.price >= 500 && p.price < 1000);
+        else if (range === "1000+") filteredProducts = filteredProducts.filter(p => p.price > 1000);
+    }
+
+    if (filterValue.startsWith("discount")) {
+        const minDiscount = parseInt(filterValue.split("-")[1]);
+        filteredProducts = filteredProducts.filter(p => p.discount >= minDiscount);
+    }
+
+    displayProducts(filteredProducts);
+});
+
+</script>
+</body>
+</html>

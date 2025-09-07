@@ -4,180 +4,172 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>www.Ecommerce.in</title>
+    <style>
+        .R-main {
+            border-radius: 10px;
+            width: 400px;
+            height: 690px;
+            padding: 30px 30px 5px;
+            margin-left: 250px;
+            box-shadow: 0px 0px 10px 2px rgb(215, 214, 214);
+        }
+        .user {
+            display: flex;
+            flex-direction: column;
+            font-family: sans-serif;
+            font-size: 17px;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .inp {
+            height: 35px;
+            width: 350px;
+            border: 1px solid rgb(90, 90, 186);
+            border-radius: 10px;
+            padding-left: 10px;
+            background-color: white;
+            cursor: pointer;
+        }
+        .profile {
+            height: 60px;
+            width: 60px;
+            margin-left: 160px;
+        }
+        .R-head {
+            text-align: center;
+            margin-top: -5px;
+        }
+        .sbtn {
+            padding: 15px 120px;
+            border-radius: 10px;
+            font-family: sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            border: none;
+            margin-top: 30px;
+            margin-left: 25px;
+            background-color: rgb(46, 46, 114);
+            color: white;
+            cursor: pointer;
+        }
+        .sbtn:hover {
+            background-color: orangered;
+        }
+        .btn1 {
+            display: flex;
+            flex-direction: row;
+            margin-left: 75px;
+            font-family: sans-serif;
+            font-size: 12px;
+        }
+        .sbtn1 {
+            border: none;
+            background-color: transparent;
+            font-family: sans-serif;
+            font-weight: 700;
+            color: rgb(46, 46, 114);
+            cursor: pointer;
+            letter-spacing: 0.2px;
+        }
+        .sbtn1:hover {
+            color: orangered;
+            text-decoration: underline;
+        }
+        .img1 {
+            height: 699px;
+            width: 750px;
+            margin-left: 660px;
+            border-top-right-radius: 10px;
+            border-bottom-right-radius: 10px;
+            position: fixed;
+            z-index: -20;
+        }
+        .img {
+            margin-top: -700px;
+        }
+        .Main {
+            margin-left: -70px;
+        }
+    </style>
 </head>
-<style>
-    .R-main{
-        border-radius: 10px;
-        width: 400px;
-        height: 690px;
-        padding: 30px;
-        padding-bottom: 5px;
-        padding-top: 5px;
-        margin-left: 250px;
-        box-shadow: 0px 0px 10px 2px rgb(215, 214, 214);
-        /* position: fixed;
-        z-index: ; */
-    }
-    .user{
-        display: flex;
-        flex-direction: column;
-        font-family: sans-serif;
-        font-size: 17px;
-        gap: 10px;
-        margin-top: 20px;
-    }
-    .inp{
-        height: 35px;
-        width: 350px;
-        border: none;
-        background-color:white;
-        padding-left: 10px;
-        border: 1px solid rgb(90, 90, 186);
-        border-radius: 10px;
-        cursor: pointer; 
-    }
-    .profile{
-        height: 60px;
-        width: 60px;
-        margin-left: 160px;
-    }
-    .R-head{
-        text-align: center;
-        margin-top: -5px;
-    }
-    .sbtn{
-        padding: 15px 120px;
-        border-radius: 10px;
-        font-family: sans-serif;
-        font-weight: 700;
-        font-size: 20px;
-        border: none;
-        margin-top: 30px;
-        margin-left:25px;
-        background-color: rgb(46, 46, 114);
-        color: white;
-        cursor: pointer;
-    }
-    .sbtn:hover{
-        background-color: orangered;
-    }
-    .btn1{
-        display: flex;
-        flex-direction: row;
-        margin-left: 75px;
-        font-family: sans-serif;
-        font-size: 12px;
-    }
-    .sbtn1{
-     border: none;
-     background-color: transparent;
-     font-family: sans-serif;
-     font-weight: 700;
-     color: rgb(46, 46, 114);
-     cursor: pointer;
-     letter-spacing: 0.2px;
-    }
-    .sbtn1:hover{
-        color: orangered;
-        text-decoration: underline;
-    }
-    .img1{
-        height: 699px;
-        width: 750px;
-        margin-left: 660px;
-        /* border-radius: 10px; */
-           border-top-right-radius: 10px;   
-    border-bottom-right-radius: 10px;
-
-        position: fixed;
-        z-index: -20 ;
-    }
-    .img{
-        margin-top: -700px; 
-    }
-    
-    .Main{
-        margin-left: -70px;
-    }
-</style>
 <body>
     <div class="Main">
-    <div class="R-main">
-        <div class="R-head">
-            <h2>Sign Up</h2>
-            <h4>Welcome to endless choices – sign up now!</h4>
-        </div>
-
-        <div>
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="profile" viewBox="0 0 16 16">
-                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
-                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
-            </svg>
-        </div>
-
-        <div class="up-details">
-            <div class="user">
-                <label for="first name">First Name</label>
-                <input type="text" placeholder="Enter your first name" class="inp">
-                <label for="second name">Second Name</label>
-                <input type="text" placeholder="Enter your second name" class="inp">
-                <label for="email">Email / User Name</label>
-                <input type="email" placeholder="Enter your Email or User name" class="inp">
-                <label for="password">Password</label>
-                <input type="password" placeholder="Enter your password" class="inp ">
-                <label for="conform_password">Conform Password</label>
-                <input type="password" placeholder="Conform your password" class="inp">
+        <div class="R-main">
+            <div class="R-head">
+                <h2>Sign Up</h2>
+                <h4>Welcome to endless choices – sign up now!</h4>
             </div>
-            <div class="btn">    
-                <button class="sbtn">Sign Up</button>
-                <div class="btn1">
-                   <p>You already have an account?</p>
-                   <button class="sbtn1">Sign In</button>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="profile" viewBox="0 0 16 16">
+                    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                    <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+                </svg>
+            </div>
+            <div class="up-details">
+                <div class="user">
+                    <label for="first_name">First Name</label>
+                    <input type="text" id="first_name" placeholder="Enter your first name" class="inp">
+                    <label for="second_name">Second Name</label>
+                    <input type="text" id="second_name" placeholder="Enter your second name" class="inp">
+                    <label for="email">Email / User Name</label>
+                    <input type="email" id="email" placeholder="Enter your Email or User name" class="inp">
+                    <label for="contact">Contact Number</label>
+                    <input type="number" id="contact" placeholder="Enter your Mobile number" class="inp">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" class="inp">
+                    <label for="conform_password">Confirm Password</label>
+                    <input type="password" id="conform_password" placeholder="Confirm your password" class="inp">
+                </div>
+                <div class="btn">
+                    <button class="sbtn" id="proceed">Sign Up</button>
+                    <div class="btn1">
+                        <p>You already have an account?</p>
+                        <button class="sbtn1" id="login">Sign In</button>
+                    </div>
                 </div>
             </div>
-       
         </div>
-           
-
+        <div class="img">
+            <img src="./logo3.png" alt="SHOPPING INFINITE" class="img1">
+        </div>
     </div>
-      <div class="img">
-                <img src="./logo3.png" alt="SHOPPING INFINITE" class="img1">
-            </div>
-    </div>
-   
-   <!-- <script>
-    const proceed=document.getElementById("proceed")
-    proceed.addEventListener("click",()=>{
-        const first_name=document.getElementById("first_Name").value.trim();
-        const Last_name=document.getElementById("last_name").value.trim();
-        const Email=document.getElementById("Email").value.trim();
-        const contact=document.getElementById("Mobile_number").value.trim();
-        const password=document.getElementById("password").value.trim();
-        const Conform_password=document.getElementById("Conform_password").value.trim();
-       
-        if(first_name  && Last_name && Email && contact && password && Conform_password){
-            alert(`Registration Successful\nWelcome,${first_name}`);
-            window.location.href="Login.html"
-            localStorage.setItem("first_name",first_name);
-            localStorage.setItem("Last_name",Last_name)
-            localStorage.setItem("Email",Email)
-            localStorage.setItem("contact",contact)
-            localStorage.setItem("password",password)
-            localStorage.setItem("conform_password",Conform_password)
-        }
-        else{
-            alert("please fill all fields before Registering")
-        }
 
-    });
+    <script>
+        const proceed = document.getElementById("proceed");
+        proceed.addEventListener("click", () => {
+            const first_name = document.getElementById("first_name").value.trim();
+            const last_name = document.getElementById("second_name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const contact = document.getElementById("contact").value.trim();
+            const password = document.getElementById("password").value.trim();
+            const confirm_password = document.getElementById("conform_password").value.trim();
 
-    const login=document.getElementById("login")
-    // const login=document.getElementById("login")
-    login.addEventListener("click",()=>{
-        window.location.href="Login.html"
-    });
+            // Validation
+            if (!first_name || !last_name || !email || !contact || !password || !confirm_password) {
+                alert("Please fill all fields before registering");
+                return;
+            }
 
-   </script> -->
-    
+            if (password !== confirm_password) {
+                alert("Passwords do not match!");
+                return;
+            }
+
+            // Save data to localStorage
+            localStorage.setItem("first_name", first_name);
+            localStorage.setItem("last_name", last_name);
+            localStorage.setItem("email", email);
+            localStorage.setItem("contact", contact);
+            localStorage.setItem("password", password);
+
+            alert(`Registration Successful!\nWelcome, ${first_name}`);
+            window.location.href = "sign_in.html";
+        });
+
+        const login = document.getElementById("login");
+        login.addEventListener("click", () => {
+            window.location.href = "sign_in.html";
+        });
+    </script>
 </body>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="ano
+</html>

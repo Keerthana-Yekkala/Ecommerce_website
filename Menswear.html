@@ -205,7 +205,8 @@
         }
     </style>
 <div class="top-nav">
-    <h1>Electronics</h1>
+    <button onclick="window.location.href='Web_App2.html'"><--Back</button>
+    <h1>MENS WEAR</h1>
     <div class="nav-icons">
         <a href="wishlist.html">
             ❤️ Wishlist (<span id="wishlist-count">0</span>)
@@ -260,7 +261,7 @@ const wishlistCount = document.getElementById("wishlist-count");
 const cartCount = document.getElementById("cart-count");
 
 // Fetch Products
-fetch("MClothing.json")
+fetch("Mens_products.json")
     .then(res => res.json())
     .then(data => {
         allProducts = data;
