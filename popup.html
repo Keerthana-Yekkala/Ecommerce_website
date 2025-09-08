@@ -11,7 +11,9 @@
             justify-content: center;
             align-items: center;
             height: 100vh;
+            margin: 0;
         }
+
         .btn {
             background-color: #63dd67;
             font-family: sans-serif;
@@ -29,6 +31,7 @@
             background-color: #357f39;
             transform: scale(1.05);
         }
+
         .popup-overlay {
             position: fixed;
             top: 0;
@@ -41,6 +44,7 @@
             align-items: center;
             z-index: 1000;
         }
+
         .popup {
             background: #fff;
             padding: 30px 40px;
@@ -56,6 +60,7 @@
             0% { transform: scale(0.5); opacity: 0; }
             100% { transform: scale(1); opacity: 1; }
         }
+
         .check-icon {
             width: 80px;
             height: 80px;
@@ -68,6 +73,7 @@
             box-shadow: 0 5px 15px rgba(76, 175, 80, 0.5);
             animation: bounce 1s ease;
         }
+
         @keyframes bounce {
             0%, 100% { transform: translateY(0); }
             50% { transform: translateY(-10px); }
@@ -78,6 +84,7 @@
             height: 40px;
             fill: white;
         }
+
         h2 {
             color: #333;
             margin-bottom: 5px;
@@ -89,6 +96,7 @@
             font-size: 15px;
             margin-bottom: 20px;
         }
+
         .close-btn {
             background-color: #4CAF50;
             color: white;
@@ -106,7 +114,8 @@
     </style>
 </head>
 <body>
-    <button class="btn" onclick="showPopup()">Payment Completed</button>
+    <button class="btn" onclick="processPayment()">Payment Completed</button>
+
     <div class="popup-overlay" id="popupOverlay">
         <div class="popup">
             <div class="check-icon">
@@ -116,19 +125,33 @@
             </div>
             <h2>Order & Payment Successful!</h2>
             <p>Your order has been placed and payment processed successfully.</p>
-            <button class="close-btn" onclick="location.href='cart.html'">OK</button>
+            <button class="close-btn" onclick="goToCart()">OK</button>
         </div>
     </div>
 
     <script>
-        function showPopup() {
+        // Simulating cart data from localStorage
+        // cart will be stored as JSON array => [{id: 1, name: "Product A"}, ...]
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        // Function to handle payment
+        function processPayment() {
+            if (cart.length === 0) {
+                alert("Your cart is empty! Please add some products before making payment.");
+                return;
+            }
+            // Show payment success popup
             document.getElementById("popupOverlay").style.display = "flex";
         }
-        function closePopup() {
-            document.getElementById("popupOverlay").style.display = "none";
+
+        // Function after payment success
+        function goToCart() {
+            // Clear the cart after successful payment
+            localStorage.removeItem("cart");
+            // Redirect to cart page
+            window.location.href = "cart.html";
         }
     </script>
 
 </body>
 </html>
-
