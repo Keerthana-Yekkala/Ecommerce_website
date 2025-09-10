@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oredr details</title>
+    <style>
+        .order{
+            margin-left: 600px;
+            border: 1px solid black;
+            width: 600px;
+            padding: 30px;
+        }
+        .d-details{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .labe{
+            font-family: sans-serif;
+            font-weight: 200;
+            letter-spacing: 0.09px;
+            font-size: 13px;
+            margin-left: 5px;
+            /* border: 1px solid black;
+            width: 130px;
+            background: white;
+            margin-top: 10px; */
+        }
+        .inp{
+            width: 580px;
+            height: 30px;
+            border-radius: 7px;
+            border: none;
+            box-shadow: 0px 0px 2px 1px rgb(148, 144, 144);
+            padding-left: 20px;
+            margin-top: -5px;
+        }
+        .ph{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .phn{
+            width: 200px;
+        }
+        .pin{
+            width: 120px;
+        }
+        .state{
+            width: 200px;
+            margin-left:20px;
+        }
+        .st{
+            margin-left: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="order">
+        <h1 style="margin-top: 5px;">Add delivery address</h1>
+        <div class="d-details">
+            <label for="full name" class="labe">Full name(Required)*</label>
+            <input type="text" class="inp">
+            <div class="ph">
+                <label for="Phone number" class="labe">Phone number(Required)*</label>
+                <input type="number" class="inp phn" >
+                <label for="phone numer alt" class="labe">Phone number(Alt)</label>
+                <input type="number" class="inp phn">
+            </div>
+            <div class="ph">
+                 <label for="pin code" class="labe ">Pincode(Required)*</label>
+                 <input type="number" class="inp pin">
+                 <label for="state" class="labe st " >State(Required)*</label>
+                 <input type="text" class="inp pin ">
+            </div>
+             <label for="city" class="labe">City(Required)*</label>
+            <input type="text" class="inp">
+             <label for="state" class="labe">House No., Building Name(Required)*</label>
+            <input type="text" class="inp">
+             <label for="state" class="labe">Road name , Area, Colony(Required)*</label>
+            <input type="text" class="inp">
+
+        </div>
+        
+    </div>
+</body>
+</html>
