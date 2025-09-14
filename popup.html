@@ -111,6 +111,107 @@
         .close-btn:hover {
             background-color: #43a047;
         }
+         @media (max-width: 1024px) {
+            .popup {
+                max-width: 380px;
+                padding: 25px 30px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+            .btn {
+                font-size: 16px;
+                padding: 12px 24px;
+            }
+        }
+
+        /* Large Mobiles (max-width: 768px) */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+                text-align: center;
+            }
+
+            .popup {
+                max-width: 90%;
+                padding: 20px;
+            }
+
+            .check-icon {
+                width: 70px;
+                height: 70px;
+            }
+
+            .check-icon svg {
+                width: 32px;
+                height: 32px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+            .btn {
+                width: 90%;
+                font-size: 16px;
+            }
+
+            .close-btn {
+                width: 90%;
+                padding: 10px;
+            }
+        }
+
+        /* Small Mobiles (max-width: 480px) */
+        @media (max-width: 480px) {
+            .popup {
+                max-width: 75%;
+                padding: 18px;
+            }
+
+            .check-icon {
+                width: 60px;
+                height: 60px;
+            }
+
+            .check-icon svg {
+                width: 28px;
+                height: 28px;
+            }
+
+            h2 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+
+            .btn {
+                width: 60%;
+                font-size: 15px;
+                padding: 10px;
+            }
+
+            .close-btn {
+                width: 70%;
+                padding: 8px;
+                font-size: 13px;
+                margin-top:8px;
+
+
+            }
+        }
     </style>
 </head>
 <body>
@@ -125,7 +226,9 @@
             </div>
             <h2>Order & Payment Successful!</h2>
             <p>Your order has been placed and payment processed successfully.</p>
-            <button class="close-btn" onclick="goToCart()">OK</button>
+            <button class="close-btn" onclick="goToHome()">OK</button>
+            <button class="close-btn" onclick="goToHome()">goToHome</button>
+
         </div>
     </div>
 
@@ -150,6 +253,12 @@
             localStorage.removeItem("cart");
             // Redirect to cart page
             window.location.href = "cart.html";
+        }
+        function goToHome() {
+            // Clear the cart after successful payment
+            localStorage.removeItem("cart");
+            // Redirect to cart page
+            window.location.href = "Web_App2.html";
         }
     </script>
 

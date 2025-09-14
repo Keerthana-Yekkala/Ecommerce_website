@@ -246,15 +246,350 @@
                 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             }
         }
+        /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* Navbar */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(27, 27, 116);
+    padding: 20px 30px;
+    color: white;
+}
+
+.top-nav h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-icons a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-icons a:hover {
+    color: #ffde59;
+}
+
+/* Filters Section */
+.filters {
+    display: flex;
+    margin: 20px auto;
+    gap: 95px;
+    margin-left: 250px;
+    flex-wrap: wrap;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+
+.filters input[type="text"] {
+    font-family: sans-serif;
+    font-weight: 700;
+    padding: 10px 15px;
+    border: 2px solid rgb(214, 212, 212);
+    border-radius: 8px;
+    width: 500px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.filters input[type="text"]:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+select {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 100px;
+    gap: 10px;
+}
+
+select:hover {
+    border-color: #0d6efd;
+}
+
+/* Product Grid */
+#output {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    row-gap: 10px;
+    margin-top: 60px;
+}
+
+/* Product Cards */
+.card {
+    background-color: white;
+    padding: 15px;
+    height: 480px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    position: relative;
+    gap: 1px;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+    max-height: 200px;
+    max-width: 210px;
+    object-fit: cover;
+}
+
+.card h2 {
+    font-family: sans-serif;
+    font-size: 18px;
+    margin: 10px 0;
+    color: rgb(27, 27, 116);
+    font-weight: 800;
+}
+
+/* Description Fix */
+.card p {
+    font-size: 14px;
+    font-family: sans-serif;
+    margin: 5px 0;
+    width: 250px;
+    white-space: normal;       /* Allow wrapping */
+    word-wrap: break-word;     /* Break long words */
+    overflow-wrap: anywhere;   /* Handle small screens */
+    text-align: left;
+    line-height: 1.4;
+}
+
+.wishlist-icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.wishlist-icon:hover {
+    transform: scale(1.2);
+}
+
+/* Rating */
+#rating1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: #a4f3aa;
+    padding: 5px 20px;
+    border-radius: 8px;
+    margin: 8px 0;
+    font-size: 13px;
+    font-weight: bold;
+    width:80px;
+}
+
+/* Buttons */
+.add-cart {
+    background-color: rgb(90, 90, 237);
+    font-family: sans-serif;
+    font-weight: 700;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.add-cart:hover {
+    background-color: rgb(27, 27, 116);
+    transform: scale(1.1);
+}
+
+/* No Results */
+#noResult {
+    text-align: center;
+    font-size: 18px;
+    color: red;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.Bbtn {
+    padding: 10px 20px;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 8px;
+    border: none;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.Bbtn:hover {
+    transform: scale(1.05);
+    background-color: orangered;
+    color: white;
+    box-shadow: 0px 0px 5px 1px rgb(248, 246, 246);
+}
+
+/* Responsive */
+@media screen and (max-width: 992px) {
+    .filters {
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 0;
+        align-items: center;
+    }
+
+    .filters input[type="text"] {
+        width: 80%;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .nav-icons{
+        gap:10px;
+        margin-left: -30px;
+
+    }
+    .list{
+        position:relative;
+        top:60px;
+        background-color: rgb(90, 90, 237);
+        border-radius: 7px;
+        padding:5px;
+        left:70px;
+
+    }
+    .list1{
+         position:relative;
+        top:60px;
+        background-color: rgb(90, 90, 237);
+        border-radius: 7px;
+        padding:5px;
+        left:63px;
+
+    }
+    .top-nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .top-nav>h1{
+        position: relative;
+        bottom:50px;
+    }
+    .filters {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 10px;
+    }
+
+    .filters input[type="text"] {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .card p {
+        font-size: 14px;
+        text-align: center;
+    }
+    #sort{
+        margin-left:20px;
+        width:120px;
+        position:relative;
+        top:-125px;
+        background:white;
+        color:black;
+        padding:-20px;
+        /* border:none; */
+        height:45px;
+    }
+    #filterBy{
+        width:120px;
+        position:relative;
+        /* top:-120px; */
+        left:90px;
+        bottom:180px;
+        background-color:white;
+        color:black;
+
+
+    }
+    .Bbtn{
+        margin-left:-270px;
+        position: relative;
+        top:80px;
+    }
+    .srch1{
+        position: relative;
+        top:40px;
+    }
+    #output{
+        margin-top:-60px;
+    }
+}
+
     </style>
 <div class="top-nav">
-    <button onclick="window.location.href='Web_App2.html'"class=Bbtn><--Back</button>
+    <button onclick="window.location.href='Web_App2.html'"class=Bbtn>Back</button>
     <h1>Mens Wear</h1>
     <div class="nav-icons">
         <a href="wishlist.html" class="list">
             ❤️ Wishlist (<span id="wishlist-count">0</span>)
         </a>
-        <a href="cart.html">
+        <a href="cart.html" class="list1">
             🛒 Cart (<span id="cart-count">0</span>)
         </a>
     </div>

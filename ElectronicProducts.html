@@ -246,15 +246,316 @@
                 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             }
         }
+        /* ===================================================
+   RESPONSIVE MEDIA QUERIES
+   =================================================== */
+
+/* Large Desktops (≥1440px) */
+@media screen and (max-width: 1440px) {
+    .top-nav{
+        width:72%;
+    }
+    .filters {
+        margin-left: 150px;
+        gap: 60px;
+    }
+    .filters input[type="text"] {
+        width: 400px;
+    }
+    select {
+        margin-left: 50px;
+    }
+}
+
+/* Laptops / Small Desktops (1024px – 1439px) */
+@media screen and (max-width: 1024px) {
+    .top-nav{
+        width: 72%;
+    }
+    .filters {
+        margin-left: 80px;
+        gap: 30px;
+    }
+    .filters input[type="text"] {
+        width: 300px;
+    }
+    select {
+        margin-left: 20px;
+    }
+    #output {
+        justify-content: center;
+        gap: 25px;
+    }
+    .card {
+        width: 280px;
+        height: auto;
+    }
+    .card img {
+        max-width: 200px;
+        max-height: 180px;
+    }
+}
+
+/* Tablets (768px – 1023px) */
+@media screen and (max-width: 768px) {
+    .top-nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+    .nav-icons {
+        margin-top: 5px;
+    }
+    .filters {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 15px;
+        width: 90%;
+    }
+    .filters input[type="text"] {
+        width: 90%;
+    }
+    select {
+        margin-left: 0;
+        width: 90%;
+    }
+    #output {
+        justify-content: center;
+        gap: 15px;
+    }
+    .card {
+        width: 260px;
+        height: auto;
+    }
+    .card img {
+        max-width: 180px;
+        max-height: 160px;
+    }
+}
+
+/* Mobile Devices (425px – 767px) */
+@media screen and (max-width: 425px) {
+     .nav-icons{
+        gap:10px;
+        margin-left: -30px;
+
+    }
+    .top-nav {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+        width:100%;
+    }
+    .list{
+        position:relative;
+        top:60px;
+        background-color: rgb(90, 90, 237);
+        border-radius: 7px;
+        padding:5px;
+        left:70px;
+
+    }
+    .list1{
+         position:relative;
+        top:60px;
+        background-color: rgb(90, 90, 237);
+        border-radius: 7px;
+        padding:5px;
+        left:63px;
+
+    }
+     #sort{
+        margin-left:10px;
+        width:120px;
+        position:relative;
+        top:-125px;
+        /* background-color:transparent; */
+        color:black;
+        padding:-20px;
+        /* border:none; */
+        height:38px;
+    }
+    #filterBy{
+        width:120px;
+        position:relative;
+        /* top:-120px; */
+        left:90px;
+        bottom:180px;
+        background-color:white;
+        color:black;
+        margin-left:90px;
+        margin-top:6px;
+        height:38px;
+        /* height:60px; */
+
+
+    }
+    .Bbtn{
+        margin-left:-300px;
+        position: relative;
+        top:68px;
+        padding: 5px;
+        width:80px;
+
+    }
+    .srch1{
+        position: relative;
+        top:40px;
+    }
+    #output{
+        margin-top:-60px;
+    }
+    .top-nav>h1{
+        position: relative;
+        bottom:50px;
+    }
+    .top-nav h1 {
+        font-size: 20px;
+    }
+    .nav-icons a {
+        font-size: 14px;
+        margin: 0 8px;
+    }
+    .filters {
+        width: 95%;
+        margin-left: 0;
+        gap: 10px;
+    }
+    .filters input[type="text"] {
+        width: 95%;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    select {
+        width: 95%;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    #output {
+        justify-content: center;
+        gap: 12px;
+    }
+    .card {
+        width: 220px;
+        height: auto;
+        padding: 10px;
+    }
+    .card img {
+        max-width: 150px;
+        max-height: 140px;
+    }
+    .card h2 {
+        font-size: 16px;
+    }
+    .card p {
+        font-size: 12px;
+    }
+    .add-cart {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
+
+/* Small Mobile Devices (320px – 424px) */
+@media screen and (max-width: 320px) {
+    .top-nav {
+        padding: 10px;
+    }
+    .top-nav h1 {
+        font-size: 18px;
+    }
+    .nav-icons a {
+        font-size: 12px;
+    }
+    .filters input[type="text"] {
+        width: 90%;
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    select {
+        width: 90%;
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    .card {
+        width: 200px;
+        padding: 8px;
+    }
+    .card img {
+        max-width: 130px;
+        max-height: 120px;
+    }
+    .card h2 {
+        font-size: 14px;
+    }
+    .card p {
+        font-size: 11px;
+    }
+    
+    .add-cart {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+}
+.card p {
+    white-space: normal;       /* Allow wrapping */
+    word-wrap: break-word;     /* Break long words */
+    overflow-wrap: anywhere;   /* Ensures proper wrapping */
+    line-height: 1.4;
+    margin-top: 5px;
+    text-align: left;
+}
+
+/* Make cards fully responsive */
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 250px;             /* Default size */
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    margin: 10px;
+}
+
+/* Responsive layout */
+#output {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+    .card img {
+        max-width: 100%;
+        height: auto;
+    }
+    .card p {
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
+
     </style>
 <div class="top-nav">
-    <button onclick="window.location.href='Web_App2.html'"class=Bbtn><--Back</button>
+    <button onclick="window.location.href='Web_App2.html'"class=Bbtn>Back</button>
     <h1>Electronics</h1>
     <div class="nav-icons">
         <a href="wishlist.html" class="list">
             ❤️ Wishlist (<span id="wishlist-count">0</span>)
         </a>
-        <a href="cart.html">
+        <a href="cart.html" class="list1">
             🛒 Cart (<span id="cart-count">0</span>)
         </a>
     </div>

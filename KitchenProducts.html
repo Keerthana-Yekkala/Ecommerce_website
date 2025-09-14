@@ -246,15 +246,244 @@
                 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             }
         }
+        /* Responsive Styles */
+
+/* Large Desktops (≥1200px) */
+@media screen and (min-width: 1200px) {
+    #output {
+        justify-content: flex-start;
+        gap: 30px;
+    }
+    .card {
+        width: 280px;
+        height: 480px;
+    }
+    .filters input[type="text"] {
+        width: 450px;
+    }
+}
+
+/* Laptops / Small Desktops (992px – 1199px) */
+@media screen and (max-width: 1199px) and (min-width: 992px) {
+    .filters {
+        margin-left: 100px;
+        gap: 40px;
+    }
+    .filters input[type="text"] {
+        width: 400px;
+    }
+    #output {
+        justify-content: center;
+        gap: 25px;
+    }
+    .card {
+        width: 260px;
+        height: 470px;
+    }
+}
+
+/* Tablets (768px – 991px) */
+@media screen and (max-width: 991px) and (min-width: 768px) {
+    .top-nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+        text-align: center;
+    }
+    .filters {
+        margin-left: 0;
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .filters input[type="text"] {
+        width: 80%;
+    }
+    #output {
+        justify-content: center;
+        gap: 20px;
+    }
+    .card {
+        width: 45%;
+        height: auto;
+    }
+    .card img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Large Mobiles (576px – 767px) */
+@media screen and (max-width: 767px) and (min-width: 576px) {
+    .top-nav {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+    .filters {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 15px;
+    }
+    .filters input[type="text"] {
+        width: 90%;
+        font-size: 15px;
+    }
+    select {
+        margin-left: 0;
+    }
+    #output {
+        justify-content: center;
+        gap: 15px;
+    }
+    .card {
+        width: 80%;
+        height: auto;
+    }
+    .card img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Small Mobiles (<576px) */
+@media screen and (max-width: 575px) {
+     .nav-icons{
+        gap:10px;
+        margin-left: -30px;
+
+    }
+    .top-nav {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+        width:100%;
+    }
+    .list{
+        position:relative;
+        top:60px;
+        background-color: rgb(90, 90, 237);
+        border-radius: 7px;
+        padding:5px;
+        left:70px;
+
+    }
+    .list1{
+         position:relative;
+        top:60px;
+        background-color: rgb(90, 90, 237);
+        border-radius: 7px;
+        padding:5px;
+        left:63px;
+
+    }
+     #sort{
+        margin-left:10px;
+        width:120px;
+        position:relative;
+        top:-125px;
+        /* background-color:transparent; */
+        color:black;
+        padding:-20px;
+        /* border:none; */
+        height:48px;
+    }
+    #filterBy{
+        width:120px;
+        position:relative;
+        /* top:-120px; */
+        left:90px;
+        bottom:185px;
+        background-color:white;
+        color:black;
+        margin-left:90px;
+        height:48px;
+        /* height:60px; */
+
+
+    }
+    .Bbtn{
+        margin-left:-300px;
+        position: relative;
+        top:50px;
+        padding: 5px;
+        width:80px;
+
+    }
+    .srch1{
+        position: relative;
+        top:40px;
+    }
+    #output{
+        margin-top:-60px;
+    }
+    .top-nav>h1{
+        position: relative;
+        bottom:50px;
+    }
+    .top-nav {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px;
+        text-align: center;
+    }
+    .top-nav h1 {
+        font-size: 18px;
+    }
+    .nav-icons a {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+    .filters {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 12px;
+    }
+    .filters input[type="text"] {
+        width: 90%;
+        font-size: 14px;
+        padding: 8px;
+    }
+    select {
+        margin-left: 0;
+        width: 90%;
+    }
+    #output {
+        justify-content: center;
+        gap: 12px;
+    }
+    .card {
+        width: 95%;
+        height: auto;
+        padding: 12px;
+    }
+    .card img {
+        max-width: 100%;
+        height: auto;
+    }
+    .card h2 {
+        font-size: 16px;
+    }
+    .card p {
+        font-size: 13px;
+    }
+    .add-cart {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
+
     </style>
 <div class="top-nav">
-    <button onclick="window.location.href='Web_App2.html'"class=Bbtn><--Back</button>
+    <button onclick="window.location.href='Web_App2.html'"class=Bbtn>Back</button>
     <h1>Kitchen Items</h1>
     <div class="nav-icons">
         <a href="wishlist.html" class="list">
             ❤️ Wishlist (<span id="wishlist-count">0</span>)
         </a>
-        <a href="cart.html">
+        <a href="cart.html" class="list1">
             🛒 Cart (<span id="cart-count">0</span>)
         </a>
     </div>
