@@ -18,7 +18,7 @@ The goal of this project is to demonstrate real-world e-commerce functionality l
 7. Responsive Design – Works across devices (desktop, tablet, mobile).
 8. Wishlist Feature – Allow users to save favorite items for later.
 
-# Feature Scope
+# Future Scope
 1. Real Payment Gateway Integration – Razorpay/Stripe/PayPal for live transactions.
 2. Order Tracking System – Track shipment & delivery status.
 3. Admin Dashboard – For product management, inventory, and user data.
